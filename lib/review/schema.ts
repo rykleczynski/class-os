@@ -10,6 +10,9 @@ import { blockIssues, longestAnswerTell } from "../lesson/checks";
  */
 export const REVIEW_SCHEMA_VERSION = 1 as const;
 
+/** Most sides a notes sheet can have: three pages, both sides, the largest allowance so far (a final). */
+export const MAX_SHEET_SIDES = 6;
+
 const md = z.string().min(1).describe("Markdown subset rendered by components/Md.tsx.");
 const localDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
 
@@ -156,8 +159,9 @@ export const notesBuilderSchema = z.object({
 
 /**
  * The notes sheet ready to print: plain words, every abbreviation spelled out where it is used, laid out by
- * question type. Each side is one printed page (letter, two columns). Lines take the Md inline subset; each
- * formula goes in `backticks` as LaTeX (KaTeX), so fractions stack and powers are raised: `PV = \frac{C}{r}`.
+ * question type. Each side is one printed page (letter, two columns), up to the exam's allowance. Lines take
+ * the Md inline subset; each formula goes in `backticks` as LaTeX (KaTeX), so fractions stack and powers are
+ * raised: `PV = \frac{C}{r}`.
  */
 export const printSheetSchema = z.object({
   title: z.string().min(1),
@@ -177,7 +181,7 @@ export const printSheetSchema = z.object({
         .min(1),
     )
     .min(1)
-    .max(2),
+    .max(MAX_SHEET_SIDES),
 });
 
 /** Per-question checks shared by the mock, past exams and generated exams. Returns issues with paths relative to `questions`. */

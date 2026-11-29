@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { practiceQuestionSchema, reviewObjectSchema, reviewSectionSchema, type NotesBuilder, type PracticeSet, type PrintSheet, type Review } from "./schema";
+import { MAX_SHEET_SIDES, practiceQuestionSchema, reviewObjectSchema, reviewSectionSchema, type NotesBuilder, type PracticeSet, type PrintSheet, type Review } from "./schema";
 
 /**
  * A review is drafted in pieces, so no single write has to produce one very large JSON file:
@@ -33,7 +33,7 @@ export const reviewFrameSchema = reviewObjectSchema.omit({ sections: true, pract
   notesSheet: z.object({
     allowance: z.string().min(1),
     /** Number of sides; blocks are split across them in order, balanced by line count. */
-    sides: z.number().int().min(1).max(6),
+    sides: z.number().int().min(1).max(MAX_SHEET_SIDES),
     /** Blocks that go first on side 1 (for example the cross-topic cheat lines). */
     lead: z.array(notesBlock).default([]),
   }),

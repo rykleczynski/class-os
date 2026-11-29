@@ -10,7 +10,7 @@ import { join } from "node:path";
 import { courses } from "../lib/fixtures/courses";
 import { assembleReview, balanceSides, frameIssues, reviewFrameSchema, reviewPartSchema, type ReviewFrame, type ReviewPart } from "../lib/review/assemble";
 import { glossaryMatcher, shortMeaning } from "../lib/review/glossary";
-import { printSheetSchema, reviewErrors, reviewLint, reviewSchema, type ReviewSection } from "../lib/review/schema";
+import { MAX_SHEET_SIDES, printSheetSchema, reviewErrors, reviewLint, reviewSchema, type ReviewSection } from "../lib/review/schema";
 import { buildBundle, cleanTranscript, examSignals, renderBundle } from "../lib/review/sources";
 import { formulaErrors, splitFormulas } from "../lib/review/sheet-math";
 import { parseTab } from "../lib/review/tabs";
@@ -295,14 +295,16 @@ test("shortMeaning keeps the name, drops the explanation", () => {
   assert.equal(shortMeaning(e("Periods per year (12 = monthly, 2 = semiannual)")), "Periods per year (12 = monthly, 2 = semiannual)");
 });
 
-test("print sheet: assembled when given, two sides at most, tone and watch default", () => {
+test("print sheet: assembled when given, six sides at most, tone and watch default", () => {
   const sheet = printSheetSchema.parse({ title: "T", sides: [[{ heading: "H", lines: ["`PV = C ÷ r`"] }]] });
   assert.equal(sheet.sides[0][0].tone, "gray");
   assert.deepEqual(sheet.sides[0][0].watch, []);
   const r = reviewSchema.safeParse(assembleReview(frame, parts, { printSheet: sheet }));
   assert.ok(r.success && r.data.printSheet?.title === "T");
   assert.equal(assembleReview(frame, parts).printSheet, undefined);
-  assert.ok(!printSheetSchema.safeParse({ title: "T", sides: [[sheet.sides[0][0]], [sheet.sides[0][0]], [sheet.sides[0][0]]] }).success, "one sheet of paper has two sides");
+  const sides = (n: number) => ({ title: "T", sides: Array.from({ length: n }, () => [sheet.sides[0][0]]) });
+  assert.ok(printSheetSchema.safeParse(sides(MAX_SHEET_SIDES)).success, "three pages, both sides");
+  assert.ok(!printSheetSchema.safeParse(sides(MAX_SHEET_SIDES + 1)).success, "no allowance has more than six sides");
 });
 
 test("print sheet formulas: backticks are LaTeX, dollar amounts stay text, bad LaTeX is caught", () => {
