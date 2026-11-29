@@ -49,7 +49,7 @@ The contract is `lib/review/schema.ts`; blocks are the lesson kit in `lib/lesson
   plus any `aka` variants), meaning in plain words, name first ("Annual percentage rate: the quoted yearly rate");
   the tab spells each one out in brackets right after it, using the part before the first ":", " = " or ". ".
 - `content/reviews/<slug>/print-sheet.json`: the finished sheet to print (`printSheetSchema`), one entry per side
-  of the allowance (two at most). Write it so a tired reader gets it at a glance: plain words, short lines,
+  of the allowance (six at most: three pages, both sides). Write it so a tired reader gets it at a glance: plain words, short lines,
   each formula in `backticks` as LaTeX so it typesets (`\frac{C}{r}`, `(1+r)^{N}`, `10{,}000` for thousands), and every abbreviation spelled out in the line that uses it ("APR (annual percentage
   rate)"), never in a separate key. Group blocks by question type with a `tone` per group and put mistakes in
   `watch`. It prints at 10pt in two columns; the page at `/review/<slug>/sheet` warns when a side runs over.

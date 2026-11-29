@@ -39,6 +39,12 @@ const CSS = `
 }
 `;
 
+/** "Side 2 has", "Sides 1 and 3 have", "Sides 1, 3 and 5 have" more than fits on the page. */
+function overfullMessage(sides: number[]): string {
+  const list = sides.length < 3 ? sides.join(" and ") : `${sides.slice(0, -1).join(", ")} and ${sides[sides.length - 1]}`;
+  return `${sides.length === 1 ? "Side" : "Sides"} ${list} ${sides.length === 1 ? "has" : "have"} more than fits on the page, so the end is cut off.`;
+}
+
 /** The notes sheet laid out on letter paper, one page per side, ready to print double-sided. */
 export function PrintSheet({ sheet, slug, courseCode }: { sheet: Sheet; slug: string; courseCode: string }) {
   const cols = useRef<(HTMLDivElement | null)[]>([]);
@@ -70,7 +76,7 @@ export function PrintSheet({ sheet, slug, courseCode }: { sheet: Sheet; slug: st
         </div>
         {overfull.length > 0 && (
           <p role="alert" className="mx-auto flex max-w-[8.5in] items-center gap-2 px-4 pb-3 text-sm font-semibold text-[#9b2b20]">
-            <TriangleAlert className="h-4 w-4" aria-hidden /> Side {overfull.join(" and ")} has more than fits on the page, so the end is cut off.
+            <TriangleAlert className="h-4 w-4" aria-hidden /> {overfullMessage(overfull)}
           </p>
         )}
       </header>
