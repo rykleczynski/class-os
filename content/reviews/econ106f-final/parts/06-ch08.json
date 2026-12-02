@@ -1,0 +1,945 @@
+{
+ "sections": [
+  {
+   "id": "ch08-capital-budgeting",
+   "title": "Chapter 8: Capital budgeting (incremental earnings, free cash flow, terminal value, risk analysis)",
+   "lectures": [
+    "2026-11-02"
+   ],
+   "weight": "high",
+   "weightWhy": "The Dec 1 'Notes for Final Exam' says the final is a 2-hour, all-multiple-choice exam of about 35-40 questions, comprehensive through Ch 13, with roughly 60-70%+ of questions based on material after the midterm. Ch 8 was taught after the midterm (Nov 2 and Nov 4), so it sits in that majority. Caveat from the professor on Nov 2: HomeNet-style forecasting is 'at most a single question on the final', and salvage maths, MACRS, the make-versus-buy build-up and Monte Carlo are not tested. So spend the time on the concepts (incremental, opportunity cost, sunk cost, cannibalization, interest excluded), net income to FCF, the terminal-value formula and timing, and what breakeven, sensitivity and scenario analysis do. It also feeds Ch 9's discounted free cash flow model.",
+   "summary": "**Chapter 8 answers one question: should the firm take this project?** The answer is always NPV, and the work is building the right cash flows. The professor taught it on Nov 2 and finished it in the first half of Nov 4. He framed it for a CEO, an investor or a private-equity analyst alike: a **capital budget** lists the investments a firm plans to make, and **capital budgeting** is the process of analysing the alternatives and deciding which to accept. He said the same thing three ways: only **incremental** cash flows count, meaning what the project adds and can be tied directly to the decision to take it.\n\n**Exam signal.** The Dec 1 final-exam note says the final is all multiple choice (about 35-40 questions, 2 hours) and 60-70%+ comes from material after the midterm, which includes this chapter. **His words on Nov 2.** HomeNet-style forecasting is \"at most a single question on the final\" and he does not want you buried in accounting detail; the medium-complexity HomeNet (units ramping 100,000 to 125,000, price and unit cost falling 10% a year, SG&A rising 4%) is \"a pretty good level for expectations\". **Not tested:** accelerated depreciation (MACRS: awareness only), the liquidation/salvage maths (he will test the *concept*, not the arithmetic), the detailed make-versus-buy build-up, and Monte Carlo (optional, not in the book). **Tested or likely:** the concepts (incremental, opportunity cost, cannibalization, sunk cost, interest excluded), net income to free cash flow, the terminal-value formula and its timing (\"make sure it all makes sense ... the timing, the exact period matters\"), tax loss carryforwards as a concept, and what breakeven, sensitivity and scenario analysis are for.\n\n**Step 1: forecast incremental earnings.** Start from HomeNet (Berk/Linksys): 4-year life, 100,000 units a year at $260, COGS $110 a unit, SG&A $2.8M, $15M R&D up front, $7.5M of equipment with a 5-year life housed in an existing lab, 40% tax. Revenue minus COGS is gross profit; minus SG&A, R&D and depreciation gives **EBIT**; tax on EBIT gives **unlevered net income** (interest is ignored). The $15M R&D is expensed in year 0 so year-0 earnings are -15 x (1 - 0.4) = **-$9M**: the 40% tax *credit* (+$6M) is a real benefit the tax code gives R&D, which the professor called deliberate. The $7.5M of equipment is **not** an expense: it is a cash outflow (capex) and only its **depreciation** ($7.5M / 5 = $1.5M a year, straight-line) reaches the income statement. **Interest expense is left out** because how the firm finances the project is a separate corporate decision. Use the **marginal** tax rate: the rate on the next dollar of income.\n\n**Step 2: three judgment calls.** (1) **Opportunity cost**: the empty lab is not free, so charge what it could have earned (market rent). (2) **Cannibalization**: HomeNet takes 25% of its sales from an existing product, so deduct the lost sales (iPhone 18 hurting iPhone 17). It only counts if the decline is *caused* by the new product; if sales were falling anyway it is not incremental. (3) **Sunk costs** stay out: past R&D, fixed overhead and the already-paid feasibility study happen either way. His real-world warning: a CEO who has sunk $100M and faces a negative-NPV answer feels pressure to \"try it one more year\", because stopping means telling the board you failed.\n\n**Step 3: from net income to free cash flow.** Net income is accounting, not cash. **FCF = net income + depreciation - capex - change in NWC.** Add depreciation back (never a cash cost), subtract capex when it is paid, and subtract the *increase* in **net working capital** (current assets minus current liabilities; think of inventory consuming cash and receivables as IOUs). The directly computed version is **FCF = (Revenues - Costs) x (1 - tau) - CapEx - change in NWC + tau x Depreciation**, where **tau x Depreciation is the depreciation tax shield**. Pay suppliers late and collect from customers early (his Dell example: collect the receivable first, then buy parts and build the computer).\n\n**Step 4: NPV and the extra adjustments.** NPV is the NPV of the project's FCFs. With cannibalization and lost rent, HomeNet's FCFs are -16.5, 5.1, 7.2, 7.2, 7.2, 2.7 ($M, years 0-5) and NPV at 12% is **$5.03M**, IRR **24.1%** (slides, Tables 8.3 and 8.7; reproduced in the numbers below). Real firms outlast any forecast, so forecast the years you trust and collapse the rest into a **terminal (continuation) value**, a growing perpetuity: **TV_N = FCF_N x (1 + g) / (r - g)**, then divide by **(1 + r)^N** to bring it to today. Where the cutoff year sits is your choice as long as the cash flows and discounting are self-consistent; if the question names one, use it. Other adjustments: forecast annually or quarterly (monthly closing is nearly impossible for a mid-size firm, and the timing error is another reason not to chase decimals); sell an asset and you owe tax on the gain over book value (concept only); **tax loss carryforwards** let past losses offset future taxable income, which has a present value.\n\n**Step 5: analyse the project.** **Make versus buy** compares the NPV of cost (both negative, pick the smaller cost): HomeNet outsourcing -$19.5M beats in-house -$20.1M (the $15-a-unit saving does not repay a $5M plant over four years). **Breakeven** moves one input until NPV = 0 (units 79,759, price $232, unit cost $138, discount rate 24.1% for HomeNet); EBIT = 0 and payback are popular but misleading because they ignore time value (HomeNet's EBIT breakeven of about 32,000 units has NPV of -$11.8M). **Sensitivity** moves one input at a time across its worst-to-best range; units sold dominates (NPV from about -$2.4M to +$12.5M) and net working capital barely matters. **Scenario** moves several at once (price AND volume). Near-zero NPV is \"inconclusive\": \"you can't make a decision that close to 0\". State assumptions up front.\n\n**Source note.** Built from the Nov 2 and Nov 4 recordings, the Nov 2 lesson and every slide of Chapter 8. The Nov 2 lesson's HomeNet figures (FCF $7.92M a year, NPV about $7.6M, IRR about 32%) are for a simplified 4-year case with no cannibalization, no lost rent and no year-5 depreciation tail; they check out for that case but the slides' base case (NPV $5.03M) is the one the professor's breakeven and sensitivity numbers use. Nov 4 is not yet a listed lecture date, so this section is tagged to Nov 2.",
+   "concepts": [
+    {
+     "term": "Capital budget / capital budgeting",
+     "definition": "The capital budget lists the investments a company plans to undertake. Capital budgeting is the process of analysing alternative investments and deciding which to accept, usually by NPV."
+    },
+    {
+     "term": "Incremental earnings",
+     "definition": "The amount by which the firm's earnings are expected to change **because of** the investment decision. If it would happen anyway, it is not incremental."
+    },
+    {
+     "term": "Unlevered net income",
+     "definition": "EBIT x (1 - tax rate): the project's earnings ignoring interest. Leverage (financing) is a separate corporate decision, so interest expense is excluded."
+    },
+    {
+     "term": "EBIT, COGS, SG&A",
+     "definition": "EBIT = earnings before interest and taxes. COGS = cost of goods sold (per-unit cost x units). SG&A = selling, general and administrative overhead."
+    },
+    {
+     "term": "Straight-line depreciation",
+     "definition": "Cost divided equally over the asset's life (7.5M / 5 = 1.5M a year). Depreciation is an accounting entry, not a cash flow; the cash is spent when the asset is bought (capex)."
+    },
+    {
+     "term": "Capital expenditure (capex)",
+     "definition": "Cash spent on equipment or assets. It does not appear as an expense; only its depreciation does. In FCF the full amount is subtracted in the year it is paid."
+    },
+    {
+     "term": "Depreciation tax shield",
+     "definition": "tau x Depreciation: the tax saved because depreciation reduces taxable income. HomeNet: 0.40 x 1.5M = $0.6M a year."
+    },
+    {
+     "term": "Marginal tax rate",
+     "definition": "The tax rate on one more dollar of pre-tax income. A negative tax is a tax credit (HomeNet's year-0 R&D gives +$6M)."
+    },
+    {
+     "term": "Opportunity cost",
+     "definition": "The value of the resource in its best alternative use. An idle lab or building enters the forecast at its market rent; owned equipment is not free either."
+    },
+    {
+     "term": "Cannibalization (project externality)",
+     "definition": "Sales of the new product that displace sales of an existing product. Deduct the lost sales if the new product causes them; if sales were declining anyway they are not incremental."
+    },
+    {
+     "term": "Sunk cost",
+     "definition": "A cost already paid, or payable regardless of the decision (past R&D, fixed overhead, a completed feasibility study). Irrelevant to the forward-looking decision, yet often wrongly included."
+    },
+    {
+     "term": "Net working capital (NWC)",
+     "definition": "Current assets minus current liabilities = cash + inventory + receivables - payables. Building inventory or extending credit uses cash; delaying payables and collecting early free it."
+    },
+    {
+     "term": "Change in NWC",
+     "definition": "NWC_t - NWC_(t-1). An increase is cash out (subtracted in FCF); a decrease is cash in. Working capital is recovered as the project winds down."
+    },
+    {
+     "term": "Free cash flow (FCF)",
+     "definition": "The incremental effect of the project on the firm's available cash: NI + depreciation - capex - change in NWC. NPV uses FCF, not net income."
+    },
+    {
+     "term": "Liquidation / salvage value",
+     "definition": "Cash from selling an asset at the end. After-tax cash flow = sale price - tau x (sale price - book value). He tests the concept, not the maths."
+    },
+    {
+     "term": "Terminal (continuation) value",
+     "definition": "Value at the end of the forecast of all later cash flows, modelled as a growing perpetuity FCF_(N+1)/(r - g), then discounted from year N to today."
+    },
+    {
+     "term": "Tax loss carryforward",
+     "definition": "Past losses that offset future taxable income, so tax is delayed until the losses run out. The delay lowers the present value of taxes."
+    },
+    {
+     "term": "Breakeven analysis",
+     "definition": "Vary one input, holding the others at their best guess, until the key metric (usually NPV) equals zero. Gives the value at which the decision flips."
+    },
+    {
+     "term": "Sensitivity analysis",
+     "definition": "Show how NPV changes as one input moves across its worst-to-best range with everything else held constant. Reveals which assumptions matter most."
+    },
+    {
+     "term": "Scenario analysis",
+     "definition": "Change several inputs simultaneously (for example price and units together) to see NPV under coherent stories such as optimistic, pessimistic or a pricing strategy."
+    },
+    {
+     "term": "Make versus buy",
+     "definition": "Compare the NPV of cost of producing in-house (lower unit cost, upfront plant) with outsourcing. Both are negative; choose the smaller cost."
+    },
+    {
+     "term": "Circle of competence (Buffett)",
+     "definition": "You only have to evaluate businesses you can understand; the size of the circle matters less than knowing its boundary. Forecasts are better inside it."
+    },
+    {
+     "term": "Awareness only: MACRS and Monte Carlo",
+     "definition": "MACRS is accelerated depreciation (more deductions early, so lower taxes sooner). Monte Carlo runs thousands of random scenarios to give a distribution of NPV. Neither is tested."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Incremental net income",
+     "expr": "NI = EBIT x (1 - tau) = (Revenues - Costs - Depreciation) x (1 - tau)",
+     "meaning": "tau = marginal tax rate. Costs are COGS + SG&A (+ R&D when expensed). Interest is excluded. HomeNet year 1 (Table 8.2): (23.5 - 9.5 - 3.0 - 1.5) x 0.6 = 5.7 ($M)."
+    },
+    {
+     "name": "Free cash flow from earnings",
+     "expr": "FCF = NI + Depreciation - CapEx - change in NWC",
+     "meaning": "Add back depreciation (not cash), subtract capex when paid, subtract the increase in NWC. HomeNet year 1: 5.7 + 1.5 - 0 - 2.1 = 5.1 ($M)."
+    },
+    {
+     "name": "Free cash flow, direct (eq. 8.6)",
+     "expr": "FCF = (Rev - Costs) x (1 - tau) - CapEx - change in NWC + tau x Depreciation",
+     "meaning": "Costs exclude depreciation here. tau x Depreciation is the depreciation tax shield. Same answer as the line above."
+    },
+    {
+     "name": "Straight-line depreciation",
+     "expr": "Annual depreciation = Cost / Life",
+     "meaning": "7.5M / 5 years = 1.5M a year. Book value = purchase price - accumulated depreciation."
+    },
+    {
+     "name": "Change in net working capital",
+     "expr": "change in NWC_t = NWC_t - NWC_(t-1);  NWC = Cash + Inventory + Receivables - Payables",
+     "meaning": "Positive change = cash tied up (subtract in FCF). Example 8.4: receivables 15% of sales, payables 15% of COGS: year 1 NWC = 0.15 x 23.5 - 0.15 x 9.5 = 2.1."
+    },
+    {
+     "name": "NPV of a project",
+     "expr": "NPV = sum over t of FCF_t / (1 + r)^t, with FCF_0 undiscounted",
+     "meaning": "FCF_0 = year-0 cash flow. Accept if NPV > 0. HomeNet at 12%: 5.03 ($M)."
+    },
+    {
+     "name": "After-tax cash from an asset sale",
+     "expr": "Sale price - tau x (Sale price - Book value)",
+     "meaning": "Capital gain = sale price - book value. Concept tested, not the arithmetic. Example 8.6: 2.0 - 0.4 x (2.0 - 1.0) = 1.6."
+    },
+    {
+     "name": "Terminal (continuation) value",
+     "expr": "TV_N = FCF_(N+1) / (r - g) = FCF_N x (1 + g) / (r - g);  PV today = TV_N / (1 + r)^N",
+     "meaning": "N = last explicitly forecast year, g = constant long-run growth, r = discount rate (r > g). First perpetuity cash flow is in year N+1. Base Hardware: 1.3 x 1.05 / 0.05 = 27.3."
+    },
+    {
+     "name": "Breakeven",
+     "expr": "Find the input value x* with NPV(x*) = 0",
+     "meaning": "Vary one input, hold the rest at best guess. IRR is the breakeven discount rate. EBIT = 0 is not an NPV breakeven."
+    },
+    {
+     "name": "Make versus buy",
+     "expr": "Choose the option with the smaller PV of cost (the less negative NPV)",
+     "meaning": "PV of cost = sum of after-tax cost flows / (1 + r)^t. HomeNet at 12%: outsource -19.5M, in-house -20.1M."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "stepper",
+     "id": "ch08-capital-budgeting-year1-stepper",
+     "title": "HomeNet year 1: from sales to free cash flow (Tables 8.2 and 8.3, $M)",
+     "frames": [
+      {
+       "title": "Sales net of cannibalization",
+       "text": "100,000 HomeNet units at $260, minus the 25% (25,000 units) that would have bought the existing $100 product.",
+       "math": "100,000 x 260 - 25,000 x 100 = 26.0 - 2.5 = 23.5"
+      },
+      {
+       "title": "COGS net of cannibalized units",
+       "text": "The cannibalized units' cost disappears too. The slide shows 9,500; that implies about $60 a unit on the old product (inferred, not stated).",
+       "math": "11.0 - 1.5 = 9.5"
+      },
+      {
+       "title": "SG&A including lost rent",
+       "text": "Fixed overhead of 2.8 is sunk, but the idle lab's rent is an opportunity cost. Table 8.2 shows 3,000, so 0.2 of lost rent is added.",
+       "math": "2.8 + 0.2 = 3.0"
+      },
+      {
+       "title": "EBIT",
+       "text": "Gross profit 14.0 minus SG&A 3.0 minus depreciation 1.5.",
+       "math": "23.5 - 9.5 - 3.0 - 1.5 = 9.5"
+      },
+      {
+       "title": "Tax and unlevered net income",
+       "text": "40% on EBIT.",
+       "math": "9.5 - 0.4 x 9.5 = 5.7"
+      },
+      {
+       "title": "Add back depreciation",
+       "text": "Not a cash cost.",
+       "math": "5.7 + 1.5 = 7.2"
+      },
+      {
+       "title": "Subtract capex and the increase in NWC",
+       "text": "No capex in year 1. Receivables 3.525 minus payables 1.425 = NWC 2.1, all new in year 1.",
+       "math": "7.2 - 0 - 2.1 = 5.1"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "id": "ch08-capital-budgeting-homenet-timeline",
+     "title": "HomeNet free cash flows (Table 8.3, with cannibalization and lost rent)",
+     "events": [
+      {
+       "when": "Year 0",
+       "title": "R&D after tax plus equipment",
+       "detail": "-15 + 6.0 tax credit - 7.5 capex",
+       "amount": -16500000
+      },
+      {
+       "when": "Year 1",
+       "title": "FCF",
+       "detail": "5.7 + 1.5 - 2.1 NWC build",
+       "amount": 5100000
+      },
+      {
+       "when": "Year 2",
+       "title": "FCF",
+       "detail": "5.7 + 1.5",
+       "amount": 7200000
+      },
+      {
+       "when": "Year 3",
+       "title": "FCF",
+       "detail": "5.7 + 1.5",
+       "amount": 7200000
+      },
+      {
+       "when": "Year 4",
+       "title": "FCF",
+       "detail": "5.7 + 1.5",
+       "amount": 7200000
+      },
+      {
+       "when": "Year 5",
+       "title": "FCF",
+       "detail": "-0.9 + 1.5 + 2.1 NWC recovered",
+       "amount": 2700000
+      }
+     ],
+     "caption": "Slide figures, reproduced in Python. At 12% the NPV is $5.03M and the IRR is 24.1%. Year 5 exists because the equipment's last $1.5M of depreciation and the working capital release both land there."
+    },
+    {
+     "type": "slider",
+     "id": "ch08-capital-budgeting-npv-slider",
+     "title": "HomeNet NPV as the discount rate moves ($M)",
+     "formula": "-16.5 + 5.1/(1+r/100) + 7.2/(1+r/100)^2 + 7.2/(1+r/100)^3 + 7.2/(1+r/100)^4 + 2.7/(1+r/100)^5",
+     "vars": [
+      {
+       "name": "r",
+       "label": "Discount rate",
+       "min": 0,
+       "max": 40,
+       "step": 1,
+       "default": 12,
+       "unit": "%"
+      }
+     ],
+     "output": {
+      "label": "NPV",
+      "format": "number",
+      "decimals": 2,
+      "unit": "$M"
+     },
+     "plot": {
+      "x": "r",
+      "range": [
+       0,
+       40
+      ],
+      "yLabel": "NPV ($M)",
+      "zeroLine": true
+     },
+     "caption": "At 12% NPV is 5.03. The line crosses zero at about 24.1%: that is the IRR and the breakeven discount rate. The professor's reading: if you believe the rate stays below 24.1%, NPV is positive, so you need not pin the rate down exactly."
+    },
+    {
+     "type": "chart",
+     "id": "ch08-capital-budgeting-tornado",
+     "kind": "bar",
+     "title": "Sensitivity: HomeNet NPV at each input's worst and best case ($M, base case 5.03)",
+     "data": [
+      {
+       "input": "Units sold (70k / 130k)",
+       "Worst case": -2.42,
+       "Best case": 12.48
+      },
+      {
+       "input": "Sale price ($240 / $280)",
+       "Worst case": 1.48,
+       "Best case": 8.57
+      },
+      {
+       "input": "Cost of goods ($120 / $100)",
+       "Worst case": 3.25,
+       "Best case": 6.8
+      },
+      {
+       "input": "Cost of capital (15% / 10%)",
+       "Worst case": 3.57,
+       "Best case": 6.09
+      },
+      {
+       "input": "Cannibalization (40% / 10%)",
+       "Worst case": 3.96,
+       "Best case": 6.09
+      },
+      {
+       "input": "NWC ($3.0M / $1.6M)",
+       "Worst case": 4.73,
+       "Best case": 5.19
+      }
+     ],
+     "x": "input",
+     "y": [
+      "Worst case",
+      "Best case"
+     ],
+     "xLabel": "Input varied (others held at best guess)",
+     "yLabel": "Project NPV ($M)",
+     "caption": "Rebuilt from Table 8.9's ranges with a model that reproduces the slide's base case, breakevens and Figure 8.1. Units sold swings NPV most (professor: from about +$12M to losing $2M); net working capital barely moves it (about 4.7 to 5.2)."
+    },
+    {
+     "type": "compare",
+     "id": "ch08-capital-budgeting-makebuy",
+     "title": "Make versus buy (Table 8.6, NPV of cost at 12%, $M)",
+     "columns": [
+      "In-house (make)",
+      "Outsource (buy)"
+     ],
+     "highlight": 1,
+     "rows": [
+      {
+       "label": "Cost per unit",
+       "cells": [
+        "$95",
+        "$110"
+       ]
+      },
+      {
+       "label": "Up-front plant",
+       "cells": [
+        "$5M (expensed year 0, 40% tax shield: -3.0 after tax)",
+        "None"
+       ]
+      },
+      {
+       "label": "After-tax cost, years 1-4",
+       "cells": [
+        "-5.7 a year plus working capital",
+        "-6.6 a year"
+       ]
+      },
+      {
+       "label": "Working capital",
+       "cells": [
+        "Inventory 1 month (0.79) less payables 15% of COGS (1.425): NWC -0.633",
+        "Payables 15% of COGS: 1.65 financed by suppliers"
+       ]
+      },
+      {
+       "label": "NPV of cost",
+       "cells": [
+        "-20.1",
+        "-19.5"
+       ]
+      },
+      {
+       "label": "Decision",
+       "cells": [
+        "Larger cost",
+        "Smaller cost: choose"
+       ]
+      }
+     ],
+     "caption": "Both numbers are costs, so the less negative one wins. The $15 a unit saving (about $1.5M a year) does not repay the plant over four years; with a 20-year life the answer could flip. The professor will not test this level of detail."
+    },
+    {
+     "type": "sortOrMatch",
+     "id": "ch08-capital-budgeting-include-exclude",
+     "mode": "match",
+     "prompt": "Does each item belong in a new product's incremental free cash flow?",
+     "targets": [
+      "Include",
+      "Exclude"
+     ],
+     "items": [
+      {
+       "label": "Market rent on an empty building the project will use",
+       "target": 0
+      },
+      {
+       "label": "Lost sales of an existing product the new one displaces",
+       "target": 0
+      },
+      {
+       "label": "Increase in inventory and receivables",
+       "target": 0
+      },
+      {
+       "label": "R&D spent in prior years",
+       "target": 1
+      },
+      {
+       "label": "Interest on the loan used to fund the project",
+       "target": 1
+      },
+      {
+       "label": "Fixed overhead the firm pays either way",
+       "target": 1
+      }
+     ],
+     "why": "Opportunity cost, cannibalization and working capital are caused by the decision. Past R&D and fixed overhead are sunk; interest is a financing decision."
+    },
+    {
+     "type": "compare",
+     "id": "ch08-capital-budgeting-risk-tools",
+     "title": "Breakeven, sensitivity and scenario analysis",
+     "columns": [
+      "Breakeven",
+      "Sensitivity",
+      "Scenario"
+     ],
+     "rows": [
+      {
+       "label": "What moves",
+       "cells": [
+        "One input, until the metric hits zero",
+        "One input at a time across worst-to-best",
+        "Several inputs together"
+       ]
+      },
+      {
+       "label": "Question answered",
+       "cells": [
+        "How wrong can this input be before NPV turns negative?",
+        "Which assumption drives NPV?",
+        "What is NPV under a coherent story?"
+       ]
+      },
+      {
+       "label": "HomeNet result",
+       "cells": [
+        "Units 79,759; price $232; cost $138; rate 24.1%",
+        "Units sold dominates; NWC barely matters",
+        "$245 and 110k units: NPV 4.58M; $275 and 90k: 4.94M; base 5.03M"
+       ]
+      },
+      {
+       "label": "Use",
+       "cells": [
+        "Frame the decision around a threshold",
+        "Spend research effort on the big drivers",
+        "Compare strategies (premium, standard, low-cost)"
+       ]
+      }
+     ],
+     "caption": "All three numbers are from Tables 8.8-8.10 and reproduced in Python. Raising the price to $275 and cutting the units to 90,000 lowered NPV, and so did cutting to $245: the base strategy was best."
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "HomeNet: forecast to FCF to NPV and IRR (Tables 8.2, 8.3, 8.7)",
+     "prompt": "HomeNet (4-year life) has 100,000 units a year at $260, COGS $110, SG&A $2.8M, $15M R&D in year 0 and $7.5M equipment depreciated straight-line over 5 years, 40% tax. 25% of sales cannibalize an existing $100 product (unit cost about $60, inferred), the lab's lost rent is $0.2M a year, and net working capital is receivables 15% of sales minus payables 15% of COGS. Find free cash flow for years 0 to 5 and the NPV at 12%.",
+     "steps": [
+      {
+       "title": "Year 0",
+       "text": "R&D is expensed, so it shows up as a tax credit: -15 x (1 - 0.4) = -9.0. Equipment is a cash outflow, not an expense.",
+       "math": "-9.0 + 0 dep - 7.5 capex - 0 NWC = -16.5"
+      },
+      {
+       "title": "Years 1 to 4: net income",
+       "text": "Sales 23.5, COGS 9.5, SG&A 3.0, depreciation 1.5 give EBIT 9.5 and net income 5.7.",
+       "math": "9.5 x (1 - 0.4) = 5.7"
+      },
+      {
+       "title": "Years 1 to 4: FCF",
+       "text": "Add back 1.5 of depreciation. Net working capital rises 2.1 in year 1 and then stays constant.",
+       "math": "Year 1: 5.7 + 1.5 - 2.1 = 5.1;  Years 2-4: 5.7 + 1.5 = 7.2"
+      },
+      {
+       "title": "Year 5",
+       "text": "Only the last 1.5 of depreciation remains (EBIT -1.5, tax +0.6, net income -0.9) and the 2.1 of working capital is released.",
+       "math": "-0.9 + 1.5 + 2.1 = 2.7"
+      },
+      {
+       "title": "Discount at 12%",
+       "text": "Each flow is divided by its own (1.12)^t.",
+       "math": "-16.5 + 4.554 + 5.740 + 5.125 + 4.576 + 1.532 = 5.03"
+      },
+      {
+       "title": "Breakeven discount rate",
+       "text": "The rate that makes NPV zero is the IRR; found by trial and error or a solver.",
+       "math": "IRR = 24.1%"
+      }
+     ],
+     "answer": "HomeNet's FCFs are -16.5, 5.1, 7.2, 7.2, 7.2, 2.7 ($M) and NPV at 12% is about **+$5.03M**, so accept. Because 24.1% is well above any plausible discount rate, the decision is robust to the rate."
+    },
+    {
+     "title": "Two routes to the same FCF, and the depreciation tax shield (simplified HomeNet)",
+     "prompt": "Use the simplified HomeNet: no cannibalization, no lost rent, no working capital change. Revenue $26.0M, COGS $11.0M, SG&A $2.8M, depreciation $1.5M, tax 40%. Find year-1 FCF by (a) net income plus depreciation and (b) the direct formula, and identify the depreciation tax shield.",
+     "steps": [
+      {
+       "title": "Route (a): through net income",
+       "text": "EBIT = 26.0 - 11.0 - 2.8 - 1.5 = 10.7; tax 4.28; net income 6.42; add back 1.5.",
+       "math": "6.42 + 1.5 = 7.92"
+      },
+      {
+       "title": "Route (b): direct formula",
+       "text": "Pay tax on revenue minus cash costs, then add back the tax that depreciation saves.",
+       "math": "(26.0 - 11.0 - 2.8) x 0.6 + 0.4 x 1.5 = 7.32 + 0.60 = 7.92"
+      },
+      {
+       "title": "Shield",
+       "text": "Depreciation lowers taxable income by 1.5, saving 40% of it every year.",
+       "math": "0.4 x 1.5 = 0.60 a year"
+      },
+      {
+       "title": "Reconcile with the Nov 2 lesson",
+       "text": "Over four years at 12% these flows give NPV 7.56 (about $7.6M) and IRR about 32%, the lesson's figures, for this simplified case only.",
+       "math": "-16.5 + 7.92 x 3.0373 = 7.56"
+      }
+     ],
+     "answer": "Both routes give **$7.92M**. The depreciation tax shield is **$0.6M a year**. The lesson's +$7.6M NPV is this simplified case; the slides' fuller base case is $5.03M."
+    },
+    {
+     "title": "Terminal value: Base Hardware (Example 8.7) and the timing check",
+     "prompt": "New stores have FCFs (in $M) of -10.5, -5.5, 0.8, 1.2, 1.3 in years 0 to 4. After year 4 FCF grows 5% a year forever and the cost of capital is 10%. Find the continuation value at year 4 and the NPV.",
+     "steps": [
+      {
+       "title": "Continuation value at year 4",
+       "text": "The first perpetuity cash flow is in year 5: FCF_4 x (1 + g). A growing perpetuity values flows one period before the first one, so this lands in year 4.",
+       "math": "TV_4 = 1.3 x 1.05 / (0.10 - 0.05) = 1.365 / 0.05 = 27.3"
+      },
+      {
+       "title": "Add it to year 4",
+       "text": "The terminal value joins the year-4 cash flow: 1.3 + 27.3 = 28.6.",
+       "math": "FCF_4 + TV_4 = 28.6"
+      },
+      {
+       "title": "Discount everything",
+       "text": "Each year gets its own (1.10)^t, including the terminal value.",
+       "math": "NPV = -10.5 - 5.5/1.1 + 0.8/1.21 + 1.2/1.331 + 28.6/1.4641 = 5.597"
+      },
+      {
+       "title": "Timing check: stand at year 3 instead",
+       "text": "Treat the year-4 flow of 1.3 as the first perpetuity cash flow: TV_3 = 1.3 / 0.05 = 26.0, added to FCF_3 and discounted three years. Compare the value of the year-3 and year-4 pieces both ways.",
+       "math": "Stand at year 3: (1.2 + 26.0)/1.331 = 20.436.  Stand at year 4: 1.2/1.331 + 28.6/1.4641 = 0.902 + 19.534 = 20.436"
+      }
+     ],
+     "answer": "Continuation value at year 4 is **$27.3M**, NPV **$5.597M**. Standing at year 3 gives the same NPV: pick the cutoff, but keep the numerator year and the discount exponent consistent. Note the terminal value (27.3 of 28.6 in year 4) is the bulk of the value."
+    },
+    {
+     "title": "Tax loss carryforward: when do taxes start, and what is the delay worth?",
+     "prompt": "Verian has $100M of tax loss carryforwards and earns $30M a year pre-tax from now on (Example 8.8). (a) When does it first pay tax? (b) Illustrative extension, not from the slides: at a 40% tax rate and a 10% discount rate, what is the present value of the tax the carryforward saves?",
+     "steps": [
+      {
+       "title": "Use the losses each year",
+       "text": "Each year income is offset until the 100 runs out.",
+       "math": "Yr 1: 30 -> 0 taxable; Yr 2: 30 -> 0; Yr 3: 30 -> 0; Yr 4: only 10 of loss left -> 20 taxable; Yr 5 on: 30"
+      },
+      {
+       "title": "First tax year",
+       "text": "Taxable income is zero for three years.",
+       "math": "First tax in year 4, on 20 of income"
+      },
+      {
+       "title": "Tax saved each year (illustrative 40%)",
+       "text": "The saving is 40% of the income sheltered.",
+       "math": "0.4 x 30 = 12 in years 1-3; 0.4 x 10 = 4 in year 4"
+      },
+      {
+       "title": "Present value at 10%",
+       "text": "Discount each saving.",
+       "math": "12/1.1 + 12/1.21 + 12/1.331 + 4/1.4641 = 32.57"
+      }
+     ],
+     "answer": "Verian first pays tax in **year 4**. In the illustrative extension the carryforward is worth about **$32.6M** in present value (40M undiscounted), which is why firms sometimes approximate it with a lower marginal tax rate."
+    }
+   ],
+   "pitfalls": [
+    "**Treating net income as cash.** FCF is not net income. Add depreciation back and subtract capex when it is spent; the $7.5M leaves the bank in year 0 even though the income statement only shows $1.5M a year.",
+    "**Sign of working capital.** An *increase* in NWC uses cash and is subtracted; a decrease adds cash. NWC is recovered at the end of the project (HomeNet year 5). Remember it is the **change**, not the level.",
+    "**Sunk costs sneaking in.** Past R&D, fixed overhead, an already-paid feasibility study: all out. The year-0 R&D that is being spent now is in. The professor expects you to notice the behavioural trap too: executives fund negative-NPV projects to avoid admitting a loss.",
+    "**Forgetting what is incremental.** Idle space needs its market rent (opportunity cost); cannibalized sales must be deducted (unless they were going to be lost anyway); interest expense is not part of the project.",
+    "**Terminal value timing.** The numerator is FCF one year after the cutoff (FCF_N x (1 + g)), and you must still divide by (1 + r)^N. He: \"either one is right as long as you specify\" the cutoff, but be self-consistent.",
+    "**EBIT = 0 or payback as the decision rule.** Both ignore time value; HomeNet at EBIT breakeven still has NPV of -$11.8M. In make-versus-buy both options are costs: pick the smaller, do not reject both.",
+    "**False precision.** A near-zero NPV is inconclusive; the answer should be read in round numbers. Do not average away the assumptions: state them first.",
+    "**Slide typo.** Figure 8.2 (slide 50) calls the equal-NPV curve \"NPV = $50M\" in a callout while the axis label says $5.0 million. The correct figure is $5.0M (base NPV is $5.03M)."
+   ],
+   "quotes": [
+    {
+     "date": "2026-11-02",
+     "quote": "at most this could be a single question on the final",
+     "why": "His own cap on HomeNet-style forecasting, so do not over-invest in accounting detail; do invest in the concepts and the terminal-value timing."
+    },
+    {
+     "date": "2026-11-02",
+     "quote": "The fact that the lab is sitting there as empty doesn't mean you get it for free.",
+     "why": "Opportunity cost: a free asset still enters the forecast at its market rent."
+    },
+    {
+     "date": "2026-11-02",
+     "quote": "And all the past R&D does not matter.",
+     "why": "The sunk-cost rule in one line; the year-0 R&D being spent now is the exception that is included."
+    },
+    {
+     "date": "2026-11-02",
+     "quote": "I will test you on the concept, but I'm not going to do the math.",
+     "why": "Liquidation or salvage value: know why an asset sale adds an after-tax cash flow, not the formula arithmetic."
+    },
+    {
+     "date": "2026-11-02",
+     "quote": "So either one is right as long as you specify, and the difference will be in the denominator once you discount it back to 0.",
+     "why": "Terminal value timing: you choose where the cutoff sits, but numerator and discounting must match."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "And if you remember anything from this class is you don't want negative NPV.",
+     "why": "Why EBIT = 0 breakeven is a faulty rule: a dollar of positive EBIT can still be a large negative NPV."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "you can't make a decision that close to 0.",
+     "why": "Near-zero NPV is inconclusive. Read round numbers and state assumptions up front."
+    }
+   ],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-sunk",
+     "q": "A firm paid a non-refundable $4M for a market study last year and now decides whether to launch the product. In the incremental free cash flow forecast the $4M should be:",
+     "options": [
+      "Subtracted in year 0 as a real cost of the project",
+      "Left out, because it is paid whether or not the project goes ahead",
+      "Spread across the project's life as extra annual depreciation",
+      "Included only when the project's NPV is positive without it",
+      "Added back in year 0 as a tax shield on the project's R&D"
+     ],
+     "answer": 1,
+     "why": "Sunk costs are paid regardless of the decision, so they are irrelevant. The professor: 'all the past R&D does not matter'. Subtracting it, depreciating it or conditioning on NPV all let a sunk cost influence the choice."
+    },
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-fcf",
+     "q": "A project has net income $3.0M, depreciation $1.0M, capex $0.5M, and net working capital rises by $0.4M. What is free cash flow?",
+     "options": [
+      "$2.1M",
+      "$3.9M",
+      "$3.6M",
+      "$3.1M",
+      "$1.1M"
+     ],
+     "answer": 3,
+     "why": "FCF = 3.0 + 1.0 - 0.5 - 0.4 = 3.1. $2.1M forgets to add back depreciation; $3.9M adds the NWC increase; $3.6M forgets capex; $1.1M subtracts depreciation instead of adding it."
+    },
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-shield",
+     "q": "A $9M machine is depreciated straight-line over 6 years and the tax rate is 35%. What is the annual depreciation tax shield?",
+     "options": [
+      "$0.525M",
+      "$1.500M",
+      "$0.975M",
+      "$3.150M",
+      "$5.850M"
+     ],
+     "answer": 0,
+     "why": "Depreciation = 9 / 6 = 1.5 a year; shield = 0.35 x 1.5 = 0.525. $1.5M is the depreciation itself; $0.975M is 1.5 x 0.65 (the after-tax depreciation, not the saving); $3.15M = 9 x 0.35 and $5.85M = 9 x 0.65 ignore the 6-year life."
+    },
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-terminal",
+     "q": "A firm forecasts FCF explicitly for years 1 to 6, then expects FCF to grow at g forever. To value everything after year 6 you should:",
+     "options": [
+      "Use FCF6 / (r - g), then divide by (1 + r)^7",
+      "Use FCF6 x (1 + g) / (r - g), with no further discounting",
+      "Use FCF6 x (1 + g) / (r - g), then divide by (1 + r)^6",
+      "Use FCF6 x (1 + g) / (r + g), then divide by (1 + r)^6",
+      "Use FCF7 / (r - g), then divide by (1 + r)^7"
+     ],
+     "answer": 2,
+     "why": "The first perpetuity flow is FCF7 = FCF6 x (1 + g), the formula values it one period earlier, at year 6, and that value must still be discounted six years. The other choices omit (1 + g), skip discounting, use r + g, or discount seven years."
+    },
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-ebit",
+     "q": "Why did the professor call 'EBIT = 0' a faulty breakeven for a project?",
+     "options": [
+      "EBIT is measured before tax, so the breakeven is overstated",
+      "EBIT includes interest expense, which is not a project cost",
+      "It ignores the up-front investment and time value, so NPV is still very negative",
+      "EBIT breakeven always lies above the NPV breakeven",
+      "EBIT is computed after depreciation, which is a cash cost"
+     ],
+     "answer": 2,
+     "why": "At EBIT = 0 the project earns nothing to repay its investment: HomeNet's NPV there is about -$11.8M. EBIT breakeven (about 32,000 units) lies below, not above, the NPV breakeven (79,759 units); interest is excluded from EBIT, and depreciation is not a cash cost."
+    },
+    {
+     "type": "mcq",
+     "id": "ch08-capital-budgeting-check-scenario",
+     "q": "HomeNet analysts want the NPV if the price rises to $275 and units sold fall to 90,000 at the same time. This is:",
+     "options": [
+      "Sensitivity analysis",
+      "Scenario analysis",
+      "Breakeven analysis",
+      "Make-versus-buy analysis",
+      "An IRR calculation"
+     ],
+     "answer": 1,
+     "why": "Changing several inputs together is scenario analysis (NPV $4.94M here). Sensitivity moves one input at a time; breakeven finds where NPV = 0; make-versus-buy compares costs; IRR is a rate, not an analysis of inputs."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch08-q1",
+   "sectionIds": [
+    "ch08-capital-budgeting"
+   ],
+   "title": "Roasting machine: year-1 free cash flow (new setting)",
+   "setup": "A cafe chain considers a $120,000 coffee-roasting machine (straight-line over 5 years to zero value) installed in a back room that could otherwise be rented out for $12,000 a year. The cafe already paid an $8,000 feasibility study. The roaster is expected to add $150,000 of revenue and $70,000 of cash operating costs in year 1 (excluding the rent), and net working capital rises by $10,000 in year 1. The tax rate is 30%.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the project's incremental free cash flow in year 1? Pick the closest. (A) $53,200 (B) $20,800 (C) $44,800 (D) $36,800 (E) $54,800",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Depreciation = 120,000 / 5 = 24,000. The lost rent is an opportunity cost (include 12,000); the $8,000 study is sunk (exclude); the $120,000 is capex in year 0, not year 1. EBIT = 150,000 - 70,000 - 12,000 - 24,000 = 44,000. Net income = 44,000 x 0.70 = 30,800. FCF = 30,800 + 24,000 - 0 - 10,000 = 44,800. (A) omits the rent; (B) forgets to add back depreciation; (D) subtracts the sunk study; (E) ignores the working-capital build. **(C)**"
+   ],
+   "rubric": [
+    "Rent included as opportunity cost",
+    "Sunk study excluded",
+    "Depreciation 24,000 added back",
+    "NWC increase subtracted, no capex in year 1",
+    "Picks (C)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch08-q2",
+   "sectionIds": [
+    "ch08-capital-budgeting"
+   ],
+   "title": "Terminal value in a project NPV (new setting)",
+   "setup": "A project (amounts in $ thousands) has free cash flows of -300 today, then 40, 60 and 80 at the end of years 1, 2 and 3. After year 3 free cash flow is expected to grow 3% a year forever. The discount rate is 10%.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the project's NPV? Pick the closest. (A) $1,023 (B) $705 (C) $322 (D) $730 (E) $650",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Terminal value at year 3 = FCF3 x (1 + g) / (r - g) = 80 x 1.03 / 0.07 = 1,177.1. Its present value = 1,177.1 / 1.1^3 = 884.4. The explicit flows give -300 + 40/1.1 + 60/1.21 + 80/1.331 = -153.9. NPV = -153.9 + 884.4 = 730.5, about 730. (A) forgets to discount the terminal value; (B) omits (1 + g); (C) uses r + g; (E) discounts the terminal value four years. **(D)**"
+   ],
+   "rubric": [
+    "Terminal value uses FCF3 x (1 + g) / (r - g)",
+    "Terminal value discounted three years",
+    "Explicit flows discounted with their own n",
+    "Picks (D)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch08-q3",
+   "sectionIds": [
+    "ch08-capital-budgeting"
+   ],
+   "title": "What belongs in the forecast? (new setting, concept)",
+   "setup": "A bank is deciding whether to launch a mobile-payments app. Candidate items: (i) $1.5M paid last year to a consultant, non-refundable; (ii) fee income the bank will lose on its existing online-payments product because app users would otherwise have used it; (iii) interest on the loan the bank will take out to fund the launch; (iv) the market rent on the empty floor the app team will occupy, which could be leased out; (v) head-office rent and executive salaries that stay the same either way.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "Which items belong in the app's incremental free cash flow? (A) (i) and (iii) (B) (ii) and (iv) (C) (ii), (iii) and (v) (D) (i), (ii) and (iv) (E) (iv) and (v)",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Include (ii), cannibalization caused by the app, and (iv), the opportunity cost of the floor. Exclude (i), a sunk cost; (iii), interest, a financing decision kept out of project cash flows; and (v), fixed overhead paid regardless. That is items (ii) and (iv). **(B)**"
+   ],
+   "rubric": [
+    "Cannibalization included",
+    "Opportunity cost included",
+    "Sunk cost, interest and fixed overhead excluded",
+    "Picks (B)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch08-q4",
+   "sectionIds": [
+    "ch08-capital-budgeting"
+   ],
+   "title": "Tax loss carryforward timeline (new numbers)",
+   "setup": "A firm has $60M of tax loss carryforwards. From now on it earns $25M of pre-tax income each year, and its tax rate is 40%. Losses are used against income as early as possible.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "In which year does it first pay tax, and how much? Pick the closest. (A) Year 4, $10.0M (B) Year 3, $15.0M (C) Year 3, $10.0M (D) Year 4, $6.0M (E) Year 3, $6.0M",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Years 1 and 2 use 25 + 25 = 50 of the 60, so taxable income is zero. In year 3 only 10 of loss is left, so taxable income is 25 - 10 = 15 and tax is 0.40 x 15 = $6.0M. (A) and (D) assume the losses last through year 3; (B) forgets the tax rate; (C) taxes the full 25. **(E)**"
+   ],
+   "rubric": [
+    "Losses used 25, 25, then 10",
+    "Taxable income of 15 in year 3",
+    "40% applied to taxable income only",
+    "Picks (E)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch08-q5",
+   "sectionIds": [
+    "ch08-capital-budgeting"
+   ],
+   "title": "Make versus buy with a simple plant (new setting)",
+   "setup": "A firm needs 150,000 units a year for 3 years. It can buy them for $50 each, or make them for $40 each after spending $2M on a plant today. Ignore taxes and working capital; the discount rate is 10% and costs arrive at year-ends.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "Which is cheaper in present value, and by how much? Pick the closest. (A) Make, cheaper by $1.7M (B) Buy, cheaper by $1.7M (C) Make, cheaper by $2.5M (D) Make, cheaper by $3.7M (E) Make, cheaper by $1.9M",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Buy: 150,000 x 50 = $7.5M a year; PV = 7.5 x 2.4869 = $18.65M. Make: 150,000 x 40 = $6.0M a year; PV = 2 + 6.0 x 2.4869 = $16.92M. Make is cheaper by 18.65 - 16.92 = $1.73M. (B) flips the answer; (C) uses undiscounted totals (22.5 vs 20.0); (D) leaves out the plant; (E) discounts the plant as if it were paid next year. **(A)**"
+   ],
+   "rubric": [
+    "Both options valued as PV of cost",
+    "Plant at date 0 undiscounted",
+    "Picks the smaller PV of cost, (A)"
+   ],
+   "difficulty": 2
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Incremental earnings",
+   "back": "What a project adds to the firm's earnings that can be tied directly to the decision to take it. Cash that would happen anyway is excluded."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "FCF from net income",
+   "back": "FCF = NI + depreciation - capex - change in NWC. Direct form: (Rev - Costs)(1 - tau) - CapEx - change in NWC + tau x Depreciation."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Depreciation tax shield",
+   "back": "tau x Depreciation. $1.5M depreciation at 40% saves $0.6M of tax a year; depreciation itself is not cash."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Opportunity cost vs sunk cost vs cannibalization",
+   "back": "Opportunity cost: include (best alternative use, e.g. market rent). Cannibalization: include (lost sales caused by the project). Sunk cost: exclude (paid anyway)."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Change in NWC sign",
+   "back": "An increase in NWC (inventory, receivables) is cash out and subtracted from FCF; a decrease is cash in. NWC = current assets - current liabilities."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Terminal value timing",
+   "back": "TV_N = FCF_N x (1 + g) / (r - g), then divide by (1 + r)^N. First perpetuity cash flow is in year N + 1; any cutoff works if consistent."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Make vs buy",
+   "back": "Compare NPV of cost; both are negative; choose the smaller cost. HomeNet: outsource -19.5M vs in-house -20.1M."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "front": "Breakeven, sensitivity, scenario",
+   "back": "Breakeven: vary one input until NPV = 0. Sensitivity: vary one input across a range. Scenario: vary several together. EBIT = 0 and payback are flawed breakevens."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can turn a project forecast (revenue, COGS, SG&A, depreciation, tax) into incremental net income and then into free cash flow, including the sign of the working-capital change."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can decide whether an item belongs in incremental cash flows: opportunity cost and cannibalization in; sunk costs, fixed overhead and interest out."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can compute the depreciation tax shield and add the year-0 capex and R&D treatment correctly."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can value a terminal (continuation) value as a growing perpetuity, say which year the first cash flow falls in, and discount it to today."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can explain tax loss carryforwards, and why breakeven, sensitivity and scenario analysis differ and why EBIT = 0 or payback is a poor decision rule."
+  },
+  {
+   "sectionId": "ch08-capital-budgeting",
+   "item": "I can compare make versus buy on the NPV of cost and explain why the smaller cost wins."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 8: incremental FCF",
+   "lines": [
+    "Only incremental cash flows count. In: opportunity cost (market rent), cannibalization, NWC build, year-0 R&D (after-tax). Out: sunk cost, fixed overhead, interest.",
+    "NI = EBIT(1 - t) = (Rev - Costs - Dep)(1 - t).  FCF = NI + Dep - CapEx - dNWC.",
+    "Direct: FCF = (Rev - Costs)(1 - t) - CapEx - dNWC + t x Dep  (t x Dep = depreciation tax shield).",
+    "Straight-line Dep = cost / life. Capex is cash in year 0; only depreciation hits the income statement.",
+    "NWC = CA - CL = cash + inventory + receivables - payables. Increase = cash out; recovered at the end.",
+    "HomeNet (12%): FCF -16.5, 5.1, 7.2, 7.2, 7.2, 2.7 -> NPV 5.03M, IRR 24.1%. Simplified (no cannibalization): FCF 7.92, NPV 7.56M."
+   ]
+  },
+  {
+   "heading": "Ch 8: terminal value and analysis",
+   "lines": [
+    "TV_N = FCF_N(1 + g)/(r - g); value today = TV_N/(1 + r)^N. First perpetuity flow in year N + 1. Base Hardware: 27.3 at yr 4, NPV 5.597.",
+    "Tax loss carryforward: losses offset income until used up; tax delayed, PV of tax falls. Verian: 100M vs 30M/yr -> first tax year 4.",
+    "After-tax asset sale = Price - t(Price - Book). Concept only.",
+    "Make vs buy: compare NPV of cost, pick the smaller. HomeNet: outsource -19.5M vs in-house -20.1M.",
+    "Breakeven: one input to NPV = 0 (units 79,759; price $232; COGS $138; r 24.1%). Sensitivity: units sold dominates, NWC tiny. Scenario: several inputs together."
+   ]
+  },
+  {
+   "heading": "Ch 8: traps",
+   "lines": [
+    "NI is not cash: add back dep, subtract capex.",
+    "dNWC sign: increase is cash OUT.",
+    "Terminal value: forgot (1 + g) or forgot to discount.",
+    "EBIT = 0 and payback ignore time value (HomeNet EBIT breakeven NPV = -11.8M).",
+    "Near-zero NPV is inconclusive; state assumptions first. Not tested: MACRS, salvage maths, Monte Carlo."
+   ]
+  }
+ ]
+}

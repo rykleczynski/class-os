@@ -1,0 +1,1109 @@
+{
+ "sections": [
+  {
+   "id": "ch12-cost-of-capital",
+   "title": "Ch 12: Estimating the cost of capital (beta)",
+   "lectures": [
+    "2026-11-04"
+   ],
+   "weight": "high",
+   "weightWhy": "Stated by the professor's Dec 1 final-exam notes (course-files/ECON 106F (Fall, 2026) - Notes for Final Exam.pdf): the exam is comprehensive, all multiple choice (about 35-40 questions, 2 hours), covers 'Chapter 13 and everything before that', and roughly 60-70%+ of questions come from material after the midterm. Ch 12 is post-midterm material, and the assigned book questions (12-1, 12-2, 12-4, 12-5, 12-6, 12-10) are all calculation or short-concept items that convert directly to multiple choice. No recording exists, so this chapter rests on the slides alone. Dated Nov 4 only as the nearest dated lecture (the slides carry no lecture date). Priority inside the chapter: the SML cost of equity, market-cap weights, beta and alpha from returns, debt cost and unlevering come first; WACC detail was described on Nov 4 as beyond the course, so treat it as lower risk.",
+   "summary": "**Source.** Built from the posted slides (Econ 106F Chapter 12 final.pdf, all 62 pages; image-only formula and example pages read directly). There is no recording and no lesson for this lecture: Ryan stopped attending after Nov 4. So there are no professor quotes here, only what the slides and their Berk textbook examples show, taught from scratch. This chapter sits on Chapters 10 and 11 (beta, the SML, the market portfolio); read those sections first.\n\n**The big idea.** Chapter 11 gave the pricing rule, E[R_i] = r_f + beta_i x (E[R_mkt] - r_f). Chapter 12 turns it into a *cost of capital*: the return investors demand for an investment is the expected return of other investments with the **same beta**, so the cost of capital of a project is set by its **market (systematic) risk**, not by its total volatility. Everything in the chapter is a way of finding the right beta and the right rates to plug in: for equity (12.1-12.3), for debt (12.4), for a project (12.5-12.6), and for a blend of the two (WACC).\n\n**12.1 The equity cost of capital (slides 5-7).** The SML is the estimator: r_i = r_f + beta_i x (E[R_mkt] - r_f), where (E[R_mkt] - r_f) is the market risk premium and beta_i x that premium is the risk premium for security i. Slide Example 12.1: eBay (volatility 30%, beta 1.45) and UPS (volatility 35%, beta 0.79), r_f = 3%, E[R_mkt] = 8%. UPS has more *total* risk (volatility); eBay has more *market* risk (beta). eBay: 3% + 1.45 x 5% = 10.25%. UPS: 3% + 0.79 x 5% = 6.95%. The slide's takeaway, highlighted: **market (systematic) risk determines your cost of capital**, so the less volatile eBay has the higher cost of equity.\n\n**12.2 The market portfolio (slides 8-13).** Market capitalization MV_i = N_i x P_i (shares outstanding x price). A **value-weighted portfolio** holds each security in proportion to its market cap: x_i = MV_i / (sum of all MV_j). It is a **passive portfolio**: it is not rebalanced when prices change, because price changes move every holding's value in step with its weight. If you hold the market and one stock's price falls, you make no trades. **Market indexes:** the **S&P 500** (value-weighted, 500 largest US stocks) is what practitioners use as the market proxy even though it is not the true market portfolio; the **Wilshire 5000** is a value-weighted index of all US stocks on the major exchanges; the **Dow Jones Industrial Average** is **price-weighted** (30 large industrial stocks), not value-weighted. **Inputs:** the risk-free rate is the yield on US Treasuries (surveys: most practitioners use 10- to 30-year Treasuries). The market risk premium is estimated from the historical average excess return of the market over the risk-free rate. Table 12.1 (slide 12): S&P 500 excess return over the one-year Treasury 7.7% (1926-2012) and 5.5% (1962-2012); over the ten-year Treasury 5.9% and 3.8%. The slide gives two drawbacks of history: **standard errors are large** and it is **backward looking**, so it may not match current expectations. (Slide 13 is headed \"a fundamental approach\" but contains only those two drawbacks; no fundamental method is given, so none is sourced here.)\n\n**12.3 Beta estimation (slides 14-21, appendix 55-61).** Beta is the expected % change in the security's excess return for a 1% change in the market's excess return. Estimate it with a **linear regression** of the stock's excess returns on the market's excess returns (slide 18): (R_i - r_f) = alpha_i + beta_i (R_mkt - r_f) + epsilon_i. **beta_i is the slope of the best-fitting line** (market risk); **alpha_i is the intercept**, a risk-adjusted performance measure: positive means the stock did better than the CAPM predicted (above the SML), negative means below it; in a purely efficient market alpha = 0, and in the real world finding alpha is a matter of investment skill. **epsilon_i is the error term**: the deviation of each point from the line, zero on average; it is **idiosyncratic (diversifiable) risk**. Because E[epsilon] = 0, E[R_i] = r_f + beta_i (E[R_mkt] - r_f) + alpha. Slide numbers for Cisco: Fig 12.2 (monthly excess returns 2000-2012) shows a fitted line y = 1.5968x - 0.0022 with R-squared 0.439; slide 20 says a regression on monthly returns 1996-2009 gives beta 1.80 and alpha 1.2%. **Practical points (appendix):** use at least two years of weekly or five years of monthly returns; the S&P 500 is the usual market proxy (NYSE Composite and Wilshire 5000 are others); betas **vary over time**, so many practitioners prefer **average industry betas** to single-stock betas; betas tend to **regress toward 1.0**, so an **adjusted beta = (2/3) x beta + (1/3) x 1.0** (slide 58); estimates are **sensitive to outliers** (Genentech, Fig 12A.2); and the past may not represent a changed firm.\n\n**12.4 The debt cost of capital (slides 22-29).** The yield to maturity y is the IRR if the bond pays *all* promised payments. If default risk is small, YTM is a fair estimate of investors' expected return. If default risk is significant, YTM **overstates** the expected return, because investors will not always get paid. For a one-year bond that promises $(1 + y) per $1, default with probability p returns only $(1 + y - L), where L is the expected loss per $1 in default. So\n\nr_d = (1 - p) y + p (y - L) = **y - p x L** (YTM minus probability of default times expected loss rate).\n\nSlide 25: the average loss rate for unsecured debt is **L = 60%**. Table 12.2 gives annual default rates by rating, average / in recessions: AAA 0.0 / 0.0, AA 0.1 / 1.0, A 0.2 / 3.0, BBB 0.5 / 3.0, BB 2.2 / 8.0, B 5.5 / 16.0, CCC 12.2 / 48.0, CC-C 14.1 / 79.0 (all %). A B-rated bond in average times: p x L = 5.5% x 60% = 3.3% below its quoted yield. The adjustment grows quickly as the rating falls (see the chart). **Alternative: debt betas.** Use the CAPM with the bond's beta: r_d = r_f + beta_D (E[R_mkt] - r_f). Debt betas are hard to estimate because corporate bonds trade infrequently, so use average betas by rating (Table 12.3): A and above < 0.05, BBB 0.10, BB 0.17, B 0.26, CCC 0.31; by maturity (BBB and above): 1-5 years 0.01, 5-10 0.06, 10-15 0.07, over 15 years 0.14. The slide asks whether near-zero beta for A-rated debt makes sense: yes, high-grade bonds hardly co-move with the market. Slide Example 12.3: Autozone's 10-year BBB bonds, YTM 3%, r_f 1.5%, market risk premium 8%. Default method: r_d = 3% - 0.5% x 0.60 = 2.7%. CAPM method with beta 0.10: 1.5% + 0.10 x 8% = 2.3%. Both are rough, both below the 3% yield.\n\n**12.5 A project's cost of capital (slides 30-37).** A project has no stock price and no beta of its own. Answer: **all-equity comparables**: find a firm in a single line of business that matches the project and has no debt; use its equity beta and cost of capital. Slide Example 12.4: a new coffee-shop business using Peet's (no debt, beta 0.83), r_f = 3%, market premium 5%: r = 3% + 0.83 x 5% = 7.15%. The reasoning: you could instead buy Peet's stock, so the project must at least beat what Peet's stock is expected to return (valid if the project has similar market sensitivity). If the comparable **has debt**, **unlever** it first. The **asset (unlevered) cost of capital** is the return investors require to hold the firm's *underlying assets*: a weighted average of the firm's equity and debt costs, r_U = E/(E+D) x r_E + D/(E+D) x r_D. \"Unlevered\" does not mean the firm has no debt; it means the investors use no debt to buy it. The **asset (unlevered) beta** is the same weighted average of betas: beta_U = E/(E+D) x beta_E + D/(E+D) x beta_D. Slide Example 12.5: Procter and Gamble, equity market cap $144 billion, beta 0.57, $37 billion of AA debt at yield 3.1%; r_f 3%, premium 5%. r_E = 3% + 0.57 x 5% = 5.85%. Using the yield as the debt cost, r_U = (144/181) 5.85% + (37/181) 3.1% = 5.29%. Alternatively assume debt beta 0: beta_U = (144/181) 0.57 = 0.453, so r_U = 3% + 0.453 x 5% = 5.27% (5.265%). The slight difference is because the first method sets the debt return to its 3.1% promised yield and the second to the 3.0% risk-free rate; the truth is between. **Cash and net debt (slides 36-37).** Cash is a risk-free asset that lowers the average risk of the firm's assets, and what matters is the risk of **enterprise value**, so measure leverage with **net debt = debt - (excess cash + short-term investments)**, and use E + net debt (= EV) as the denominator. Slide Example 12.6: Dell in mid-2012, equity $21 billion, debt $8 billion, cash $13 billion, equity beta 1.41. Net debt = 8 - 13 = -$5 billion, EV = 21 - 5 = $16 billion; assuming debt and cash are risk-free: beta_U = (21/16) 1.41 + (-5/16) 0 = 1.85. With net cash, the **equity is less risky than the underlying business**: beta_U (1.85) exceeds beta_E (1.41). Rearranging the beta_U formula (algebra, not on the slide) gives the **relevering** step: beta_E = beta_U + (D/E)(beta_U - beta_D); check with P&G: 0.453 x (1 + 37/144) = 0.569, matching 0.57.\n\n**Industry asset betas (appendix, slides 50-54).** Firm asset betas reflect the *average* project in the firm; a single project can be more or less market-sensitive (3M has healthcare and display divisions), so multi-division firms should use asset betas of firms in a similar line of business. Averaging several comparables reduces estimation error. Slide Example 12.7 (US department stores, mid-2009) unlevers seven firms with beta_U = (1 - D/V) beta_E + (D/V) beta_D, debt betas from Table 12.3: asset betas range 0.93 to 1.36, average 1.16, median 1.13, while equity betas range 1.36 to 2.38. The large differences in equity betas are mainly differences in leverage; asset betas are much more similar (see the chart).\n\n**12.6 Project risk, operating leverage and financing (slides 38-45).** **Operating leverage** is the relative proportion of fixed versus variable costs. A higher proportion of fixed costs makes the project's cash flows more sensitive to market conditions, so its **beta is higher** and it deserves a higher cost of capital. Slide Example 12.8: revenues $120 and costs $50 per year in perpetuity, project beta 1.0, r_f 5%, E[R_mkt] 10%, so r = 10%. If costs are fully variable: cash flow $70, value = 70/0.10 = $700. If costs are fixed, discount the revenues and costs separately: revenues at 10%: 120/0.10 = $1,200; fixed costs are riskless so discount at r_f = 5%: 50/0.05 = $1,000; value = $200. More fixed cost, higher beta, much lower value. **Financing and WACC.** In **perfect capital markets**, the choice of financing does not change the cost of capital or project NPV. **Taxes are the big imperfection**: interest is tax-deductible, so the net cost of debt is the effective after-tax rate r_D (1 - tau_C). The **weighted average cost of capital** is\n\nr_wacc = E/(E+D) x r_E + D/(E+D) x r_D (1 - tau_C) = r_U - D/(E+D) x tau_C x r_D\n\n(the second form holds for a target leverage ratio). r_U (pretax WACC) is the expected return on the firm's assets, used for an all-equity project with the same risk. **With taxes WACC is less than r_U**, and WACC is used for a project with the same risk **and the same financing** as the firm. Slide Example 12.9: Dunlap, equity $100 million, debt $25 million, r_E 10%, r_D 6%, tax 40%: r_U = (100/125) 10% + (25/125) 6% = 9.2%; r_wacc = 0.8(10%) + 0.2(6%)(0.6) = 8.72%, and also 9.2% - 0.2 x 0.4 x 6% = 8.72%.\n\n**12.7 Final thoughts on the CAPM (slide 46).** The CAPM involves many assumptions, but the approximations are no worse than elsewhere in capital budgeting. It is practical, easy to implement and robust; it imposes a disciplined approach that is difficult to manipulate; and it forces managers to think about risk in the correct way (market risk, not total volatility).\n\n**Slide check (all arithmetic re-run).** Every worked number reproduces: 10.25% and 6.95% (12.1), 2.7% and 2.3% (12.3), 7.15% (12.4), 5.29% and 5.27% (12.5; 5.265% rounds to 5.27%), beta_U 1.85 (12.6), $700 and $200 (12.8), 9.2% and 8.72% (12.9), and the department-store asset betas with average 1.16 and median 1.13 (12.7). No arithmetic error found. One inconsistency in the *text*: slide 17 says Cisco's beta is \"about 2\", Fig 12.2 on slide 16 shows a fitted slope of 1.5968 (2000-2012), and slide 20 says 1.80 (1996-2009). These are different windows and rounding, and they are exactly the point of the appendix: beta estimates are noisy and move with the window. If an exam question gives you a beta, use it as given.\n\n**How much weight, honestly.** Chapter 12 is post-midterm. The core (SML cost of equity, market-cap weights, beta as a regression slope, alpha, YTM versus expected return on debt, unlevering and net debt, operating leverage) is the likely compute-then-pick-the-closest material. **Scope caution:** the Ch 9 notes record that on Nov 4 the professor said WACC *detail* is beyond this course. The Chapter 12 slides do carry WACC (slides 41-45), so know the formula and Example 12.9, but spend your time first on the CAPM, beta, unlevering and the debt-cost adjustment. **Assigned book questions (Dec 1):** 12-1, 12-2, 12-4, 12-5, 12-6 and 12-10 (the ones highlighted); do those on the worksheet. They test: plug into the SML, why volatility does not set cost of equity, value weights and passive holdings, the equal-weight index is not value-weighted, and a two-year beta and alpha estimate.",
+   "concepts": [
+    {
+     "term": "Equity cost of capital",
+     "definition": "Expected return of available investments with the same beta, from the SML: r_i = r_f + beta_i (E[R_mkt] - r_f). Driven by market risk, not total volatility."
+    },
+    {
+     "term": "Market risk premium",
+     "definition": "E[R_mkt] - r_f, estimated from the historical excess return of the market over Treasuries (Table 12.1: 5.5%-7.7% vs 1-year, 3.8%-5.9% vs 10-year). Large standard errors, backward looking."
+    },
+    {
+     "term": "Market capitalization",
+     "definition": "MV_i = N_i x P_i, shares outstanding times price per share."
+    },
+    {
+     "term": "Value-weighted portfolio",
+     "definition": "Each security held in proportion to market cap: x_i = MV_i / sum of MV_j. The market portfolio is value weighted."
+    },
+    {
+     "term": "Passive portfolio",
+     "definition": "A portfolio not rebalanced when prices change. A value-weighted portfolio is passive because price changes preserve the weights."
+    },
+    {
+     "term": "Market index",
+     "definition": "A tracked, reported portfolio. S&P 500: value-weighted, 500 largest US stocks, the usual market proxy. Wilshire 5000: value-weighted, all US stocks on major exchanges. DJIA: price-weighted, 30 large industrials."
+    },
+    {
+     "term": "Beta (regression slope)",
+     "definition": "Slope of the best-fitting line of the stock's excess returns on the market's excess returns; % change in the stock per 1% change in the market."
+    },
+    {
+     "term": "Alpha (regression intercept)",
+     "definition": "Intercept of the regression: risk-adjusted historical performance. Positive = above the SML, negative = below. Zero in a purely efficient market."
+    },
+    {
+     "term": "Error term epsilon",
+     "definition": "Deviation of each point from the best-fitting line; zero on average; idiosyncratic (diversifiable) risk."
+    },
+    {
+     "term": "Adjusted beta",
+     "definition": "(2/3) x estimated beta + (1/3) x 1.0, because betas regress toward the average of 1.0 over time."
+    },
+    {
+     "term": "Yield to maturity vs expected return on debt",
+     "definition": "YTM is the promised IRR. If default risk is significant it overstates the expected return: r_d = y - p x L."
+    },
+    {
+     "term": "Expected loss rate L",
+     "definition": "Loss per $1 of debt if default occurs. The slide's average for unsecured debt is 60%."
+    },
+    {
+     "term": "Debt beta",
+     "definition": "Beta of the firm's debt; used with the CAPM for the debt cost, r_d = r_f + beta_D (E[R_mkt] - r_f). Near zero for A-rated debt."
+    },
+    {
+     "term": "All-equity comparable",
+     "definition": "A firm with no debt in a single line of business like the project; its equity beta and cost of capital proxy for the project's."
+    },
+    {
+     "term": "Asset (unlevered) cost of capital and beta",
+     "definition": "Return and beta of the firm's underlying assets: r_U = E/(E+D) r_E + D/(E+D) r_D and beta_U = E/(E+D) beta_E + D/(E+D) beta_D. Does not mean the firm has no debt."
+    },
+    {
+     "term": "Net debt and enterprise value",
+     "definition": "Net debt = debt - (excess cash + short-term investments). EV = equity + net debt. With more cash than debt, net debt is negative and beta_U > beta_E."
+    },
+    {
+     "term": "Operating leverage",
+     "definition": "Relative proportion of fixed versus variable costs. More fixed costs means higher project beta, higher cost of capital and lower value."
+    },
+    {
+     "term": "Effective after-tax interest rate",
+     "definition": "r_D (1 - tau_C): interest is tax deductible, so the net cost of debt is lower than the rate."
+    },
+    {
+     "term": "WACC",
+     "definition": "r_wacc = E/(E+D) r_E + D/(E+D) r_D (1 - tau_C) = r_U - D/(E+D) tau_C r_D. Less than r_U when there are taxes. Use for projects with the firm's risk and financing."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Cost of equity (SML)",
+     "expr": "r_i = r_f + beta_i x (E[R_mkt] - r_f)",
+     "meaning": "Slide 5. r_f Treasury yield; the bracket is the market risk premium."
+    },
+    {
+     "name": "Market capitalization",
+     "expr": "MV_i = N_i x P_i",
+     "meaning": "Slide 8. Shares outstanding times price."
+    },
+    {
+     "name": "Value weight",
+     "expr": "x_i = MV_i / sum_j MV_j",
+     "meaning": "Slide 9. Market portfolio weights."
+    },
+    {
+     "name": "Beta regression",
+     "expr": "(R_i - r_f) = alpha_i + beta_i (R_mkt - r_f) + epsilon_i",
+     "meaning": "Slide 18. beta = slope, alpha = intercept, epsilon = idiosyncratic error with mean zero."
+    },
+    {
+     "name": "Expected return with alpha",
+     "expr": "E[R_i] = r_f + beta_i (E[R_mkt] - r_f) + alpha_i",
+     "meaning": "Slide 19."
+    },
+    {
+     "name": "Adjusted beta",
+     "expr": "beta_adj = (2/3) beta + (1/3)(1.0)",
+     "meaning": "Slide 58. Shrinks the estimate toward 1."
+    },
+    {
+     "name": "Expected return on debt",
+     "expr": "r_d = (1-p) y + p (y - L) = y - p L",
+     "meaning": "Slides 23-24. y promised yield, p default probability, L expected loss per $1."
+    },
+    {
+     "name": "Debt cost by CAPM",
+     "expr": "r_d = r_f + beta_D (E[R_mkt] - r_f)",
+     "meaning": "Slide 26, 29."
+    },
+    {
+     "name": "Unlevered cost of capital",
+     "expr": "r_U = E/(E+D) r_E + D/(E+D) r_D",
+     "meaning": "Slide 33."
+    },
+    {
+     "name": "Unlevered beta",
+     "expr": "beta_U = E/(E+D) beta_E + D/(E+D) beta_D",
+     "meaning": "Slide 33. Use net debt for D when the firm holds excess cash."
+    },
+    {
+     "name": "Net debt",
+     "expr": "Net debt = debt - (excess cash + short-term investments); EV = E + net debt",
+     "meaning": "Slide 36."
+    },
+    {
+     "name": "Relevered equity beta (algebra)",
+     "expr": "beta_E = beta_U + (D/E)(beta_U - beta_D)",
+     "meaning": "Rearrangement of the beta_U formula; not on a slide."
+    },
+    {
+     "name": "Effective after-tax rate",
+     "expr": "r_D (1 - tau_C)",
+     "meaning": "Slide 41."
+    },
+    {
+     "name": "WACC",
+     "expr": "r_wacc = E/(E+D) r_E + D/(E+D) r_D (1 - tau_C) = r_U - D/(E+D) tau_C r_D",
+     "meaning": "Slides 42-43."
+    },
+    {
+     "name": "Perpetuity value",
+     "expr": "V = CF / r",
+     "meaning": "Used in Example 12.8: variable costs discounted at r; fixed costs at r_f."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "id": "ch12-sml",
+     "kind": "scatter",
+     "title": "SML cost of equity, r_f 3% and premium 5% (slide Examples 12.1, 12.4, 12.5)",
+     "data": [
+      {
+       "name": "T-bill",
+       "beta": 0,
+       "ret": 3.0
+      },
+      {
+       "name": "P&G (Ex 12.5)",
+       "beta": 0.57,
+       "ret": 5.85
+      },
+      {
+       "name": "UPS (Ex 12.1)",
+       "beta": 0.79,
+       "ret": 6.95
+      },
+      {
+       "name": "Peet's (Ex 12.4)",
+       "beta": 0.83,
+       "ret": 7.15
+      },
+      {
+       "name": "Market",
+       "beta": 1.0,
+       "ret": 8.0
+      },
+      {
+       "name": "eBay (Ex 12.1)",
+       "beta": 1.45,
+       "ret": 10.25
+      }
+     ],
+     "x": "beta",
+     "y": "ret",
+     "xLabel": "Beta",
+     "yLabel": "Cost of equity (%)",
+     "annotations": [
+      {
+       "x": 0.79,
+       "y": 6.95,
+       "label": "UPS: volatility 35%, cost 6.95%"
+      },
+      {
+       "x": 1.45,
+       "y": 10.25,
+       "label": "eBay: volatility 30%, cost 10.25%"
+      }
+     ],
+     "caption": "All points sit on r = 3% + 5% x beta (computed: 3 + 0.57x5 = 5.85, 3 + 0.79x5 = 6.95, 3 + 0.83x5 = 7.15, 3 + 1.45x5 = 10.25). The less volatile stock (eBay) is higher on the line because its beta is higher."
+    },
+    {
+     "type": "chart",
+     "id": "ch12-default-haircut",
+     "kind": "bar",
+     "title": "How far expected return sits below the quoted yield: p x L by rating (Table 12.2, L = 60%)",
+     "data": [
+      {
+       "rating": "AAA",
+       "average": 0.0,
+       "recession": 0.0
+      },
+      {
+       "rating": "AA",
+       "average": 0.06,
+       "recession": 0.6
+      },
+      {
+       "rating": "A",
+       "average": 0.12,
+       "recession": 1.8
+      },
+      {
+       "rating": "BBB",
+       "average": 0.3,
+       "recession": 1.8
+      },
+      {
+       "rating": "BB",
+       "average": 1.32,
+       "recession": 4.8
+      },
+      {
+       "rating": "B",
+       "average": 3.3,
+       "recession": 9.6
+      },
+      {
+       "rating": "CCC",
+       "average": 7.32,
+       "recession": 28.8
+      },
+      {
+       "rating": "CC-C",
+       "average": 8.46,
+       "recession": 47.4
+      }
+     ],
+     "x": "rating",
+     "y": [
+      "average",
+      "recession"
+     ],
+     "xLabel": "Debt rating",
+     "yLabel": "p x L (percentage points)",
+     "caption": "Computed as default rate x 0.60 from the slide's Table 12.2. For B bonds the slide's own number is 5.5% x 0.60 = 3.3 points. For investment-grade bonds the gap is tiny, so YTM is a fair cost of debt; for CCC it is huge."
+    },
+    {
+     "type": "slider",
+     "id": "ch12-debt-slider",
+     "title": "Expected return on debt: r_d = y - p x L",
+     "formula": "y - p*L/100",
+     "vars": [
+      {
+       "name": "y",
+       "label": "Yield to maturity",
+       "min": 0,
+       "max": 15,
+       "step": 0.1,
+       "default": 3,
+       "unit": "%"
+      },
+      {
+       "name": "p",
+       "label": "Probability of default",
+       "min": 0,
+       "max": 20,
+       "step": 0.1,
+       "default": 0.5,
+       "unit": "%"
+      },
+      {
+       "name": "L",
+       "label": "Expected loss rate if default",
+       "min": 0,
+       "max": 100,
+       "step": 5,
+       "default": 60,
+       "unit": "%"
+      }
+     ],
+     "output": {
+      "label": "Expected return on debt",
+      "format": "number",
+      "decimals": 2,
+      "unit": "%"
+     },
+     "plot": {
+      "x": "p",
+      "yLabel": "Expected return on debt (%)"
+     },
+     "caption": "Defaults are Autozone (Example 12.3): y 3%, p 0.5% (BBB average), L 60% gives 2.7%. Slide p up toward 5.5% (B) and watch the gap to the yield open."
+    },
+    {
+     "type": "chart",
+     "id": "ch12-dept-betas",
+     "kind": "bar",
+     "title": "Equity betas differ by leverage; asset betas are far closer (Example 12.7, mid-2009 department stores)",
+     "data": [
+      {
+       "firm": "DDS",
+       "equity": 2.38,
+       "asset": 1.13
+      },
+      {
+       "firm": "JCP",
+       "equity": 1.6,
+       "asset": 1.36
+      },
+      {
+       "firm": "KSS",
+       "equity": 1.37,
+       "asset": 1.27
+      },
+      {
+       "firm": "M",
+       "equity": 2.16,
+       "asset": 0.93
+      },
+      {
+       "firm": "JWN",
+       "equity": 1.94,
+       "asset": 1.3
+      },
+      {
+       "firm": "SKS",
+       "equity": 1.85,
+       "asset": 1.08
+      },
+      {
+       "firm": "SHLD",
+       "equity": 1.36,
+       "asset": 1.09
+      }
+     ],
+     "x": "firm",
+     "y": [
+      "equity",
+      "asset"
+     ],
+     "xLabel": "Company",
+     "yLabel": "Beta",
+     "caption": "Asset beta = (1 - D/V) x equity beta + (D/V) x debt beta; every row recomputed and matches the slide to two decimals. Average asset beta 1.16, median 1.13 (slide 53). Highly levered Dillard's (D/V 0.59) and Macy's (0.62) have the biggest equity-to-asset gaps."
+    },
+    {
+     "type": "slider",
+     "id": "ch12-wacc-slider",
+     "title": "WACC with taxes",
+     "formula": "eq/(eq+db)*re + db/(eq+db)*rd*(1-t)",
+     "vars": [
+      {
+       "name": "eq",
+       "label": "Equity value E",
+       "min": 10,
+       "max": 300,
+       "step": 5,
+       "default": 100,
+       "unit": "$M"
+      },
+      {
+       "name": "db",
+       "label": "Debt value D",
+       "min": 0,
+       "max": 300,
+       "step": 5,
+       "default": 25,
+       "unit": "$M"
+      },
+      {
+       "name": "re",
+       "label": "Cost of equity r_E",
+       "min": 2,
+       "max": 20,
+       "step": 0.5,
+       "default": 10,
+       "unit": "%"
+      },
+      {
+       "name": "rd",
+       "label": "Cost of debt r_D",
+       "min": 1,
+       "max": 12,
+       "step": 0.5,
+       "default": 6,
+       "unit": "%"
+      },
+      {
+       "name": "t",
+       "label": "Tax rate (fraction)",
+       "min": 0,
+       "max": 0.6,
+       "step": 0.05,
+       "default": 0.4
+      }
+     ],
+     "output": {
+      "label": "r_wacc",
+      "format": "number",
+      "decimals": 2,
+      "unit": "%"
+     },
+     "plot": {
+      "x": "t",
+      "yLabel": "WACC (%)"
+     },
+     "caption": "Defaults are Dunlap (Example 12.9): 8.72%. Set the tax rate to 0 and WACC rises to the unlevered 9.2%: taxes are what pull WACC below r_U. (With r_E and r_D held fixed; in a real firm r_E would also change with leverage.)"
+    },
+    {
+     "type": "compare",
+     "id": "ch12-which-rate",
+     "title": "Which rate for which job",
+     "columns": [
+      "Rate",
+      "What it is",
+      "Use it for"
+     ],
+     "rows": [
+      {
+       "label": "Equity cost r_E",
+       "cells": [
+        "SML with the equity beta",
+        "Return shareholders require on the stock"
+       ]
+      },
+      {
+       "label": "Debt cost r_D",
+       "cells": [
+        "y - pL, or CAPM with debt beta",
+        "Expected return to lenders (not the promised yield when default risk is high)"
+       ]
+      },
+      {
+       "label": "Unlevered cost r_U",
+       "cells": [
+        "E/(E+D) r_E + D/(E+D) r_D",
+        "Pre-tax rate on the assets; an all-equity project with the firm's risk"
+       ]
+      },
+      {
+       "label": "WACC",
+       "cells": [
+        "r_U - D/(E+D) tau r_D",
+        "A project with the firm's risk AND financing; lower than r_U when taxes exist"
+       ]
+      },
+      {
+       "label": "Comparable's beta",
+       "cells": [
+        "All-equity peer, or unlevered peer betas averaged",
+        "A project in a different line of business than the firm"
+       ]
+      }
+     ],
+     "highlight": 2
+    },
+    {
+     "type": "stepper",
+     "id": "ch12-unlever",
+     "title": "From a comparable firm to your project's rate (Dell example, Example 12.6 then SML)",
+     "frames": [
+      {
+       "title": "Collect the comparable's data",
+       "text": "Equity (market cap) $21B, debt $8B, cash $13B, equity beta 1.41. Suppose r_f 3% and premium 5% (illustrative: the slide stops at beta)."
+      },
+      {
+       "title": "Net debt and enterprise value",
+       "text": "Cash is risk-free and offsets debt.",
+       "math": "net debt = 8 - 13 = -5;  EV = 21 + (-5) = 16"
+      },
+      {
+       "title": "Unlever the beta",
+       "text": "Debt and cash both risk-free, so debt beta 0.",
+       "math": "beta_U = (21/16)(1.41) + (-5/16)(0) = 1.85"
+      },
+      {
+       "title": "Apply the SML to the asset beta",
+       "text": "Cost of capital for an all-equity project like Dell's business (illustrative rf and premium).",
+       "math": "r = 3% + 1.85 x 5% = 12.25%"
+      }
+     ]
+    },
+    {
+     "type": "stepper",
+     "id": "ch12-opleverage",
+     "title": "Operating leverage destroys value (Example 12.8)",
+     "frames": [
+      {
+       "title": "Same revenues, two cost structures",
+       "text": "Revenues $120 per year forever, costs $50 per year forever, beta 1.0, r_f 5%, E[R_mkt] 10%, so r = 10%."
+      },
+      {
+       "title": "Variable costs",
+       "text": "Costs move with revenue, so the margin is constant and the whole $70 is as risky as the market.",
+       "math": "70 / 0.10 = $700"
+      },
+      {
+       "title": "Fixed costs",
+       "text": "Revenues are market-risky (10%); a fixed $50 owed regardless is riskless (5%).",
+       "math": "120/0.10 - 50/0.05 = 1200 - 1000 = $200"
+      },
+      {
+       "title": "Why",
+       "text": "The profit stream is a risky inflow minus a riskless outflow, so it is levered on revenue: higher beta and a much lower value."
+      }
+     ]
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "Equity cost of capital: eBay versus UPS (Example 12.1, slides 6-7)",
+     "prompt": "eBay: volatility 30%, beta 1.45. UPS: volatility 35%, beta 0.79. r_f = 3%, E[R_mkt] = 8%. Which has more total risk, which more market risk, and what is each equity cost of capital?",
+     "steps": [
+      {
+       "title": "Total risk",
+       "text": "Volatility is total risk, so UPS (35%) has more total risk than eBay (30%)."
+      },
+      {
+       "title": "Market risk",
+       "text": "Beta is market risk, so eBay (1.45) has more.",
+       "math": "1.45 > 0.79"
+      },
+      {
+       "title": "Market premium",
+       "text": "E[R_mkt] - r_f.",
+       "math": "8% - 3% = 5%"
+      },
+      {
+       "title": "eBay cost of equity",
+       "text": "SML.",
+       "math": "3% + 1.45 x 5% = 10.25%"
+      },
+      {
+       "title": "UPS cost of equity",
+       "text": "SML.",
+       "math": "3% + 0.79 x 5% = 6.95%"
+      }
+     ],
+     "answer": "eBay 10.25%, UPS 6.95%. eBay has the higher cost of capital even though it is less volatile: only market risk is priced, and the diversifiable part of UPS's volatility earns nothing."
+    },
+    {
+     "title": "Cost of debt: default adjustment versus debt beta (Example 12.3, slides 28-29)",
+     "prompt": "Autozone's 10-year BBB bonds: YTM 3%, r_f 1.5%, market risk premium 8%, BBB average default rate 0.5%, loss rate 60%, BBB debt beta 0.10. Estimate the expected return on the debt two ways.",
+     "steps": [
+      {
+       "title": "Default adjustment",
+       "text": "Expected loss per $1 = p x L.",
+       "math": "0.5% x 0.60 = 0.30%"
+      },
+      {
+       "title": "r_d = y - pL",
+       "text": "Subtract from the promised yield.",
+       "math": "3% - 0.30% = 2.7%"
+      },
+      {
+       "title": "CAPM with debt beta",
+       "text": "Treat the bond like any asset with beta 0.10.",
+       "math": "1.5% + 0.10 x 8% = 2.3%"
+      },
+      {
+       "title": "Compare",
+       "text": "Both are rough; both are below the 3% yield."
+      }
+     ],
+     "answer": "2.7% by default adjustment and 2.3% by CAPM, both below the 3% yield. YTM overstates the expected return because lenders are not always paid in full."
+    },
+    {
+     "title": "Unlevering a comparable: Procter and Gamble (Example 12.5, slides 34-35)",
+     "prompt": "Your firm is expanding its household products division. P&G: equity market cap $144 billion, equity beta 0.57, $37 billion of AA debt at a 3.1% yield. r_f = 3%, market risk premium 5%. Estimate the project's cost of capital.",
+     "steps": [
+      {
+       "title": "P&G cost of equity",
+       "text": "SML with the equity beta.",
+       "math": "3% + 0.57 x 5% = 5.85%"
+      },
+      {
+       "title": "Weights",
+       "text": "E + D = 144 + 37 = 181.",
+       "math": "144/181 = 0.7956;  37/181 = 0.2044"
+      },
+      {
+       "title": "r_U with debt cost = yield",
+       "text": "AA debt, so yield approximates its expected return.",
+       "math": "0.7956 x 5.85% + 0.2044 x 3.1% = 5.29%"
+      },
+      {
+       "title": "Alternative: beta_U with debt beta 0",
+       "text": "Unlever the beta.",
+       "math": "beta_U = 0.7956 x 0.57 = 0.453"
+      },
+      {
+       "title": "Cost of capital from beta_U",
+       "text": "SML on the asset beta.",
+       "math": "3% + 0.453 x 5% = 5.27%"
+      }
+     ],
+     "answer": "About 5.3% (5.29% by costs, 5.27% by betas). The 2 basis point gap is because method one sets the debt return to its 3.1% yield, method two to the 3% risk-free rate."
+    },
+    {
+     "title": "WACC and unlevered cost: Dunlap (Example 12.9, slides 44-45)",
+     "prompt": "Dunlap has market cap $100 million, debt $25 million, r_E = 10%, r_D = 6%, tax rate 40%. Find the unlevered cost of capital and WACC.",
+     "steps": [
+      {
+       "title": "Weights",
+       "text": "V = E + D = 125.",
+       "math": "E/V = 0.8;  D/V = 0.2"
+      },
+      {
+       "title": "Unlevered cost",
+       "text": "Weighted average of r_E and r_D with no tax effect.",
+       "math": "0.8(10%) + 0.2(6%) = 9.2%"
+      },
+      {
+       "title": "WACC, direct form",
+       "text": "Debt enters at its after-tax cost r_D(1 - tau).",
+       "math": "0.8(10%) + 0.2(6%)(0.6) = 8.72%"
+      },
+      {
+       "title": "WACC, shortcut form",
+       "text": "r_U minus the tax shield.",
+       "math": "9.2% - 0.2 x 0.4 x 6% = 8.72%"
+      }
+     ],
+     "answer": "r_U = 9.2%, WACC = 8.72%. Use 9.2% for an all-equity project with Dunlap's risk and 8.72% for a project with Dunlap's risk and financing mix."
+    }
+   ],
+   "pitfalls": [
+    "**Volatility is not cost of capital.** Cost of equity depends on beta. eBay (vol 30%, beta 1.45) costs 10.25% while the more volatile UPS (vol 35%, beta 0.79) costs 6.95%. Distractors on the exam will offer the higher-volatility stock.",
+    "**Using the yield as the expected return on risky debt.** YTM is a promise. r_d = y - pL. Do not forget that L is a loss rate: 5.5% x 60% = 3.3 points, not 5.5.",
+    "**Using total debt when the firm has cash.** Leverage is measured with net debt. Dell: D = 8 - 13 = -5, EV = 21 - 5 = 16, so beta_U = (21/16) x 1.41 = 1.85, above the equity beta. Plugging D = 8, E + D = 29 gives the wrong 1.41 x 21/29 = 1.02.",
+    "**Treating the DJIA like the market.** The DJIA is price-weighted; the S&P 500 and Wilshire 5000 are value-weighted. Only value weights give the market portfolio, and the S&P 500 is still only a proxy.",
+    "**Rebalancing a market portfolio.** A value-weighted portfolio is passive: a price change leaves every weight where it should be, so you make no trades. An equally weighted index must trade daily (sell winners, buy losers) and is therefore not a market proxy.",
+    "**Mixing up alpha and beta in the regression.** Beta is the slope; alpha is the intercept; epsilon is the diversifiable noise. In a two-point estimate, beta = change in stock excess return / change in market excess return, and alpha = average stock excess return - beta x average market excess return.",
+    "**Using the firm's own WACC for a different line of business.** A project in a different industry takes the risk of that industry: use comparables' unlevered betas, then relever or apply the SML.",
+    "**Assuming WACC = r_U.** With taxes WACC is lower, by (D/(E+D)) tau r_D. With no taxes (perfect markets) financing does not change the cost of capital.",
+    "**Forgetting the adjusted-beta shrink.** If a data provider reports an adjusted beta, it is already 2/3 raw + 1/3 x 1.0. Raw 1.8 becomes 1.53; raw 0.7 becomes 0.80.",
+    "**Operating leverage direction.** More fixed costs means a higher beta and a lower value, not a lower risk. Discount fixed costs at the risk-free rate and the revenues at the project rate."
+   ],
+   "quotes": [],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch12-chk1",
+     "q": "Stock X has volatility 40% and beta 0.6; stock Y has volatility 25% and beta 1.4. With r_f = 3% and a 5% market premium, which statement is correct?",
+     "options": [
+      "X has the higher cost of equity because it is more volatile: 8.0% versus 6.0%",
+      "Both have the same cost of equity because both bear market risk",
+      "X has a cost of equity of 6.0% and Y of 10.0%; Y is higher despite lower volatility",
+      "Y has a cost of equity of 7.0% and X of 8.0%",
+      "Cost of equity cannot be found without the correlation with the market"
+     ],
+     "answer": 2,
+     "why": "3% + 0.6 x 5% = 6.0% and 3% + 1.4 x 5% = 10.0%. Only market risk (beta) is priced. Example 12.1 logic."
+    },
+    {
+     "type": "mcq",
+     "id": "ch12-chk2",
+     "q": "A corporate bond has a yield to maturity of 8%, a 4% chance of default, and would lose 50% of value in default. What is a reasonable estimate of its expected return?",
+     "options": [
+      "8%",
+      "6%",
+      "4%",
+      "7.5%",
+      "2%"
+     ],
+     "answer": 1,
+     "why": "r_d = y - pL = 8% - 0.04 x 0.50 = 6%. Slide 24."
+    },
+    {
+     "type": "mcq",
+     "id": "ch12-chk3",
+     "q": "A firm has equity $50 billion, debt $10 billion, and $25 billion of cash (all risk-free), and equity beta 1.0. Its asset beta is closest to:",
+     "options": [
+      "0.83",
+      "0.67",
+      "1.00",
+      "1.43",
+      "0.75"
+     ],
+     "answer": 3,
+     "why": "Net debt = 10 - 25 = -15; EV = 50 + (-15) = 35; beta_U = (50/35)(1.0) + (-15/35)(0) = 1.43. 0.83 is 50/60, which ignores the cash. The asset beta exceeds the equity beta because the cash is a riskless asset that dampens the equity's risk."
+    },
+    {
+     "type": "mcq",
+     "id": "ch12-chk4",
+     "q": "Which statement about WACC and the unlevered cost of capital is correct when interest is tax deductible?",
+     "options": [
+      "WACC equals r_U",
+      "WACC exceeds r_U because debt is cheaper than equity",
+      "WACC is lower than r_U by tau x r_D",
+      "WACC equals r_D (1 - tau)",
+      "WACC is lower than r_U by (D/(E+D)) x tau x r_D"
+     ],
+     "answer": 4,
+     "why": "r_wacc = r_U - D/(E+D) x tau_C x r_D (slide 43), so it is lower than the return on the firm's assets."
+    },
+    {
+     "type": "mcq",
+     "id": "ch12-chk5",
+     "q": "Compared with a project with only variable costs, a project with the same expected cash flows but mostly fixed costs has:",
+     "options": [
+      "A higher beta and a lower value",
+      "The same beta, since expected cash flows are identical",
+      "A lower beta and a higher value",
+      "A higher beta and a higher value",
+      "A lower cost of capital because fixed costs are riskless"
+     ],
+     "answer": 0,
+     "why": "Operating leverage raises sensitivity to market risk. Example 12.8: $700 versus $200."
+    },
+    {
+     "type": "mcq",
+     "id": "ch12-chk6",
+     "q": "Which index is price-weighted rather than value-weighted?",
+     "options": [
+      "S&P 500",
+      "Wilshire 5000",
+      "Dow Jones Industrial Average",
+      "The market portfolio",
+      "All of them"
+     ],
+     "answer": 2,
+     "why": "Slide 10: DJIA is a price-weighted portfolio of 30 large industrial stocks."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch12-q1",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Cost of equity and the volatility trap (not worked in class)",
+   "setup": "Use the closest-answer convention. The risk-free rate is 2.5% and the expected return on the market is 9%. Stock A has beta 1.3 and volatility 22%. Stock B has beta 0.7 and volatility 45%.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is Stock A's equity cost of capital?\n\n(A) 8.45%\n(B) 10.95%\n(C) 11.70%\n(D) 9.10%\n(E) 13.45%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is Stock B's equity cost of capital, and which stock's is higher?\n\n(A) 7.05%; A is higher\n(B) 7.05%; B is higher\n(C) 6.30%; A is higher\n(D) 11.50%; B is higher\n(E) 9.00%; they are equal",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "A data vendor reports Stock A's raw beta of 1.3 as an adjusted beta using the 2/3-1/3 rule toward 1.0. The adjusted beta is closest to:\n\n(A) 1.10\n(B) 1.30\n(C) 1.23\n(D) 1.20\n(E) 0.87",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Premium = 9% - 2.5% = 6.5%. Cost = 2.5% + 1.3 x 6.5% = 2.5 + 8.45 = 10.95%. 8.45% forgets r_f; 9.10% is 1.4 x 6.5 used by mistake; 11.70% uses the 9% market return as the premium (9 x 1.3). **Answer: (B)**",
+    "B: 2.5% + 0.7 x 6.5% = 2.5 + 4.55 = 7.05%. A (10.95%) is higher even though B is much more volatile (45% versus 22%): volatility includes diversifiable risk. **Answer: (A)**",
+    "Adjusted = (2/3)(1.3) + (1/3)(1.0) = 0.8667 + 0.3333 = 1.20. 1.30 is the unadjusted number; 1.10 = (1/3)(1.3) + (2/3)(1.0) flips the weights. **Answer: (D)**"
+   ],
+   "rubric": [
+    "Premium = E[R_mkt] - r_f, then SML",
+    "Explains volatility is not priced",
+    "Adjusted beta formula (2/3, 1/3)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch12-q2",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Market portfolio weights and a passive holding (not worked in class)",
+   "setup": "The only four stocks in the world are: A (40 shares outstanding, price $25), B (10 shares, price $60), C (100 shares, price $4), D (5 shares, price $20). You hold the market portfolio and have $6,000 invested in stock C.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What fraction of the market portfolio is stock A?\n\n(A) 25.0%\n(B) 47.6%\n(C) 40.0%\n(D) 28.6%\n(E) 19.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "How many dollars do you hold in stock A, and how many shares of B?\n\n(A) $15,000 in A; 150 shares of B\n(B) $15,000 in A; 90 shares of B\n(C) $6,000 in A; 150 shares of B\n(D) $9,000 in A; 250 shares of B\n(E) $15,000 in A; 15 shares of B",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "The price of stock C falls by half tomorrow and nothing else changes. To keep holding the market portfolio you should:\n\n(A) Buy more C and sell some of the others to restore the old dollar amounts\n(B) Sell C and buy more of the others\n(C) Make no trades\n(D) Rebalance to equal weights\n(E) Buy only stock D",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Market values: A = 40 x 25 = $1,000; B = 10 x 60 = $600; C = 100 x 4 = $400; D = 5 x 20 = $100; total $2,100. A weight = 1,000/2,100 = 47.6%. 25% would be equal weights; 40% is A's share count; 28.6% is B. **Answer: (B)**",
+    "Your holdings are proportional to market values. A: 6,000 x 1,000/400 = $15,000. B: 6,000 x 600/400 = $9,000, which at $60 per share is 150 shares. 90 shares divides $9,000 by $100 (the wrong price). **Answer: (A)**",
+    "Holding the market means owning the same fraction of every firm, so you hold a fixed number of shares of each. When C's price falls, the market value of C falls and your holding of C falls by exactly the same proportion: your weights still equal the market weights. A value-weighted portfolio is passive, so no trades are needed. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Weight = MV_i / total MV",
+    "Scales holdings by market-value ratios and converts to shares",
+    "Knows a value-weighted portfolio is passive"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch12-q3",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Cost of debt two ways (not worked in class)",
+   "setup": "A firm's 7-year bonds are rated BB with a yield to maturity of 6%. Use the slides' average BB annual default rate of 2.2% and a loss rate of 60%. The risk-free rate is 3%, the market risk premium is 5%, and the average BB debt beta is 0.17. Closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the expected return on the debt using the default adjustment?\n\n(A) 6.00%\n(B) 4.68%\n(C) 3.85%\n(D) 3.80%\n(E) 5.45%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is it using the CAPM and the debt beta?\n\n(A) 4.68%\n(B) 6.00%\n(C) 3.85%\n(D) 3.17%\n(E) 0.85%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Which is the best conclusion?\n\n(A) The yield is the best estimate because the bond is investment grade\n(B) The CAPM method must be wrong because debt has no beta\n(C) The two methods must give identical answers\n(D) Both methods say the expected return is well below the 6% yield, because default risk is significant\n(E) The default method overstates return because it ignores recoveries",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "p x L = 2.2% x 0.60 = 1.32%. r_d = 6% - 1.32% = 4.68%. 3.85% is the CAPM answer; 5.45% subtracts 2.2% x 0.25. **Answer: (B)**",
+    "r_d = 3% + 0.17 x 5% = 3% + 0.85% = 3.85%. 0.85% forgets r_f. **Answer: (C)**",
+    "Both (4.68% and 3.85%) are far below 6%. BB is a speculative grade with meaningful default risk, so YTM overstates what lenders expect to earn. The methods need not agree exactly (Example 12.3 gave 2.7% and 2.3%); the debt-beta route assumes a market-wide average. **Answer: (D)**"
+   ],
+   "rubric": [
+    "Default adjustment y - pL",
+    "CAPM with debt beta",
+    "Interprets why YTM overstates"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch12-q4",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Net debt and an unlevered beta (setting not worked in class)",
+   "setup": "A comparable firm has equity market cap $60 billion, debt $20 billion, and $30 billion of excess cash. Its equity beta is 1.2. Assume debt and cash are both risk-free. The risk-free rate is 3% and the market risk premium is 5%.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the firm's enterprise value?\n\n(A) $80 billion\n(B) $110 billion\n(C) $50 billion\n(D) $90 billion\n(E) $60 billion",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is its asset (unlevered) beta?\n\n(A) 0.90\n(B) 1.44\n(C) 1.20\n(D) 0.65\n(E) 0.60",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Using that beta, what is the cost of capital for an all-equity project like this firm's business?\n\n(A) 9.0%\n(B) 10.2%\n(C) 6.0%\n(D) 7.5%\n(E) 12.0%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Net debt = 20 - 30 = -10. EV = 60 + (-10) = 50. $80 billion adds debt and ignores cash; $110 billion adds both. **Answer: (C)**",
+    "beta_U = (60/50)(1.2) + (-10/50)(0) = 1.44. Cash makes the assets riskier than the equity. 0.90 = (60/80) x 1.2 ignores the cash; 0.65 = (60/110) x 1.2 adds the cash to the denominator. **Answer: (B)**",
+    "r = 3% + 1.44 x 5% = 10.2%. **Answer: (B)**"
+   ],
+   "rubric": [
+    "Net debt and EV",
+    "Asset beta higher than equity beta because of cash",
+    "SML on the asset beta"
+   ],
+   "difficulty": 4
+  },
+  {
+   "id": "ch12-q5",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "WACC with taxes (not worked in class)",
+   "setup": "A firm has equity of $300 million and debt of $100 million. Its cost of equity is 12%, its cost of debt is 6%, and its tax rate is 25%. Closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the unlevered cost of capital?\n\n(A) 9.00%\n(B) 10.50%\n(C) 10.13%\n(D) 12.00%\n(E) 9.38%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the WACC?\n\n(A) 10.50%\n(B) 9.00%\n(C) 10.13%\n(D) 11.00%\n(E) 9.38%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Which discount rate should be used for a new project with the same risk and the same financing as the firm?\n\n(A) 12%\n(B) 10.50%\n(C) 10.13%\n(D) 6%\n(E) 4.5%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "r_U = 0.75(12%) + 0.25(6%) = 9.0 + 1.5 = 10.5%. 9.0% drops the debt term. **Answer: (B)**",
+    "r_wacc = 0.75(12%) + 0.25(6%)(1 - 0.25) = 9.0 + 1.125 = 10.125% = 10.13%. Check: 10.5% - 0.25 x 0.25 x 6% = 10.5 - 0.375 = 10.125%. **Answer: (C)**",
+    "WACC reflects both the project's risk and the tax benefit of the firm's financing: 10.13%. 10.5% is the right rate only for an all-equity project with the firm's risk. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Weighted average of costs",
+    "After-tax debt in WACC",
+    "Knows when WACC applies versus r_U"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch12-q6",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Beta and alpha from two years of data (not worked in class)",
+   "setup": "Two years of excess returns: the market's excess return was +10% in year 1 and -6% in year 2. XYZ's excess return was +16% in year 1 and -8% in year 2. Fit the two-point regression line (no error term).",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is XYZ's estimated beta?\n\n(A) 0.67\n(B) 1.50\n(C) 1.60\n(D) 2.00\n(E) 0.50",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is XYZ's estimated alpha (annual, in percentage points)?\n\n(A) 4.0\n(B) 0.0\n(C) 1.0\n(D) -1.0\n(E) 5.0",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "The market risk premium is expected to be 5%. Ignoring alpha, XYZ's expected excess return is closest to:\n\n(A) 5.0%\n(B) 8.0%\n(C) 3.3%\n(D) 1.0%\n(E) 7.5%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Beta is the slope: (16 - (-8)) / (10 - (-6)) = 24/16 = 1.50. 0.67 is the inverse; 1.60 is 16/10. **Answer: (B)**",
+    "Average XYZ excess = (16 - 8)/2 = 4%. Average market excess = (10 - 6)/2 = 2%. Alpha = 4 - 1.5 x 2 = 1.0. 4.0 is the average stock excess return with no adjustment for beta. **Answer: (C)**",
+    "Expected excess return = beta x premium = 1.5 x 5% = 7.5% (alpha is not expected to persist, per the exercise). **Answer: (E)**"
+   ],
+   "rubric": [
+    "Slope as rise over run",
+    "Alpha = mean excess return - beta x mean market excess",
+    "Applies beta to the expected premium"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch12-q7",
+   "sectionIds": [
+    "ch12-cost-of-capital"
+   ],
+   "title": "Operating leverage (setting not worked in class)",
+   "setup": "A project is expected to generate revenue of $200 per year in perpetuity with a beta of 1.0 on the revenues. The risk-free rate is 4% and the expected market return is 9%. Compare two cost structures: (i) costs are 40% of revenue ($80, fully variable) and (ii) costs are a fixed $80 per year.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the project's value if costs are fully variable?\n\n(A) $1,333\n(B) $2,222\n(C) $3,000\n(D) $222\n(E) $2,000",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the value if the $80 cost is fixed?\n\n(A) $1,333\n(B) $2,222\n(C) $222\n(D) $2,000\n(E) $0",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Discount rate = 4% + 1.0 x 5% = 9%. Cash flow = 200 - 80 = 120. Value = 120/0.09 = $1,333. $2,222 discounts revenue only. **Answer: (A)**",
+    "Revenues at 9%: 200/0.09 = $2,222. Fixed costs are riskless: 80/0.04 = $2,000. Value = 2,222 - 2,000 = $222. Same expected cash flow, far lower value. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Discount at beta-based rate",
+    "Discounts fixed costs at r_f",
+    "Sees operating leverage lowers value"
+   ],
+   "difficulty": 4
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Cost of equity from the CAPM",
+   "back": "r_i = r_f + beta_i x (E[R_mkt] - r_f). Market (systematic) risk, not volatility, determines cost of capital."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Value-weighted portfolio",
+   "back": "Hold each security in proportion to market cap, x_i = MV_i / sum MV_j. It is passive: no rebalancing when prices move. The market portfolio is value weighted."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Estimating beta and alpha",
+   "back": "Regress the stock's excess returns on the market's excess returns. Slope = beta, intercept = alpha, error = idiosyncratic risk (mean 0). Alpha > 0: above the SML."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Adjusted beta",
+   "back": "(2/3) raw beta + (1/3)(1.0): betas drift toward 1 over time."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Expected return on risky debt",
+   "back": "r_d = y - p x L. Or the CAPM with a debt beta. YTM overstates when default risk is high; average L = 60%."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Project cost of capital without its own beta",
+   "back": "Use all-equity comparables in a single line of business; unlever levered peers; average several to cut estimation error."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Unlevered beta and net debt",
+   "back": "beta_U = E/(E+D) beta_E + D/(E+D) beta_D with D = net debt (debt - excess cash). Cash can make beta_U greater than beta_E (Dell 1.85 vs 1.41)."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "Operating leverage",
+   "back": "More fixed costs, higher project beta, higher cost of capital, lower value (Example 12.8: $700 versus $200)."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "front": "WACC",
+   "back": "E/(E+D) r_E + D/(E+D) r_D (1 - tau) = r_U - D/(E+D) tau r_D. Lower than r_U with taxes."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can compute a stock's cost of equity from beta, the risk-free rate and the market return, and explain why volatility is not used."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can compute market-portfolio weights from shares and prices and say why a value-weighted holding needs no rebalancing."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can estimate beta (slope) and alpha (intercept) from two or three periods of excess returns and adjust a beta toward 1."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can compute the expected return on risky debt as y - pL and by the CAPM with a debt beta."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can unlever an equity beta with net debt (including a firm with more cash than debt) and use it for a project's cost of capital."
+  },
+  {
+   "sectionId": "ch12-cost-of-capital",
+   "item": "I can show with numbers why operating leverage lowers value, and compute WACC and r_U with taxes."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 12 formulas (slides only)",
+   "lines": [
+    "r_i = rf + beta (E[Rm] - rf)  (cost of equity; vol is NOT used)",
+    "MV = N x P;  x_i = MV_i / sum MV;  value-weighted = passive (no trades on price moves)",
+    "Regression: (Ri - rf) = alpha + beta (Rm - rf) + eps;  beta = slope, alpha = intercept;  2 points: beta = dRi/dRm, alpha = mean Ri - beta mean Rm",
+    "Adjusted beta = 2/3 beta + 1/3 (1.0)",
+    "Debt: r_d = y - pL (L about 60%);  or rf + beta_D (Em - rf)  [BBB 0.10, BB 0.17, B 0.26, CCC 0.31]",
+    "rU = E/(E+D) rE + D/(E+D) rD;  betaU = E/(E+D) bE + D/(E+D) bD;  D = NET debt = debt - excess cash;  EV = E + net debt",
+    "Relever: bE = bU + (D/E)(bU - bD)",
+    "WACC = E/V rE + D/V rD (1 - t) = rU - D/V t rD;  WACC < rU with taxes",
+    "Op leverage: fixed cost discounted at rf, revenue at beta rate;  value = PV(rev) - PV(fixed)",
+    "Table 12.2 avg default (%): AAA 0, AA 0.1, A 0.2, BBB 0.5, BB 2.2, B 5.5, CCC 12.2, CC-C 14.1"
+   ]
+  },
+  {
+   "heading": "Ch 12 traps",
+   "lines": [
+    "Higher volatility does NOT mean higher cost of equity. Check beta.",
+    "YTM is a promise, not an expected return. Subtract pL, not p.",
+    "Cash: use NET debt; with net cash beta_U > beta_E.",
+    "DJIA is price-weighted. S&P 500 and Wilshire 5000 are value-weighted (S&P is a proxy only).",
+    "Equal-weight index must rebalance; value-weight does not.",
+    "WACC < rU only because of taxes; no taxes means financing does not change cost of capital.",
+    "Fixed costs raise beta and lower value (Ex 12.8: 700 vs 200).",
+    "Slides give Cisco beta as 'about 2', 1.5968 (Fig 12.2) and 1.80 (1996-2009): different windows, not an error to resolve."
+   ]
+  }
+ ]
+}

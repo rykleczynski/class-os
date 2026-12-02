@@ -1,0 +1,1029 @@
+{
+ "sections": [
+  {
+   "id": "ch13-investor-behavior",
+   "title": "Ch 13: Investor behavior and capital market efficiency (alpha)",
+   "lectures": [
+    "2026-11-04"
+   ],
+   "weight": "high",
+   "weightWhy": "Stated by the professor's Dec 1 final-exam notes (course-files/ECON 106F (Fall, 2026) - Notes for Final Exam.pdf): the exam is comprehensive, all multiple choice (about 35-40 questions, 2 hours), 'covers Chapter 13 and everything before that', and roughly 60-70%+ of questions come from material after the midterm. Ch 13 is post-midterm and the last chapter named. The Nov 4 note that the efficient markets hypothesis was 'revisited after the midterm with portfolio theory' points to this chapter; expect concept questions on alpha, efficiency and behavioral biases plus short calculations (alpha, perpetuity value, a multifactor cost of capital). Assigned book questions 13-2(a), 13-4, 13-5, 13-8, 13-11, 13-12 and 13-15 are mostly conceptual. No recording exists, so this chapter rests on the slides alone. Dated Nov 4 only as the nearest dated lecture (the slides carry no lecture date).",
+   "summary": "**Source.** Built from the posted slides (Econ 106F Chapter 13 final.pdf, all 70 pages; figures and image-only formula pages read directly). There is no recording and no lesson for this lecture: Ryan stopped attending after Nov 4. So there are no professor quotes here, only what the slides and their Berk textbook examples show, taught from scratch. It builds on Chapter 11 (CAPM, the market portfolio, the SML) and Chapter 12 (beta, alpha, the regression). **Why it matters for the exam:** the Dec 1 note says the final covers \"Chapter 13 and everything before that\", and the Nov 4 scope note recorded in the Ch 9 section said the efficient markets hypothesis was \"not tested now; revisited after the midterm with portfolio theory\". This chapter is that revisit, so expect concept questions (who earns alpha, what biases do, why the market portfolio may or may not be efficient) plus a few short calculations (alpha, a multifactor cost of capital).\n\n**The big idea.** If the CAPM holds and everyone has the same information, the market portfolio is efficient and every stock lies on the SML: **alpha = 0 for everything**. Chapter 13 asks *why* that should be true (competition among investors), and *when* it might fail (investors who misjudge information, investors with other goals, and risks the CAPM misses).\n\n**13.1 Competition and capital markets (slides 7-11).** A stock's **alpha** is the difference between its expected return and its required return from the SML: alpha_s = E[R_s] - r_s, where r_s = r_f + beta_s (E[R_mkt] - r_f). When the market portfolio is efficient, all stocks lie on the SML and all alphas are zero. New information (Fig 13.1, 13.2) shifts a stock's expected return and pushes it off the SML, so the pre-news market portfolio is no longer efficient. Investors then improve their portfolios by **buying stocks with positive alpha and selling stocks with negative alpha**. Buying pushes the price up and the expected return down; selling pushes the price down and the expected return up. Trading continues until the stock is back on the SML with alpha 0. This competition is what keeps the market portfolio efficient. In Fig 13.2, IBM sits below the SML (negative alpha) and GM above it (positive alpha); the \"effect of trade\" arrows move each back to the line.\n\n**13.2 Information and rational expectations (slides 12-16).** In the CAPM framework, investors hold the market portfolio combined with risk-free investments. That strategy **does not depend on the quality of an investor's information or trading skill**; it depends only on risk preference (what % to put in r_f, a personal choice). And it is nearly impossible to beat. Textbook Example 13.1 (slides 13-14): an uninformed investor guarantees the *average investor's return* by holding the market portfolio, because the aggregate of all investors' portfolios equals the market portfolio (demand equals supply). If you under-weight a stock relative to the market, others in aggregate over-weight it, and since they are better informed they are glad to profit at your expense. **Rational expectations:** all investors correctly interpret and use their own information and what can be inferred from prices and others' trades. Then, regardless of information, an investor can guarantee an alpha of zero by holding the market; the average portfolio of all investors is the market, so the **average alpha of all investors is zero**; if no investor earns a negative alpha, none can earn a positive one, and the market portfolio must be efficient. The market portfolio can be inefficient **only if a significant number of investors** either (1) misinterpret information and believe they earn a positive alpha when they actually earn a negative one, or (2) care about aspects of their portfolios other than expected return and volatility, and so hold inefficient portfolios.\n\n**13.3 The behavior of individual investors (slides 17-22).** *Under-diversification and portfolio biases:* individual investors fail to diversify adequately. **Familiarity bias**: they favor companies they know. **Relative wealth concerns**: they care about performance relative to their peers. *Excessive trading and overconfidence:* the CAPM says to hold the market plus r_f, which implies very little trading (an individual's risk tolerance and the market portfolio both change little day to day). In reality there is a tremendous amount of trading (Fig 13.3: NYSE annual share turnover rose from about 20% in 1970 to a peak near 140% around 2008 and about 70% by 2011; values read by eye). **Overconfidence bias**: investors believe they can pick winners and losers when they cannot, so they trade too much. **Sensation seeking**: a desire for novel, intense risk-taking, i.e. gambling. Fig 13.4 (Barber and Odean): sorting individual investors into turnover quintiles, annual returns *fall* as turnover rises (roughly 18.7% for the lowest-turnover quintile to about 11.4% for the highest, versus about 18.2% for the S&P 500; read by eye): the more you trade, the worse you do. Individual behavior and prices: if individuals depart from the CAPM in *random* ways, the departures cancel out and prices are unaffected. **The disposition effect** (slide 22): holding on to stocks that have lost value and selling those that have risen since purchase.\n\n**13.4 Systematic trading biases (slides 23-26).** Departures that are *not* random can matter. Investors tend to buy stocks that have recently been in the news, advertised, had exceptional volume, or had extreme returns (**attention**). **Mood**: stock returns tend to be higher on sunny days at the exchange's location. **Experience**: people overweight their own experience, so those who lived through high stock returns invest more in stocks. **Herd behavior**: similar trading errors because investors follow each other. **Informational cascade**: traders ignore their own information hoping to profit from others'. **Implication:** if individual investors follow strategies that earn negative alphas, more sophisticated investors can take advantage and earn positive alphas. Kahneman (Nobel 2002) challenged the assumption of human rationality.\n\n**13.5 The efficiency of the market portfolio (slides 27-34).** *Takeover offers* (Fig 13.5): target stocks jump around the announcement (cumulative abnormal return about 40%); those later taken over keep drifting up to about 60-70%, those not taken over fall back to about zero; a trader who could predict which would profit, but the figure shows the announcement-day price already averages the two. *Stock recommendations:* Jim Cramer's *Mad Money* picks that already had news were priced correctly the next day and stayed flat relative to the market; picks with no news jumped the next day and then fell relative to the market over the following weeks, a **negative alpha** (Fig 13.6). *Fund managers:* **the median mutual fund destroys value** (Fig 13.7: average annual alphas of roughly -0.4% to -1.1% across fund types, about -0.5% for all funds). Most managers trade so much that costs exceed trading profits, and they are often paid through fees. Numerous studies find the actual returns to investors in the average fund have a negative alpha, and **past superior performance is not a good predictor of future outperformance** (Fig 13.8: excess return over benchmark about 3.4% per year in the three years before hiring a manager, about 0.4% to 0.7% after, before fees). *The winners and losers:* the average investor earns an alpha of zero **before** trading costs, so is net losing money after costs. Beating the market takes special skill or lower trading costs, individual investors likely lack both, so \"hold the market\" is probably the best advice for most people (Warren Buffett agrees).\n\n**13.6 Style-based anomalies and the market efficiency debate (slides 35-46).** *Size effect:* small-cap stocks have historically earned higher average returns than the market portfolio **even after accounting for their higher betas** (Fig 13.9, above the SML). *Value effect:* **high book-to-market stocks** (value stocks) have earned higher average returns than low book-to-market stocks; high market-to-book stocks are **growth** stocks (Fig 13.10). **Data snooping bias:** given enough characteristics, some will by pure chance be correlated with estimation error in average returns. **Examples 13.2A and 13.2B** (slides 39-42) show how a size effect can arise mechanically. ABC and XYZ each pay $2.2 million a year forever; costs of capital 12% and 16%. Values: ABC 2.2/0.12 = $18,333,333; XYZ 2.2/0.16 = $13,750,000. Now suppose both are assigned the *same* estimated beta (estimation error, or an inefficient market portfolio) implying 15% from the CAPM. Then alpha_ABC = 12% - 15% = -3% and alpha_XYZ = 16% - 15% = +1%: **the firm with the lower market value has the higher alpha.** *Momentum strategy:* buy stocks with high past returns and short stocks with low past returns. *Implications of a positive-alpha strategy* (slides 44-46), five possible explanations: (1) **barriers to entry**, which restrict competition (hard to sustain for strategies known for 15+ years); (2) **inefficiency**, i.e. the market portfolio is not efficient, so beta is an inadequate measure of systematic risk and the strategy carries risk investors dislike but the CAPM misses; (3) **proxy error**, i.e. the true market portfolio may be efficient while our proxy (which omits art, jewelry, real estate) is not; (4) **behavioral biases**, such as buying high-profile stocks in the news; (5) **alternative risk preferences and non-tradable wealth**, such as caring about Black Swans or choosing socially responsible funds.\n\n**13.7 Multifactor models of risk (slides 47-60, appendix 66-70).** If the efficient portfolio is unknown, use **factor portfolios**. With N factor portfolios, E[R_s] = r_f + sum over n of beta_s^n (E[R_Fn] - r_f). The beta on each factor captures a different component of systematic risk. A **single-factor model** uses one portfolio (the CAPM is one); a **multifactor model** uses more than one (the **Arbitrage Pricing Theory, APT**, is one). A **self-financing portfolio** is built by going long some stocks and short others with equal market value: its portfolio weights sum to **zero** rather than one. If all factor portfolios are self-financing, their expected returns are already excess returns, so E[R_s] = r_f + sum of beta_s^n E[R_Fn] (slide 50). The three factor portfolios the slides use: **SMB** (small minus big): long small caps, short big caps; **HML** (high minus low book-to-market): **buys high B/M stocks and shorts low B/M stocks** (slide 52 mis-states this; see below); **PR1YR** (prior one-year momentum): each year rank stocks on the last year's return, buy the top 30% and short the bottom 30%, hold a year. The **Fama-French-Carhart (FFC)** model:\n\nE[R_s] = r_f + beta^Mkt (E[R_Mkt] - r_f) + beta^SMB E[R_SMB] + beta^HML E[R_HML] + beta^PR1YR E[R_PR1YR]\n\nThe betas measure the stock's sensitivity to each of the four portfolios. Table 13.1 (1927-2012) average monthly returns: Mkt - r_f 0.61% (95% band +/-0.34), SMB 0.25% (+/-0.20), HML 0.38% (+/-0.22), PR1YR 0.70% (+/-0.29). **Example 13.3B** (Bank of America): betas Mkt 0.186, SMB 0.514, HML 0.382, PR1YR 0.211, monthly r_f 0.1%: E[R] = 0.1% + 0.186(0.61%) + 0.514(0.25%) + 0.382(0.38%) + 0.211(0.70%) = 0.1 + 0.11346 + 0.1285 + 0.14516 + 0.1477 = 0.6348% per month; the slide annualizes to 7.62%. The slides note much debate whether FFC is a real improvement over the CAPM, but where it does appear better is **measuring the risk of actively managed mutual funds**: funds with high past returns show positive CAPM alphas, yet under FFC no evidence that high-past-return funds have future positive alphas (the \"alpha\" was exposure to size, value and momentum). **Appendix (slides 66-70):** if two factor portfolios combine to form an efficient portfolio, regress a stock's excess returns on both (multiple regression); the error term is uncorrelated with the efficient portfolio, so it is diversifiable and earns no premium, which forces alpha_s = 0 and yields the two-factor model of expected returns.\n\n**13.8 Methods used in practice (slides 61-62).** There is no clear answer on which technique is used to measure risk; it depends on the organization and sector, and all are imprecise. Fig 13.11 (Graham and Harvey 2001, percentage of CFOs who always or almost always use a method; read by eye): CAPM about 73%, arithmetic average historical return about 40%, multifactor model about 34%, dividend discount model about 16%. The CAPM is the most popular method used by corporations.\n\n**Slide check (all arithmetic re-run).** ABC and XYZ values, the -3%/+1% alphas, and the Example 13.3B line items (0.001135, 0.001285, 0.001452, 0.001477, sum 0.006348) all reproduce. **Two slide issues:** (1) **slide 52 (HML) is mis-worded** and the slide itself says so: it describes buying stocks with B/M below the 30th percentile and shorting those above the 70th, which is the *reverse*; HML buys *high* book-to-market and shorts *low*. (2) **Slide 58 annualizes 0.6348% per month as 7.62% = 12 x 0.6348%** (a simple multiplication, 7.618%); compounding would give (1.006348)^12 - 1 = 7.89%. The slide convention is simple x 12; if a question does not say, use the slide's. Also: the learning objectives list diversification bias, a preference for positively skewed returns, and expected return on a self-financing portfolio, but the slides develop positive skewness not at all, so do not expect to be asked about it beyond the name.\n\n**Assigned book questions (Dec 1, highlighted):** 13-2(a) (use required return to find buying opportunities), 13-4 (how an uninformed investor avoids losing to the informed), 13-5 (when the market portfolio can be inefficient), 13-8 (why the CAPM implies rare trading), 13-11 (disposition effect and taxes), 13-12 (disposition effect on a price path) and 13-15 (fund alpha after fees). Do them on the worksheet. Note 13-11 and 13-15 go slightly beyond the slide text: 13-11 reasons about the tax cost of realizing gains early and deferring losses, and 13-15 needs the idea that alpha to investors is the fund's alpha before fees minus the fee, with money flowing in or out until the investor's alpha is zero (see the stepper below, which is not a slide).",
+   "concepts": [
+    {
+     "term": "Alpha (SML definition)",
+     "definition": "alpha_s = E[R_s] - r_s, expected return minus the SML required return. Zero for every stock when the market portfolio is efficient."
+    },
+    {
+     "term": "Required return",
+     "definition": "r_s = r_f + beta_s (E[R_Mkt] - r_f) from the security market line."
+    },
+    {
+     "term": "Positive-alpha / negative-alpha trading",
+     "definition": "Buy positive alpha (price up, expected return down), sell negative alpha (price down, expected return up) until alpha returns to zero."
+    },
+    {
+     "term": "Efficient market portfolio",
+     "definition": "The market portfolio is efficient when every stock is on the SML. Competition among investors trading on non-zero alphas maintains it."
+    },
+    {
+     "term": "Informed versus uninformed",
+     "definition": "Holding the market portfolio does not depend on information or skill; it guarantees the average investor's return, and so alpha of zero."
+    },
+    {
+     "term": "Rational expectations",
+     "definition": "All investors correctly interpret their own information and what can be inferred from prices and others' trades."
+    },
+    {
+     "term": "Average alpha of investors is zero",
+     "definition": "The average portfolio of all investors is the market portfolio, so the average alpha is zero (before trading costs)."
+    },
+    {
+     "term": "When the market portfolio can be inefficient",
+     "definition": "Only if many investors (1) misinterpret information and think they earn positive alpha, or (2) care about aspects of their portfolio other than expected return and volatility."
+    },
+    {
+     "term": "Familiarity bias and relative wealth concerns",
+     "definition": "Under-diversification: favoring familiar companies; caring about performance relative to peers."
+    },
+    {
+     "term": "Overconfidence and sensation seeking",
+     "definition": "Overconfidence: believing you can pick winners, so trading too much. Sensation seeking: desire for novel, intense risk-taking (gambling)."
+    },
+    {
+     "term": "Disposition effect",
+     "definition": "Holding on to stocks that have lost value and selling stocks that have risen since purchase."
+    },
+    {
+     "term": "Attention, mood, experience",
+     "definition": "Buying stocks that are in the news; higher returns on sunny days; overweighting your own era's returns."
+    },
+    {
+     "term": "Herd behavior and informational cascade",
+     "definition": "Herd: similar trading errors from following each other. Cascade: ignoring your own information hoping to profit from others'."
+    },
+    {
+     "term": "Size effect",
+     "definition": "Small-cap stocks earn higher average returns than the CAPM predicts, even after adjusting for their higher betas."
+    },
+    {
+     "term": "Value effect",
+     "definition": "High book-to-market (value) stocks earn higher average returns than low book-to-market (growth) stocks."
+    },
+    {
+     "term": "Data snooping bias",
+     "definition": "Searching many characteristics guarantees some will correlate with average returns by chance."
+    },
+    {
+     "term": "Momentum strategy",
+     "definition": "Buy past winners, short past losers (PR1YR: top 30% minus bottom 30% of prior-year return)."
+    },
+    {
+     "term": "Proxy error",
+     "definition": "The true market portfolio may be efficient while the proxy (e.g. S&P 500, omitting real estate, art) is not."
+    },
+    {
+     "term": "Self-financing portfolio",
+     "definition": "Long some stocks, short others with equal market value; portfolio weights sum to zero."
+    },
+    {
+     "term": "Multifactor model / APT",
+     "definition": "E[R_s] = r_f + sum beta_s^n (E[R_Fn] - r_f). The CAPM is the single-factor case; the APT is a multifactor model."
+    },
+    {
+     "term": "Fama-French-Carhart (FFC)",
+     "definition": "Four-factor model: market excess return, SMB (small minus big), HML (high minus low book-to-market), PR1YR (momentum)."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Required return (SML)",
+     "expr": "r_s = r_f + beta_s x (E[R_Mkt] - r_f)",
+     "meaning": "Slide 7."
+    },
+    {
+     "name": "Alpha",
+     "expr": "alpha_s = E[R_s] - r_s",
+     "meaning": "Slide 8. Positive: above the SML (buy); negative: below it (sell)."
+    },
+    {
+     "name": "Regression alpha",
+     "expr": "(R_s - r_f) = alpha_s + beta_s (R_Mkt - r_f) + eps_s",
+     "meaning": "Ch 12 slide 18; the intercept is the historical alpha."
+    },
+    {
+     "name": "Value of a perpetuity",
+     "expr": "Market value = CF / r",
+     "meaning": "Slides 39-40: $2.2M/0.12 = $18,333,333; $2.2M/0.16 = $13,750,000."
+    },
+    {
+     "name": "Zero-sum alpha",
+     "expr": "sum over investor groups of (wealth share x alpha) = 0",
+     "meaning": "Slide 15: average alpha of all investors is zero (before trading costs)."
+    },
+    {
+     "name": "General multifactor model",
+     "expr": "E[R_s] = r_f + sum_n beta_s^n (E[R_Fn] - r_f)",
+     "meaning": "Slide 47."
+    },
+    {
+     "name": "Self-financing factors",
+     "expr": "E[R_s] = r_f + sum_n beta_s^n E[R_Fn]",
+     "meaning": "Slide 50. Weights sum to zero, so each factor's expected return is already a premium."
+    },
+    {
+     "name": "Fama-French-Carhart",
+     "expr": "E[R_s] = r_f + b_Mkt (E[R_Mkt] - r_f) + b_SMB E[R_SMB] + b_HML E[R_HML] + b_PR1YR E[R_PR1YR]",
+     "meaning": "Slide 54. Table 13.1 monthly averages: 0.61, 0.25, 0.38, 0.70 (%)."
+    },
+    {
+     "name": "Alpha after fees (not on slides)",
+     "expr": "alpha to investors = alpha before fees - fee",
+     "meaning": "Needed for book question 13-15; used in practice question ch13-q6."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "slider",
+     "id": "ch13-alpha-slider",
+     "title": "Alpha from the SML",
+     "formula": "er - (rf + b*(em - rf))",
+     "vars": [
+      {
+       "name": "er",
+       "label": "Expected return of the stock",
+       "min": 0,
+       "max": 20,
+       "step": 0.1,
+       "default": 13,
+       "unit": "%"
+      },
+      {
+       "name": "b",
+       "label": "Beta",
+       "min": -0.5,
+       "max": 2.5,
+       "step": 0.05,
+       "default": 1.3
+      },
+      {
+       "name": "rf",
+       "label": "Risk-free rate",
+       "min": 0,
+       "max": 8,
+       "step": 0.1,
+       "default": 4,
+       "unit": "%"
+      },
+      {
+       "name": "em",
+       "label": "Expected market return",
+       "min": 4,
+       "max": 16,
+       "step": 0.1,
+       "default": 10,
+       "unit": "%"
+      }
+     ],
+     "output": {
+      "label": "Alpha",
+      "format": "number",
+      "decimals": 2,
+      "unit": "%"
+     },
+     "plot": {
+      "x": "b",
+      "yLabel": "Alpha (%)",
+      "zeroLine": true
+     },
+     "caption": "Illustrative numbers (not from a slide): stock with beta 1.3 and expected return 13%, r_f 4%, market 10% gives required 11.8% and alpha +1.2%. Above zero means buy; as investors buy, price rises and the expected return falls until alpha is 0."
+    },
+    {
+     "type": "chart",
+     "id": "ch13-sml-alpha",
+     "kind": "scatter",
+     "title": "Stocks relative to the SML (illustrative; r_f 4%, market 10%)",
+     "data": [
+      {
+       "name": "T-bill",
+       "beta": 0,
+       "ret": 4.0
+      },
+      {
+       "name": "B: beta 0.6, E 7%",
+       "beta": 0.6,
+       "ret": 7.0
+      },
+      {
+       "name": "Market",
+       "beta": 1.0,
+       "ret": 10.0
+      },
+      {
+       "name": "A: beta 1.3, E 13%",
+       "beta": 1.3,
+       "ret": 13.0
+      },
+      {
+       "name": "SML at 0.6",
+       "beta": 0.6,
+       "ret": 7.6
+      },
+      {
+       "name": "SML at 1.3",
+       "beta": 1.3,
+       "ret": 11.8
+      }
+     ],
+     "x": "beta",
+     "y": "ret",
+     "xLabel": "Beta",
+     "yLabel": "Expected return (%)",
+     "annotations": [
+      {
+       "x": 1.3,
+       "y": 13.0,
+       "label": "A: alpha +1.2% (above SML)"
+      },
+      {
+       "x": 0.6,
+       "y": 7.0,
+       "label": "B: alpha -0.6% (below SML)"
+      }
+     ],
+     "caption": "Illustrative, computed: SML = 4% + 6% x beta, so required returns are 7.6% (beta 0.6) and 11.8% (beta 1.3). A is a buy, B a sell."
+    },
+    {
+     "type": "chart",
+     "id": "ch13-barber-odean",
+     "kind": "bar",
+     "title": "More trading, lower returns (Fig 13.4; values read off the slide chart by eye)",
+     "data": [
+      {
+       "group": "Q1 lowest turnover",
+       "ret": 18.7
+      },
+      {
+       "group": "Q2",
+       "ret": 17.8
+      },
+      {
+       "group": "Q3",
+       "ret": 17.0
+      },
+      {
+       "group": "Q4",
+       "ret": 15.3
+      },
+      {
+       "group": "Q5 highest turnover",
+       "ret": 11.4
+      },
+      {
+       "group": "S&P 500",
+       "ret": 18.2
+      }
+     ],
+     "x": "group",
+     "y": "ret",
+     "xLabel": "Turnover quintile of individual investors (Barber and Odean)",
+     "yLabel": "Annual return (%)",
+     "caption": "Approximate readings; the shape is the point. Annual return falls steadily with turnover; only the least active quintile roughly matches the index. Overconfidence leads to excess trading, which costs money."
+    },
+    {
+     "type": "chart",
+     "id": "ch13-fund-alphas",
+     "kind": "bar",
+     "title": "Average alpha of US mutual funds, 1975-2002 (Fig 13.7; read by eye)",
+     "data": [
+      {
+       "fund": "Aggressive growth",
+       "alpha": -0.4
+      },
+      {
+       "fund": "Growth",
+       "alpha": -0.4
+      },
+      {
+       "fund": "Growth & income",
+       "alpha": -1.06
+      },
+      {
+       "fund": "Balance or income",
+       "alpha": -0.66
+      },
+      {
+       "fund": "All",
+       "alpha": -0.5
+      }
+     ],
+     "x": "fund",
+     "y": "alpha",
+     "xLabel": "Fund type",
+     "yLabel": "Average annual alpha (%)",
+     "caption": "Approximate readings from the slide. Every category is negative: the median managed fund destroys value (slide 32)."
+    },
+    {
+     "type": "chart",
+     "id": "ch13-ffc-terms",
+     "kind": "bar",
+     "title": "Bank of America cost of capital by FFC term (Example 13.3B, % per month)",
+     "data": [
+      {
+       "term": "Risk-free",
+       "pct": 0.1
+      },
+      {
+       "term": "Market 0.186 x 0.61",
+       "pct": 0.1135
+      },
+      {
+       "term": "SMB 0.514 x 0.25",
+       "pct": 0.1285
+      },
+      {
+       "term": "HML 0.382 x 0.38",
+       "pct": 0.1452
+      },
+      {
+       "term": "PR1YR 0.211 x 0.70",
+       "pct": 0.1477
+      }
+     ],
+     "x": "term",
+     "y": "pct",
+     "xLabel": "Term in the FFC equation",
+     "yLabel": "Contribution (% per month)",
+     "caption": "All five terms computed: they sum to 0.6348% per month. The slide annualizes by multiplying by 12 to get 7.62%; compounding would give 7.89%. Most of the premium over the risk-free rate comes from the size, value and momentum exposures, not the market beta."
+    },
+    {
+     "type": "compare",
+     "id": "ch13-bias-table",
+     "title": "Behavioral biases at a glance (slides 17-25)",
+     "columns": [
+      "Bias",
+      "What investors do",
+      "Consequence"
+     ],
+     "rows": [
+      {
+       "label": "Familiarity bias",
+       "cells": [
+        "Favor companies they know",
+        "Under-diversified portfolios"
+       ]
+      },
+      {
+       "label": "Relative wealth concerns",
+       "cells": [
+        "Care about performance versus peers",
+        "Hold portfolios other than the market"
+       ]
+      },
+      {
+       "label": "Overconfidence",
+       "cells": [
+        "Believe they can pick winners and losers",
+        "Trade too much; returns fall with turnover (Fig 13.4)"
+       ]
+      },
+      {
+       "label": "Sensation seeking",
+       "cells": [
+        "Seek novel, intense risk (gambling)",
+        "Excess trading, lottery-like holdings"
+       ]
+      },
+      {
+       "label": "Disposition effect",
+       "cells": [
+        "Hold losers, sell winners",
+        "Systematic, not random; can create exploitable patterns"
+       ]
+      },
+      {
+       "label": "Attention, mood, experience",
+       "cells": [
+        "Buy stocks in the news; mood and era matter",
+        "Correlated demand moves prices"
+       ]
+      },
+      {
+       "label": "Herd / cascade",
+       "cells": [
+        "Copy others, ignore own information",
+        "Common errors do not cancel out"
+       ]
+      }
+     ],
+     "highlight": 2
+    },
+    {
+     "type": "compare",
+     "id": "ch13-alpha-explanations",
+     "title": "Why might a positive-alpha strategy persist? (slides 44-46)",
+     "columns": [
+      "Explanation",
+      "Idea",
+      "Example on the slides"
+     ],
+     "rows": [
+      {
+       "label": "Barriers to entry",
+       "cells": [
+        "Something restricts competition",
+        "Hard to believe for strategies known 15+ years"
+       ]
+      },
+      {
+       "label": "Inefficiency (missing risk)",
+       "cells": [
+        "Beta is not an adequate risk measure",
+        "Strategy carries risk the CAPM misses"
+       ]
+      },
+      {
+       "label": "Proxy error",
+       "cells": [
+        "Our market proxy is wrong, not the theory",
+        "No art, jewelry or real estate in the 'market'"
+       ]
+      },
+      {
+       "label": "Behavioral biases",
+       "cells": [
+        "Investors hold inefficient portfolios",
+        "Buying stocks promoted on Mad Money or social media"
+       ]
+      },
+      {
+       "label": "Other preferences / non-tradable wealth",
+       "cells": [
+        "Investors care about more than volatility",
+        "Black Swans; socially responsible funds"
+       ]
+      }
+     ],
+     "highlight": 1
+    },
+    {
+     "type": "stepper",
+     "id": "ch13-fees",
+     "title": "Why investors' alpha after fees ends at zero (not on slides; supports book question 13-15)",
+     "frames": [
+      {
+       "title": "Set-up (illustrative)",
+       "text": "A manager earns 3% alpha before fees on the first $100M, then 0% on any extra money (it goes into the market). The fee is 1% of assets."
+      },
+      {
+       "title": "Investors' alpha today",
+       "text": "Positive after-fee alpha attracts new money.",
+       "math": "3% - 1% = 2% > 0  ->  inflows"
+      },
+      {
+       "title": "Equilibrium condition",
+       "text": "Money flows in until investors' after-fee alpha is zero. With x of new money earning 0:",
+       "math": "(100 x 3% + x x 0%)/(100 + x) - 1% = 0  ->  x = 200"
+      },
+      {
+       "title": "Result",
+       "text": "Assets are $300M; before-fee alpha has been diluted to 1% and the fee takes all of it; fee income is 1% of $300M.",
+       "math": "300/300 = 1%;  fee = $3.0M;  investors' alpha = 0"
+      }
+     ]
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "Spotting buys and sells from alpha (illustrative numbers; slides 7-10 logic)",
+     "prompt": "r_f = 4%, expected market return 10%. Stock A: beta 1.3, expected return 13%. Stock B: beta 0.6, expected return 7%. Stock C: beta 1.0, expected return 10%. Find each alpha and say what competitive trading does.",
+     "steps": [
+      {
+       "title": "Market premium",
+       "text": "E[R_Mkt] - r_f.",
+       "math": "10% - 4% = 6%"
+      },
+      {
+       "title": "Required returns",
+       "text": "SML for each.",
+       "math": "A: 4 + 1.3 x 6 = 11.8%;  B: 4 + 0.6 x 6 = 7.6%;  C: 4 + 1.0 x 6 = 10.0%"
+      },
+      {
+       "title": "Alphas",
+       "text": "Expected minus required.",
+       "math": "A: 13 - 11.8 = +1.2%;  B: 7 - 7.6 = -0.6%;  C: 10 - 10 = 0"
+      },
+      {
+       "title": "Trade",
+       "text": "Buy A (price rises, expected return falls toward 11.8%); sell B (price falls, expected return rises toward 7.6%); C is on the SML."
+      }
+     ],
+     "answer": "Alphas +1.2%, -0.6%, 0. Buying A and selling B pushes both back onto the SML; as long as investors keep trading on non-zero alphas, the market portfolio stays efficient. Illustrative numbers; the slides give the logic, not these values."
+    },
+    {
+     "title": "Average alpha is zero: who pays the informed investors? (slide 15 logic; illustrative numbers)",
+     "prompt": "Investors are 5% informed (alpha +1.5%), 40% passive market holders, and 55% fad followers. What alpha must the fad followers earn on average?",
+     "steps": [
+      {
+       "title": "Passive holders",
+       "text": "They hold the market portfolio, so by Example 13.1 they earn the average investor's return: alpha = 0."
+      },
+      {
+       "title": "Zero-sum condition",
+       "text": "Wealth-weighted alphas must sum to zero (average alpha = 0 before costs).",
+       "math": "0.05(1.5%) + 0.40(0%) + 0.55(a) = 0"
+      },
+      {
+       "title": "Solve",
+       "text": "Fad followers' alpha.",
+       "math": "a = -0.075% / 0.55 = -0.136%"
+      }
+     ],
+     "answer": "About -0.14%. Informed investors can earn positive alpha only if someone else earns negative alpha; holding the market guarantees you are not that someone."
+    },
+    {
+     "title": "Size effect as an estimation artifact (Examples 13.2A and 13.2B, slides 39-42)",
+     "prompt": "ABC and XYZ each pay $2.2 million per year forever. ABC's cost of capital is 12%, XYZ's 16%. (A) Which has the higher value and which the higher expected return? (B) Suppose both are assigned the same estimated beta that implies a 15% CAPM return. What are the alphas, and how do they relate to market value?",
+     "steps": [
+      {
+       "title": "Values",
+       "text": "Perpetuity.",
+       "math": "ABC: 2.2M/0.12 = $18,333,333;  XYZ: 2.2M/0.16 = $13,750,000"
+      },
+      {
+       "title": "Expected returns",
+       "text": "Equal to the costs of capital.",
+       "math": "ABC 12%, XYZ 16%"
+      },
+      {
+       "title": "Alphas at 15%",
+       "text": "Expected minus CAPM-required.",
+       "math": "ABC: 12 - 15 = -3%;  XYZ: 16 - 15 = +1%"
+      },
+      {
+       "title": "Relationship",
+       "text": "Lower market value goes with the higher alpha."
+      }
+     ],
+     "answer": "ABC is worth more and has the lower expected return; with a common (mis-estimated or inefficient-proxy) beta, the smaller firm XYZ shows alpha +1% and ABC -3%. This is how a 'size effect' appears if beta is wrong."
+    },
+    {
+     "title": "Cost of capital with the Fama-French-Carhart model (Example 13.3B, slides 56-58)",
+     "prompt": "Bank of America factor betas: market 0.186, SMB 0.514, HML 0.382, PR1YR 0.211. Monthly r_f = 0.1%. Use Table 13.1 averages (market premium 0.61%, SMB 0.25%, HML 0.38%, PR1YR 0.70% per month). Find the monthly and annual cost of capital using the slide's annualization.",
+     "steps": [
+      {
+       "title": "Market term",
+       "text": "Beta times market premium.",
+       "math": "0.186 x 0.61% = 0.11346%"
+      },
+      {
+       "title": "SMB, HML, PR1YR terms",
+       "text": "Beta times the factor portfolio's average return (already a premium).",
+       "math": "0.514 x 0.25 = 0.1285%;  0.382 x 0.38 = 0.14516%;  0.211 x 0.70 = 0.1477%"
+      },
+      {
+       "title": "Add the risk-free rate",
+       "text": "Sum of the five terms.",
+       "math": "0.1 + 0.11346 + 0.1285 + 0.14516 + 0.1477 = 0.6348% per month"
+      },
+      {
+       "title": "Annualize (slide convention)",
+       "text": "Multiply by 12.",
+       "math": "12 x 0.6348% = 7.62%"
+      }
+     ],
+     "answer": "0.6348% per month, 7.62% per year by the slide's x 12. Compounding instead would give 7.89%; a question that does not specify should follow the slide."
+    }
+   ],
+   "pitfalls": [
+    "**Positive alpha is a buy, but the price then rises.** Buying pushes the price up and the expected return down until alpha is zero; selling does the reverse. Do not say buying a positive-alpha stock raises its expected return.",
+    "**Alpha is expected minus required, not minus the market return.** alpha = E[R] - (r_f + beta (E[R_Mkt] - r_f)). Comparing to the market return, or forgetting r_f, is the usual error.",
+    "**Holding the market portfolio does not need information or skill.** It guarantees the average investor's return (alpha 0 before costs). 'You need to be informed to hold the market' is wrong.",
+    "**The average investor's alpha is zero before costs, negative after.** That is why the median mutual fund has a negative alpha and why 'hold the market' is the Buffett advice.",
+    "**Past performance does not predict future alpha.** Fig 13.8: managers are hired after excess returns of about 3.4% per year and deliver far less afterwards.",
+    "**Disposition effect is holding losers, selling winners.** Not the reverse. (And it is a bias, not an optimizing tax strategy.)",
+    "**Random individual errors cancel; systematic ones do not.** Only when many investors err the same way (herding, attention, disposition) can prices be affected.",
+    "**HML is high minus low book-to-market.** It buys value (high B/M) and shorts growth (low B/M). Slide 52's wording is reversed.",
+    "**SMB and HML, PR1YR are already premiums.** Because they are self-financing (weights sum to zero), their expected returns are used as they stand; only the market term subtracts r_f.",
+    "**Annualizing a monthly cost of capital.** The slide multiplies by 12 (7.62%); compounding gives 7.89%. Match what the question says or the slide.",
+    "**Small firm outperformance is not proof of inefficiency.** The slide lists five explanations, including data snooping, a mis-estimated beta (Example 13.2B), proxy error and unpriced risks."
+   ],
+   "quotes": [],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch13-chk1",
+     "q": "r_f = 3%, E[R_Mkt] = 9%. A stock has beta 1.5 and expected return 11%. What is its alpha, and what is the likely market reaction?",
+     "options": [
+      "+2.0%; investors sell it, lowering its price",
+      "-1.0%; investors sell it, lowering its price",
+      "+2.0%; investors buy it, raising its price",
+      "-1.0%; investors buy it, raising its price",
+      "0; no reaction"
+     ],
+     "answer": 1,
+     "why": "Required = 3 + 1.5 x 6 = 12%. Alpha = 11 - 12 = -1%. Negative alpha: investors sell, the price falls and the expected return rises back to 12%."
+    },
+    {
+     "type": "mcq",
+     "id": "ch13-chk2",
+     "q": "An uninformed investor wants to guarantee she does no worse than the average investor. What should she do?",
+     "options": [
+      "Buy stocks recently featured on financial television",
+      "Trade frequently to catch informed investors' mistakes",
+      "Hold a portfolio concentrated in familiar companies",
+      "Hold the value-weighted market portfolio",
+      "Hold an equally weighted portfolio of all stocks"
+     ],
+     "answer": 3,
+     "why": "Example 13.1: the aggregate of all investors' portfolios is the market portfolio, so holding the market earns the average investor's return."
+    },
+    {
+     "type": "mcq",
+     "id": "ch13-chk3",
+     "q": "Which is NOT one of the two conditions under which the market portfolio can be inefficient?",
+     "options": [
+      "Many investors misinterpret information and believe they earn positive alpha",
+      "Many investors care about aspects of their portfolio other than expected return and volatility",
+      "Investors have different risk tolerances for the share of wealth in r_f",
+      "Investors hold inefficient portfolios because of such preferences",
+      "Investors earn negative alphas without realizing it"
+     ],
+     "answer": 2,
+     "why": "Different risk tolerances only change how much goes in r_f versus the market, which the CAPM allows (slide 12). The two conditions are misinterpreting information and caring about other portfolio features (slide 16)."
+    },
+    {
+     "type": "mcq",
+     "id": "ch13-chk4",
+     "q": "In the Fama-French-Carhart model, which description of the HML portfolio is correct?",
+     "options": [
+      "Long small stocks, short large stocks",
+      "Long low book-to-market stocks, short high book-to-market stocks",
+      "Long last year's winners, short last year's losers",
+      "Long high book-to-market stocks, short low book-to-market stocks",
+      "Long the market, short T-bills"
+     ],
+     "answer": 3,
+     "why": "HML = high minus low book-to-market: buy value, short growth. Slide 52's wording is reversed (the slide admits a typo). A is SMB; C is PR1YR."
+    },
+    {
+     "type": "mcq",
+     "id": "ch13-chk5",
+     "q": "Two firms pay the same perpetual dividend, but firm 1's cost of capital is 10% and firm 2's is 14%. Both are assigned a CAPM return of 13% from the same estimated beta. Which statement is correct?",
+     "options": [
+      "Firm 1 has the higher market value and the higher alpha",
+      "Firm 2 has the higher market value and the higher alpha",
+      "Firm 1 has the higher market value and alpha of -3%; firm 2 has alpha +1%",
+      "The two firms have equal alphas because betas are equal",
+      "Firm 1 has the lower market value and alpha of +3%"
+     ],
+     "answer": 2,
+     "why": "Value = CF/r so the lower-r firm (firm 1) is worth more. Alphas: 10 - 13 = -3% and 14 - 13 = +1%. The lower-value firm has the higher alpha (Example 13.2B)."
+    },
+    {
+     "type": "mcq",
+     "id": "ch13-chk6",
+     "q": "Which finding best supports the claim that the median actively managed mutual fund adds no value for its investors?",
+     "options": [
+      "Funds with high past returns have positive CAPM alphas",
+      "Estimated alphas of US mutual funds are negative on average in every fund category",
+      "Fund managers trade rarely",
+      "Managers have much lower trading costs than individuals",
+      "NYSE turnover has risen since 1970"
+     ],
+     "answer": 1,
+     "why": "Fig 13.7: average alphas are negative across fund types (about -0.5% overall). Slides also say trading costs exceed profits and past performance does not predict future alpha."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch13-q1",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Alpha and trading on it (not worked in class)",
+   "setup": "The risk-free rate is 3% and the expected return on the market is 9%. Stock P has beta 1.5 and expected return 12.5%. Stock Q has beta 0.5 and expected return 5%. Stock R has beta 1.2 and expected return 10.2%. Closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is Stock P's alpha?\n\n(A) -0.5%\n(B) +3.5%\n(C) +0.5%\n(D) 0\n(E) +12.5%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "Which stock is the clearest sell?\n\n(A) P\n(B) R\n(C) None; all are on the SML\n(D) Q\n(E) Both P and R",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "If many investors act on Stock P's alpha, what is the likely outcome?\n\n(A) Its price rises and its expected return falls toward its required return\n(B) Its price falls and its expected return rises\n(C) Its price and expected return both rise\n(D) Nothing changes because alpha is a risk measure\n(E) Its beta falls to zero",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Required = 3 + 1.5 x 6 = 12%. Alpha = 12.5 - 12 = +0.5%. -0.5% flips the sign; 3.5% forgets the beta (12.5 - 9). **Answer: (C)**",
+    "Q: required = 3 + 0.5 x 6 = 6%, alpha = 5 - 6 = -1%. R: required = 3 + 1.2 x 6 = 10.2%, alpha 0. P: +0.5%. Q has negative alpha, so sell Q. **Answer: (D)**",
+    "Buying a positive-alpha stock pushes its price up and so lowers its expected return, until alpha is zero (back onto the SML). **Answer: (A)**"
+   ],
+   "rubric": [
+    "Alpha = E[R] - SML required return",
+    "Identifies negative alpha as a sell",
+    "Price up / expected return down when buying"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch13-q2",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Who earns the alpha? (not worked in class)",
+   "setup": "Investors fall into three groups by wealth: 10% informed, 40% passive holders of the market portfolio, and 50% fad followers. The informed investors earn an alpha of +2.0% on average. Closest-answer convention; ignore trading costs.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What alpha do the passive investors earn?\n\n(A) +2.0%\n(B) Slightly negative\n(C) 0\n(D) +0.2%\n(E) Cannot be determined",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the average alpha of the fad followers?\n\n(A) -0.2%\n(B) -0.4%\n(C) -2.0%\n(D) -4.0%\n(E) +0.4%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "A friend with no information wants to be sure not to lose to the informed investors. The best advice is to:\n\n(A) Trade often to catch up\n(B) Follow the informed investors by copying recent news\n(C) Hold the market portfolio\n(D) Hold only familiar stocks\n(E) Hold only low-beta stocks",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Holding the market guarantees the average investor's return, so alpha is zero. **Answer: (C)**",
+    "Wealth-weighted alphas sum to zero: 0.10(2.0) + 0.40(0) + 0.50(a) = 0, so a = -0.2/0.50 = -0.4%. -0.2% forgets to divide by the fad group's 50% share. **Answer: (B)**",
+    "Because the sum of all investors' holdings is the market, the market portfolio is a guaranteed average-investor return. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Passive holders have alpha 0",
+    "Zero-sum weighted alpha",
+    "Market portfolio protects the uninformed"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch13-q3",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Same cash flows, different costs of capital (not worked in class)",
+   "setup": "Two firms each pay a dividend stream of $3 million per year in perpetuity. Firm LOW has a cost of capital of 10%. Firm HIGH has a cost of capital of 14%. Both are assigned the same estimated beta, which implies a CAPM expected return of 13% for each.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the market value of Firm HIGH?\n\n(A) $30.0 million\n(B) $23.1 million\n(C) $21.4 million\n(D) $42.0 million\n(E) $39.0 million",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What are the alphas of LOW and HIGH?\n\n(A) LOW +3%, HIGH -1%\n(B) LOW -3%, HIGH +1%\n(C) LOW -3%, HIGH -1%\n(D) Both 0\n(E) LOW +10%, HIGH +14%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Which statement describes the pattern?\n\n(A) The larger firm has the higher alpha\n(B) The lower market value firm has the higher alpha, like a size effect\n(C) Alpha is unrelated to market value\n(D) The higher-beta firm always has the higher alpha\n(E) Both firms are overvalued",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Value = CF / r = 3/0.14 = $21.4 million (LOW would be 3/0.10 = $30.0 million). $23.1 million is 3/0.13. **Answer: (C)**",
+    "alpha = expected - CAPM: LOW 10 - 13 = -3%; HIGH 14 - 13 = +1%. **Answer: (B)**",
+    "HIGH has the smaller market value ($21.4M vs $30.0M) and the higher alpha: the pattern looks like a size effect, produced here by a common (mis-estimated) beta. **Answer: (B)**"
+   ],
+   "rubric": [
+    "Perpetuity valuation",
+    "Alpha from expected return and CAPM return",
+    "Links lower value to higher alpha (Example 13.2B)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch13-q4",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Four-factor cost of capital (not worked in class)",
+   "setup": "A stock has FFC betas: market 1.1, SMB -0.2, HML 0.6, PR1YR -0.1. The monthly risk-free rate is 0.1%. Use the Table 13.1 average monthly premiums: market 0.61%, SMB 0.25%, HML 0.38%, PR1YR 0.70%. Annualize by multiplying the monthly rate by 12, as the slides do.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the monthly cost of capital?\n\n(A) 0.879%\n(B) 0.671%\n(C) 0.979%\n(D) 1.171%\n(E) 0.579%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the annual cost of capital (monthly x 12)?\n\n(A) 7.5%\n(B) 11.07%\n(C) 8.1%\n(D) 10.55%\n(E) 9.0%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Which factor contributes a negative amount to this stock's cost of capital?\n\n(A) Market and HML\n(B) HML only\n(C) SMB and PR1YR\n(D) Market only\n(E) None",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "0.1 + 1.1(0.61) + (-0.2)(0.25) + 0.6(0.38) + (-0.1)(0.70) = 0.1 + 0.671 - 0.05 + 0.228 - 0.07 = 0.879%. 0.671% is only the market term; 0.979% ignores a negative term. **Answer: (A)**",
+    "12 x 0.879% = 10.548%, about 10.55%. 11.07% would be compounding, (1.00879)^12 - 1, not the slide convention. **Answer: (D)**",
+    "SMB: -0.2 x 0.25 = -0.05%; PR1YR: -0.1 x 0.70 = -0.07%. The others are positive. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Sums r_f plus four beta x premium terms",
+    "Annualizes by x 12 as the slide does",
+    "Signs of factor contributions"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch13-q5",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Investor behavior and market efficiency (concepts)",
+   "setup": "Answer each as a multiple-choice concept question.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "An investor sells stocks that have risen since purchase and keeps stocks that have fallen. This is:\n\n(A) Overconfidence\n(B) Familiarity bias\n(C) The disposition effect\n(D) Herd behavior\n(E) Momentum investing",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "Individual investors with the highest portfolio turnover earned, on average:\n\n(A) The highest returns\n(B) The same return as everyone else\n(C) Returns above the S&P 500\n(D) Returns well below the least active investors\n(E) Returns unrelated to turnover",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Which statement about the median actively managed mutual fund is supported by the slides?\n\n(A) Its alpha is positive after fees\n(B) Past superior performance reliably predicts future outperformance\n(C) It destroys value for investors, with a negative average alpha\n(D) Its managers have lower trading costs than individuals\n(E) Its returns are explained by market beta alone",
+     "points": 1
+    },
+    {
+     "label": "(d)",
+     "prompt": "A strategy that buys small-cap stocks and shorts large-cap stocks is:\n\n(A) HML\n(B) PR1YR\n(C) The CAPM market portfolio\n(D) SMB\n(E) A momentum strategy",
+     "points": 1
+    },
+    {
+     "label": "(e)",
+     "prompt": "Which is NOT offered on the slides as a possible explanation of a persistent positive-alpha strategy?\n\n(A) Barriers to entry\n(B) Proxy error\n(C) Behavioral biases\n(D) Alternative risk preferences and non-tradable wealth\n(E) Investors being perfectly rational with identical information",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "That is the disposition effect: holding losers and selling winners. **Answer: (C)**",
+    "Fig 13.4: returns fall as turnover rises; the highest-turnover quintile earned well below the lowest-turnover quintile and below the S&P 500. **Answer: (D)**",
+    "Fig 13.7 and slide 31: the median fund destroys value, negative alpha, past performance is a poor predictor. **Answer: (C)**",
+    "SMB = small minus big. HML is high minus low book-to-market; PR1YR is momentum. **Answer: (D)**",
+    "Perfect rationality and identical information would imply efficiency, not explain a persistent anomaly; the other four are on slides 44-46. **Answer: (E)**"
+   ],
+   "rubric": [
+    "Recognizes the disposition effect",
+    "Reads the turnover-return relationship",
+    "Knows fund alpha evidence",
+    "Identifies SMB",
+    "Lists the five explanations"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch13-q6",
+   "sectionIds": [
+    "ch13-investor-behavior"
+   ],
+   "title": "Fees and fund flows (setting not on the slides)",
+   "setup": "A fund manager can earn an alpha of 3% before fees on up to $100 million. Any money beyond that is invested in the market portfolio and earns zero alpha. The fund charges 1% of assets per year. Investors move money in until their alpha after fees is zero. (This uses the idea behind assigned book question 13-15, which goes beyond the slide text.)",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What alpha do investors in the first $100 million earn after fees?\n\n(A) 3%\n(B) 1%\n(C) 2%\n(D) 0\n(E) 4%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "In equilibrium, what are the assets under management?\n\n(A) $100 million\n(B) $200 million\n(C) $400 million\n(D) $250 million\n(E) $300 million",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "What is the manager's annual fee income in equilibrium?\n\n(A) $1.0 million\n(B) $2.0 million\n(C) $3.0 million\n(D) $4.0 million\n(E) $0",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Alpha after fees = alpha before fees - fee = 3% - 1% = 2%, positive, so money flows in. **Answer: (C)**",
+    "With x of new money earning 0: (100 x 3%)/(100 + x) = 1%, so 300/(100 + x) = 1, 100 + x = 300, x = 200, total $300 million. At that point the before-fee alpha is 300/300 = 1%, equal to the fee. **Answer: (E)**",
+    "Fee = 1% x $300 million = $3.0 million. **Answer: (C)**"
+   ],
+   "rubric": [
+    "After-fee alpha = before-fee alpha minus fee",
+    "Solves for the zero-alpha size",
+    "Computes fee income"
+   ],
+   "difficulty": 4
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Alpha",
+   "back": "alpha = E[R] - (r_f + beta (E[R_Mkt] - r_f)): expected minus required return. Positive = above the SML (buy), negative = below (sell). Zero for all stocks if the market portfolio is efficient."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "How trading removes alpha",
+   "back": "Buying a positive-alpha stock raises its price and lowers its expected return; selling a negative-alpha stock lowers its price and raises its expected return, until it sits on the SML."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Why hold the market portfolio",
+   "back": "It guarantees the average investor's return (alpha 0 before costs) regardless of information or skill; the sum of all investors' portfolios is the market."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "When can the market portfolio be inefficient?",
+   "back": "Only if many investors (1) misinterpret information and think they earn positive alpha, or (2) care about portfolio features other than expected return and volatility."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Behavioral biases",
+   "back": "Familiarity bias, relative wealth concerns, overconfidence (too much trading), sensation seeking, disposition effect (hold losers, sell winners), attention, mood, experience, herd behavior, informational cascades."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Actively managed funds",
+   "back": "The median fund has a negative alpha; trading costs exceed profits; past performance does not predict future alpha. The average investor's alpha is zero before costs, negative after."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Size and value effects",
+   "back": "Small-cap and high book-to-market stocks earn more than the CAPM predicts. Explanations: data snooping, mis-estimated beta, proxy error, unpriced risk, behavioral biases, other preferences, barriers to entry."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "front": "Multifactor models and FFC",
+   "back": "E[R_s] = r_f + sum beta^n (E[R_Fn] - r_f); self-financing factors have weights summing to zero. FFC: market, SMB (small minus big), HML (high minus low B/M), PR1YR (momentum). Example 13.3B: 0.6348%/month, 7.62%/year."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can compute a stock's alpha from the SML and say whether to buy or sell and what happens to its price and expected return."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can explain why holding the market portfolio guarantees the average investor's return and why the average alpha of investors is zero."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can state the two conditions under which the market portfolio can be inefficient."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can name and describe the main behavioral biases (familiarity, overconfidence, disposition effect, herd behavior) and what the evidence says about trading and fund returns."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can give the five possible explanations of a positive-alpha strategy and explain how a size effect can arise from a mis-estimated beta."
+  },
+  {
+   "sectionId": "ch13-investor-behavior",
+   "item": "I can compute a four-factor (FFC) cost of capital from betas and Table 13.1 premiums and say what SMB, HML and PR1YR are."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 13 formulas (slides only)",
+   "lines": [
+    "alpha = E[R] - [rf + beta (E[Rm] - rf)];  alpha > 0: BUY (price up, E[R] down);  alpha < 0: SELL (price down, E[R] up)",
+    "Efficient market portfolio: all stocks on SML, alpha = 0",
+    "Hold the market = average investor's return = alpha 0 (no info or skill needed);  average alpha of all investors = 0 before costs, negative after",
+    "Zero-sum: sum(wealth share x alpha) = 0",
+    "Market value = CF / r;  lower value with same beta -> higher alpha (Ex 13.2B: ABC 18.33M, -3%; XYZ 13.75M, +1%)",
+    "Multifactor: E[Rs] = rf + sum beta^n (E[R_Fn] - rf);  self-financing weights sum to 0 -> E[Rs] = rf + sum beta^n E[R_Fn]",
+    "FFC: rf + bMkt(Em - rf) + bSMB E[SMB] + bHML E[HML] + bPR1YR E[PR1YR];  Table 13.1 monthly: 0.61, 0.25, 0.38, 0.70 (%)",
+    "Ex 13.3B BAC: 0.1 + 0.11346 + 0.1285 + 0.14516 + 0.1477 = 0.6348%/mo; x12 = 7.62% (compounded 7.89%)",
+    "Fund alpha after fees = alpha before fees - fee (not slides; book 13-15)"
+   ]
+  },
+  {
+   "heading": "Ch 13 traps",
+   "lines": [
+    "Two conditions for an inefficient market portfolio: misinterpret information; care about more than E[R] and volatility.",
+    "Disposition effect = hold LOSERS, sell WINNERS.",
+    "More turnover, lower return (Barber and Odean). Median fund alpha < 0. Past performance does not predict.",
+    "Five reasons for persistent alpha: barriers to entry, inefficiency/missing risk, proxy error, behavioral biases, other preferences / non-tradable wealth.",
+    "SMB = small minus big. HML = HIGH minus low B/M (slide 52 wording is reversed). PR1YR = top 30% minus bottom 30% prior-year return.",
+    "Random individual errors cancel; systematic ones (herd, attention) may not.",
+    "Size effect: small firms earn more than CAPM predicts; data snooping and mis-estimated beta are suspects.",
+    "CAPM is the most used method by CFOs (about 73%, Fig 13.11, read by eye); multifactor about 34%."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1370 @@
+{
+  "sections": [
+    {
+      "id": "ch06-bonds",
+      "title": "Chapter 6: Valuing bonds (zeros, coupon bonds, prices over time, credit risk, spreads)",
+      "lectures": [
+        "2026-10-19",
+        "2026-10-21",
+        "2026-10-26"
+      ],
+      "weight": "medium",
+      "weightWhy": "Chapter 6 was a main midterm source and the Oct 26 bond formula is the one he said to know for the final too. Coupon-bond pricing and the 'set up, don't solve' YTM, price before/after a coupon, pull to par and the replication price ($1,153) were all worked in full and flagged. The credit-risk table (price, YTM versus expected return) was worked on Oct 26 and tied to yellow 6-26. Spreads, ratings and sovereign charts were 'more about the big picture', so expect one conceptual question at most. Final is cumulative across nine chapters: expect two or three bond questions. Final exam notes (Dec 1): 35-40 MC questions in 2 hours, and roughly 60-70%+ come from material after the midterm, so Chapters 2-6 share only about 12-15 questions.",
+      "summary": "**Bonds are loans with fixed cash flows (6.1).** \"Remember, they're loans.\" The cash flows are fixed (so bonds are *fixed income*) but the price is not: \"even though it is fixed income, it's not fixed price.\" The math is the time value of money you already know; the work is translating bond words into N, CPN, FV and a rate (\"You got to translate the words into the formulas\").\n\n**Vocabulary.** Maturity date: final repayment. Term: time remaining, which becomes N (10 years semiannual: N = 20). Face value FV: the amount repaid and the base for coupons. Coupon rate: set by the issuer, quoted as an **APR**, so CPN = coupon rate x FV / k. Treasury bills are zeros up to 1 year; notes (1-10 years) and bonds (10+) pay coupons.\n\n**Zero-coupon bonds.** No coupons, so with a positive rate a zero sells at a discount. P = FV/(1 + YTM_n)^n and YTM_n = (FV/P)^(1/n) - 1: the one yield you can solve on a basic calculator. YTM_n is an annual rate; n only names the maturity. Class T-bill: $96,618.36 for $100,000 in one year gives 1.035, so 3.5%. Example 6.1: zero prices $96.62, $92.45, $87.63, $83.06 give spot rates 3.50%, 4.00%, 4.50%, 4.75%, the zero-coupon yield curve. Law of One Price: r_n = YTM_n of a default-free n-year zero.\n\n**Coupon bonds (Eq. 6.5).** Price = PV of the coupon annuity + PV of the face: P = CPN x (1/y)(1 - 1/(1+y)^N) + FV/(1+y)^N. \"This formula is always used for bonds.\" y is the *periodic* yield; **YTM is the single discount rate that equates PV of the remaining cash flows to the price and is always quoted as an annual APR: YTM = y x k** (not (1 + y)^k - 1). Example 6.3: 5-year, $1,000, 5% semiannual bond at $957.35: CPN = $25, N = 10, y = 3%, YTM = 6%. You cannot back y out of a price on a basic calculator: a coupon-bond YTM question asks you to *set up the equation* (\"don't actually solve it\"), or hands you y. Discount, par, premium compare price with face only (\"It doesn't mean it's on sale\"): coupon rate > YTM is a premium, = is par, < is a discount. Example 6.5 (30 years, annual coupons, $100 face, YTM 5%): 10% coupon $176.86, 5% coupon $100.00, 3% coupon $69.26.\n\n**Prices over time and with rates (6.2).** At a constant YTM the price moves toward par (\"This point I really want you to get\"). Example 6.6: the 10% bond at $176.86 is worth $185.71 just before the first coupon (the coupon sits at date 0: 10 + 29-year bond) and $175.71 just after. Repeating that gives the jagged Figure 6.1: up toward each coupon date, down by the coupon when paid, converging to face; the zero has no jags. Price and yield move inversely. Duration (one slide): longer bonds are more rate sensitive; short T-bills are the parking spot for cash.\n\n**Replication and no arbitrage (6.3).** Identical cash flows have the same price. A 3-year, $1,000, 10% annual bond pays $100, $100, $1,100: one 1-year zero ($96.62), one 2-year zero ($92.45) and eleven 3-year zeros (11 x $87.63) cost $1,153, so the bond must trade at $1,153 (= 100/1.035 + 100/1.04^2 + 1100/1.045^3); its single YTM is 4.44% (set up, not solved). If the market price differs, buy the cheap side and sell the other.\n\n**Credit risk (6.4).** Any discount rate = risk-free rate + risk premium; more credit risk means a lower price and a higher yield. Three cases, 1-year $1,000 zero, risk-free 4% (slides 45-50, worked Oct 26): *no default* P = 1000/1.04 = $961.54; *certain default* paying $900 is **risk-free** (\"risk means uncertainty\"), so P = 900/1.04 = $865.38, and the **YTM uses the promised $1,000**: 1000/865.38 - 1 = 15.56% (\"promise over price, minus 1\"; \"your money will not grow at this rate\"); *50% default* ($1,000 or $900): expected payoff $950, discount rate 4% + 1.1% = 5.1%, P = $903.90, YTM = 10.63% while the expected return is 5.1%. YTM is always above the expected return when default is possible. Ratings (Moody's) run AAA to junk; BBB and above is investment grade, BB and below speculative or junk; the line is a convention, raters are paid by issuers and are wrong at times, and you will not be asked to recite the descriptions. Junk can be a logical buy if the price is low enough (Burry).\n\n**Spreads and sovereign bonds (6.4-6.5), big picture only.** The yield curves for Treasuries, AAA and BBB never cross (Treasuries are the floor) and are snapshots of today. The credit (default) spread is the corporate yield minus the Treasury yield: about half a percent between neighbouring ratings in calm years, 1.5 to 2 percent in the Great Recession as money flees into Treasuries (Treasury yield down, corporate up). The LIBOR spread spiked to about 5% as banks stopped trusting each other. Treasuries are risk-free relative to all other options, not literally; governments do default (10-20% of countries at a typical time, about 40% around WWII); restructuring means accepting less than promised, the certain-payment case. European yields converged after the euro and diverged after 2008.\n\n**The Oct 26 toolkit.** The professor's advice for the last two days before the midterm, which he extended to the final: be very familiar with price = PV of the coupon annuity + PV of the face; cross off the face for an annuity or mortgage. Match the rate and N to the period, get the timeline right. The same line solves for a missing coupon, a PV or the interest paid, plus an unknown NPV cash flow X (multiply by (1+r)^t at X's own date), the price just before and just after a coupon, and the mortgage chain (payment, balance, cash from a sale; see Chapter 5).",
+      "concepts": [
+        {
+          "term": "Bond",
+          "definition": "A loan. The buyer pays the price today (money flows to the issuer) and receives fixed promised cash flows later. Issuers are governments and corporations."
+        },
+        {
+          "term": "Fixed income",
+          "definition": "The asset class of bonds: the promised cash flows are fixed. The price is not (Oct 21: \"it's not fixed price\")."
+        },
+        {
+          "term": "Maturity date / term",
+          "definition": "Maturity date is the final repayment date. Term is the time remaining until it; in the formulas it becomes N periods (years x k)."
+        },
+        {
+          "term": "Coupon (CPN)",
+          "definition": "The promised periodic interest payment, a dollar amount. Constant, first one paid one period from today: an annuity."
+        },
+        {
+          "term": "Face value (FV)",
+          "definition": "Notional amount repaid at maturity and used to compute the coupons. Typically $100 or $1,000 per bond. Transcribed as \"base value\" in the recordings."
+        },
+        {
+          "term": "Coupon rate",
+          "definition": "Set by the issuer, quoted as an APR. Gives CPN = coupon rate x FV / k."
+        },
+        {
+          "term": "k",
+          "definition": "Number of coupon payments per year (1 annual, 2 semiannual, 4 quarterly, 12 monthly)."
+        },
+        {
+          "term": "Zero-coupon bond",
+          "definition": "Pays no coupons, only FV at maturity. Sells at a discount whenever the rate is positive."
+        },
+        {
+          "term": "Treasury bills, notes, bonds",
+          "definition": "Bills: zero-coupon, maturity up to 1 year. Notes: coupon-paying, 1-10 years. Bonds: coupon-paying, over 10 years (slides 10 and 18)."
+        },
+        {
+          "term": "Yield to maturity (YTM)",
+          "definition": "The discount rate that sets the PV of the promised payments equal to the current price. The rate your money grows at to maturity, if the issuer does not default."
+        },
+        {
+          "term": "Spot rate / zero-coupon yield curve",
+          "definition": "r_n = YTM_n of a default-free zero maturing at n. Plotting r_n against n gives the zero-coupon yield curve."
+        },
+        {
+          "term": "Risk-free",
+          "definition": "Default-free; by convention U.S. Treasuries. Not literally risk-free (inflation, and no law says a government cannot default)."
+        },
+        {
+          "term": "Coupon bond",
+          "definition": "Pays CPN every period (an annuity, first payment one period from today) plus FV at maturity."
+        },
+        {
+          "term": "Yield to maturity (coupon bond)",
+          "definition": "The single discount rate y that sets the PV of the bond's remaining cash flows equal to its current price. Quoted as an annual APR: YTM = y x k."
+        },
+        {
+          "term": "Discount",
+          "definition": "Price < face value. Happens when the coupon rate is below the YTM. Not a bargain."
+        },
+        {
+          "term": "Par",
+          "definition": "Price = face value. Happens when the coupon rate equals the YTM. New bonds are typically issued near par (slide 4)."
+        },
+        {
+          "term": "Premium",
+          "definition": "Price > face value. Happens when the coupon rate is above the YTM. Not a sign of quality."
+        },
+        {
+          "term": "Pull to par",
+          "definition": "With YTM constant, a premium bond's price falls and a discount bond's price rises toward face value as maturity approaches."
+        },
+        {
+          "term": "Inverse price-yield relationship",
+          "definition": "As rates and yields rise, bond prices fall; as they fall, prices rise. Visible in Eq. 6.5 and in shifting demand for bonds."
+        },
+        {
+          "term": "Fixed income, not fixed price",
+          "definition": "The promised cash flows are fixed; the discount rate moves with the market, so the price fluctuates like a stock price."
+        },
+        {
+          "term": "Duration",
+          "definition": "The concept behind a bond's price sensitivity to interest rates. High duration: very sensitive. Low duration (short time left): barely moves, hence short T-bills for parking cash."
+        },
+        {
+          "term": "Law of One Price",
+          "definition": "Two investments with exactly the same cash flows (and comparable risk) must have the same price; otherwise there is an arbitrage."
+        },
+        {
+          "term": "Replicating portfolio",
+          "definition": "A set of zero-coupon bonds whose combined cash flows match the coupon bond's: one zero per coupon date sized to that date's cash flow."
+        },
+        {
+          "term": "Risk premium",
+          "definition": "The extra rate on top of the risk-free rate, unique to the issuer or industry. Higher risk, bigger premium."
+        },
+        {
+          "term": "Credit risk",
+          "definition": "The risk that the issuer defaults and does not pay all promised cash flows (slide 44)."
+        },
+        {
+          "term": "Corporate bond",
+          "definition": "A bond issued by a corporation to raise money; carries credit risk."
+        },
+        {
+          "term": "Investment grade vs speculative",
+          "definition": "Ratings AAA through BBB are investment grade; BB and below are speculative, also called junk or high-yield bonds (Table 6.4)."
+        },
+        {
+          "term": "Default (credit) spread",
+          "definition": "Yield on corporate bonds minus Treasury yield of the same maturity; the market's read of risk (slide 53)."
+        },
+        {
+          "term": "Promised vs expected cash flows",
+          "definition": "YTM is computed from the promised payments; expected return uses what you expect to receive. With default risk, YTM > expected return (slides 46-47; yellow 6-26)."
+        },
+        {
+          "term": "Risk-free vs certain default",
+          "definition": "Risk is uncertainty. A bond that will certainly pay $900 instead of $1,000 is defaulted but not risky: its cash flow is discounted at the risk-free rate. YTM still uses the $1,000 promise."
+        },
+        {
+          "term": "Bond pricing formula (the core tool)",
+          "definition": "Price = PV of the coupon annuity + PV of the face value. Drop the face-value term and it is the PV of any annuity, including a mortgage or loan."
+        },
+        {
+          "term": "Treasury floor",
+          "definition": "Treasury yields are the risk-free benchmark; corporate yields are above them. The ordering Treasuries, then AAA, then BBB never flips."
+        },
+        {
+          "term": "Flight to safety",
+          "definition": "In a crisis money moves into Treasuries, pushing their prices up and yields down while risky yields rise: spreads widen."
+        },
+        {
+          "term": "LIBOR spread",
+          "definition": "The yield on overnight interbank lending over the risk-free rate; a gauge of banks' distrust of each other (about 5% before the Great Recession)."
+        },
+        {
+          "term": "Restructuring",
+          "definition": "Bondholders agree to take less than promised to avoid a default. Economically the certain-partial-payment case."
+        },
+        {
+          "term": "N and y (coupon-bond notation)",
+          "definition": "N = number of coupon periods (years x k); y = the periodic yield (YTM / k). Both live in the coupon period: monthly coupons mean monthly y and N in months."
+        },
+        {
+          "term": "\"Set up, do not solve\" (YTM of a coupon bond)",
+          "definition": "He said a coupon-bond YTM question asks for the equation (right CPN, N, FV, discount) or gives y; you cannot solve for y on a basic calculator (Oct 21, repeated Oct 26). A zero's YTM (an n-th root) is solvable."
+        },
+        {
+          "term": "Price just before / just after a coupon",
+          "definition": "Just before, the coupon about to be paid sits at date 0 and counts in full; just after, it is in your bank account and the price falls by exactly the coupon (at a constant YTM)."
+        },
+        {
+          "term": "Sovereign bond",
+          "definition": "A bond issued by a national government. U.S. Treasuries are treated as default-free; all others are not (Greece 2012). Restructuring = accepting less than promised."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Bond price, the one formula (Eq. 6.5; Oct 26)",
+          "expr": "P = CPN x (1/y)[1 - 1/(1+y)^N] + FV/(1+y)^N",
+          "meaning": "CPN coupon per period = coupon rate x FV / k; y periodic yield; N = years x k. Drop the FV term for an annuity or mortgage."
+        },
+        {
+          "name": "Coupon payment (Eq. 6.1)",
+          "expr": "CPN = coupon rate x FV / k",
+          "meaning": "Dollar coupon per period. Coupon rate is an APR, FV is face value, k is coupons per year."
+        },
+        {
+          "name": "Price of a zero (Eq. 6.2)",
+          "expr": "P = FV / (1 + YTM_n)^n",
+          "meaning": "P is today's price (= PV), FV the face paid at maturity, n years to maturity, YTM_n the annual yield of an n-year zero."
+        },
+        {
+          "name": "YTM of an n-year zero (Eq. 6.3)",
+          "expr": "YTM_n = (FV / P)^(1/n) - 1",
+          "meaning": "Solvable on a basic calculator: divide, raise to 1/n with y^x, subtract 1."
+        },
+        {
+          "name": "Risk-free rate for maturity n",
+          "expr": "r_n = YTM_n  (default-free zero)",
+          "meaning": "Law of One Price: a default-free zero maturing at n earns the n-year risk-free rate."
+        },
+        {
+          "name": "Number of periods",
+          "expr": "N = years to maturity x k",
+          "meaning": "N and y must be in the coupon period."
+        },
+        {
+          "name": "YTM from the periodic yield",
+          "expr": "YTM = y x k   (APR)",
+          "meaning": "Semiannual y = 3% gives YTM = 6%. Not (1+y)^k - 1: that would be an EAR."
+        },
+        {
+          "name": "Premium / par / discount test",
+          "expr": "coupon rate > YTM: premium;  = : par;  < : discount",
+          "meaning": "Holds for any coupon bond priced at a single YTM; read it straight from the given rates."
+        },
+        {
+          "name": "Price just before a coupon",
+          "expr": "P_before = CPN + CPN x (1/y)(1 - 1/(1+y)^(N-1)) + FV/(1+y)^(N-1)",
+          "meaning": "N is the number of periods counting the coupon about to be paid; that coupon sits at date 0, so it is not discounted."
+        },
+        {
+          "name": "Coupon bond from spot rates (law of one price)",
+          "expr": "P = CPN/(1+YTM_1) + CPN/(1+YTM_2)^2 + ... + (CPN+FV)/(1+YTM_n)^n",
+          "meaning": "Each cash flow discounted at the spot rate for its own date. Same as buying (cash flow / 100) zeros at each zero's price per $100."
+        },
+        {
+          "name": "Then the bond's single YTM",
+          "expr": "P = sum of CF_t/(1+y)^t  (set up, don't solve)",
+          "meaning": "The coupon bond's YTM is a blend of the spot rates; with an upward curve it sits just below the longest spot rate (4.44% vs 4.50%)."
+        },
+        {
+          "name": "Discount rate with credit risk",
+          "expr": "r = r_f + risk premium",
+          "meaning": "r_f is the Treasury (risk-free) rate for that maturity."
+        },
+        {
+          "name": "Price of a risky one-year zero",
+          "expr": "P = expected payoff / (1 + r)",
+          "meaning": "Slide 49, worked Oct 26: 950 / 1.051 = $903.90 (expected payoff, discounted at r_f + premium)."
+        },
+        {
+          "name": "YTM uses promised cash flows",
+          "expr": "YTM = FV / P - 1  (one-year zero)",
+          "meaning": "Slide 46: 1000 / 865.38 - 1 = 15.56% even though only $900 will be paid."
+        },
+        {
+          "name": "Credit spread",
+          "expr": "spread = corporate yield - Treasury yield",
+          "meaning": "Wider for lower ratings."
+        },
+        {
+          "name": "Unknown cash flow at date t",
+          "expr": "X = [NPV + cost - sum of known PVs] x (1+r)^t",
+          "meaning": "Rearranged from NPV = -cost + CF1/(1+r) + ... + X/(1+r)^t + ... Multiply by (1+r)^t, the date of X, not by the last date."
+        },
+        {
+          "name": "Restructured promise",
+          "expr": "P = new promise / (1 + r_f);  YTM = old promise / P - 1",
+          "meaning": "The restructured amount is certain, so discount it at the risk-free rate; the quoted YTM still uses the original promise."
+        },
+        {
+          "name": "Price just after a coupon",
+          "expr": "P_after = P_before - CPN",
+          "meaning": "Same remaining cash flows minus the coupon just paid (185.71 - 10 = 175.71)."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "chart",
+          "id": "ch06-dyn-sawtooth",
+          "kind": "line",
+          "title": "Figure 6.1 rebuilt: price per $100 face at a constant 5% YTM, 30-year annual-coupon bonds",
+          "data": [
+            {
+              "t": "0",
+              "10% coupon": 176.86,
+              "5% coupon": 100.0,
+              "3% coupon": 69.26,
+              "Zero coupon": 23.14
+            },
+            {
+              "t": "1-",
+              "10% coupon": 185.71,
+              "5% coupon": 105.0,
+              "3% coupon": 72.72,
+              "Zero coupon": 24.29
+            },
+            {
+              "t": "1+",
+              "10% coupon": 175.71,
+              "5% coupon": 100.0,
+              "3% coupon": 69.72,
+              "Zero coupon": 24.29
+            },
+            {
+              "t": "2-",
+              "10% coupon": 184.49,
+              "5% coupon": 105.0,
+              "3% coupon": 73.2,
+              "Zero coupon": 25.51
+            },
+            {
+              "t": "2+",
+              "10% coupon": 174.49,
+              "5% coupon": 100.0,
+              "3% coupon": 70.2,
+              "Zero coupon": 25.51
+            },
+            {
+              "t": "3-",
+              "10% coupon": 183.22,
+              "5% coupon": 105.0,
+              "3% coupon": 73.71,
+              "Zero coupon": 26.78
+            },
+            {
+              "t": "3+",
+              "10% coupon": 173.22,
+              "5% coupon": 100.0,
+              "3% coupon": 70.71,
+              "Zero coupon": 26.78
+            },
+            {
+              "t": "4-",
+              "10% coupon": 181.88,
+              "5% coupon": 105.0,
+              "3% coupon": 74.25,
+              "Zero coupon": 28.12
+            },
+            {
+              "t": "4+",
+              "10% coupon": 171.88,
+              "5% coupon": 100.0,
+              "3% coupon": 71.25,
+              "Zero coupon": 28.12
+            },
+            {
+              "t": "5-",
+              "10% coupon": 180.47,
+              "5% coupon": 105.0,
+              "3% coupon": 74.81,
+              "Zero coupon": 29.53
+            },
+            {
+              "t": "5+",
+              "10% coupon": 170.47,
+              "5% coupon": 100.0,
+              "3% coupon": 71.81,
+              "Zero coupon": 29.53
+            },
+            {
+              "t": "6-",
+              "10% coupon": 178.99,
+              "5% coupon": 105.0,
+              "3% coupon": 75.4,
+              "Zero coupon": 31.01
+            },
+            {
+              "t": "6+",
+              "10% coupon": 168.99,
+              "5% coupon": 100.0,
+              "3% coupon": 72.4,
+              "Zero coupon": 31.01
+            },
+            {
+              "t": "7-",
+              "10% coupon": 177.44,
+              "5% coupon": 105.0,
+              "3% coupon": 76.02,
+              "Zero coupon": 32.56
+            },
+            {
+              "t": "7+",
+              "10% coupon": 167.44,
+              "5% coupon": 100.0,
+              "3% coupon": 73.02,
+              "Zero coupon": 32.56
+            },
+            {
+              "t": "8-",
+              "10% coupon": 175.82,
+              "5% coupon": 105.0,
+              "3% coupon": 76.67,
+              "Zero coupon": 34.18
+            },
+            {
+              "t": "8+",
+              "10% coupon": 165.82,
+              "5% coupon": 100.0,
+              "3% coupon": 73.67,
+              "Zero coupon": 34.18
+            },
+            {
+              "t": "9-",
+              "10% coupon": 174.11,
+              "5% coupon": 105.0,
+              "3% coupon": 77.36,
+              "Zero coupon": 35.89
+            },
+            {
+              "t": "9+",
+              "10% coupon": 164.11,
+              "5% coupon": 100.0,
+              "3% coupon": 74.36,
+              "Zero coupon": 35.89
+            },
+            {
+              "t": "10-",
+              "10% coupon": 172.31,
+              "5% coupon": 105.0,
+              "3% coupon": 78.08,
+              "Zero coupon": 37.69
+            },
+            {
+              "t": "10+",
+              "10% coupon": 162.31,
+              "5% coupon": 100.0,
+              "3% coupon": 75.08,
+              "Zero coupon": 37.69
+            },
+            {
+              "t": "11-",
+              "10% coupon": 170.43,
+              "5% coupon": 105.0,
+              "3% coupon": 78.83,
+              "Zero coupon": 39.57
+            },
+            {
+              "t": "11+",
+              "10% coupon": 160.43,
+              "5% coupon": 100.0,
+              "3% coupon": 75.83,
+              "Zero coupon": 39.57
+            },
+            {
+              "t": "12-",
+              "10% coupon": 168.45,
+              "5% coupon": 105.0,
+              "3% coupon": 79.62,
+              "Zero coupon": 41.55
+            },
+            {
+              "t": "12+",
+              "10% coupon": 158.45,
+              "5% coupon": 100.0,
+              "3% coupon": 76.62,
+              "Zero coupon": 41.55
+            },
+            {
+              "t": "13-",
+              "10% coupon": 166.37,
+              "5% coupon": 105.0,
+              "3% coupon": 80.45,
+              "Zero coupon": 43.63
+            },
+            {
+              "t": "13+",
+              "10% coupon": 156.37,
+              "5% coupon": 100.0,
+              "3% coupon": 77.45,
+              "Zero coupon": 43.63
+            },
+            {
+              "t": "14-",
+              "10% coupon": 164.19,
+              "5% coupon": 105.0,
+              "3% coupon": 81.32,
+              "Zero coupon": 45.81
+            },
+            {
+              "t": "14+",
+              "10% coupon": 154.19,
+              "5% coupon": 100.0,
+              "3% coupon": 78.32,
+              "Zero coupon": 45.81
+            },
+            {
+              "t": "15-",
+              "10% coupon": 161.9,
+              "5% coupon": 105.0,
+              "3% coupon": 82.24,
+              "Zero coupon": 48.1
+            },
+            {
+              "t": "15+",
+              "10% coupon": 151.9,
+              "5% coupon": 100.0,
+              "3% coupon": 79.24,
+              "Zero coupon": 48.1
+            },
+            {
+              "t": "16-",
+              "10% coupon": 159.49,
+              "5% coupon": 105.0,
+              "3% coupon": 83.2,
+              "Zero coupon": 50.51
+            },
+            {
+              "t": "16+",
+              "10% coupon": 149.49,
+              "5% coupon": 100.0,
+              "3% coupon": 80.2,
+              "Zero coupon": 50.51
+            },
+            {
+              "t": "17-",
+              "10% coupon": 156.97,
+              "5% coupon": 105.0,
+              "3% coupon": 84.21,
+              "Zero coupon": 53.03
+            },
+            {
+              "t": "17+",
+              "10% coupon": 146.97,
+              "5% coupon": 100.0,
+              "3% coupon": 81.21,
+              "Zero coupon": 53.03
+            },
+            {
+              "t": "18-",
+              "10% coupon": 154.32,
+              "5% coupon": 105.0,
+              "3% coupon": 85.27,
+              "Zero coupon": 55.68
+            },
+            {
+              "t": "18+",
+              "10% coupon": 144.32,
+              "5% coupon": 100.0,
+              "3% coupon": 82.27,
+              "Zero coupon": 55.68
+            },
+            {
+              "t": "19-",
+              "10% coupon": 151.53,
+              "5% coupon": 105.0,
+              "3% coupon": 86.39,
+              "Zero coupon": 58.47
+            },
+            {
+              "t": "19+",
+              "10% coupon": 141.53,
+              "5% coupon": 100.0,
+              "3% coupon": 83.39,
+              "Zero coupon": 58.47
+            },
+            {
+              "t": "20-",
+              "10% coupon": 148.61,
+              "5% coupon": 105.0,
+              "3% coupon": 87.56,
+              "Zero coupon": 61.39
+            },
+            {
+              "t": "20+",
+              "10% coupon": 138.61,
+              "5% coupon": 100.0,
+              "3% coupon": 84.56,
+              "Zero coupon": 61.39
+            },
+            {
+              "t": "21-",
+              "10% coupon": 145.54,
+              "5% coupon": 105.0,
+              "3% coupon": 88.78,
+              "Zero coupon": 64.46
+            },
+            {
+              "t": "21+",
+              "10% coupon": 135.54,
+              "5% coupon": 100.0,
+              "3% coupon": 85.78,
+              "Zero coupon": 64.46
+            },
+            {
+              "t": "22-",
+              "10% coupon": 142.32,
+              "5% coupon": 105.0,
+              "3% coupon": 90.07,
+              "Zero coupon": 67.68
+            },
+            {
+              "t": "22+",
+              "10% coupon": 132.32,
+              "5% coupon": 100.0,
+              "3% coupon": 87.07,
+              "Zero coupon": 67.68
+            },
+            {
+              "t": "23-",
+              "10% coupon": 138.93,
+              "5% coupon": 105.0,
+              "3% coupon": 91.43,
+              "Zero coupon": 71.07
+            },
+            {
+              "t": "23+",
+              "10% coupon": 128.93,
+              "5% coupon": 100.0,
+              "3% coupon": 88.43,
+              "Zero coupon": 71.07
+            },
+            {
+              "t": "24-",
+              "10% coupon": 135.38,
+              "5% coupon": 105.0,
+              "3% coupon": 92.85,
+              "Zero coupon": 74.62
+            },
+            {
+              "t": "24+",
+              "10% coupon": 125.38,
+              "5% coupon": 100.0,
+              "3% coupon": 89.85,
+              "Zero coupon": 74.62
+            },
+            {
+              "t": "25-",
+              "10% coupon": 131.65,
+              "5% coupon": 105.0,
+              "3% coupon": 94.34,
+              "Zero coupon": 78.35
+            },
+            {
+              "t": "25+",
+              "10% coupon": 121.65,
+              "5% coupon": 100.0,
+              "3% coupon": 91.34,
+              "Zero coupon": 78.35
+            },
+            {
+              "t": "26-",
+              "10% coupon": 127.73,
+              "5% coupon": 105.0,
+              "3% coupon": 95.91,
+              "Zero coupon": 82.27
+            },
+            {
+              "t": "26+",
+              "10% coupon": 117.73,
+              "5% coupon": 100.0,
+              "3% coupon": 92.91,
+              "Zero coupon": 82.27
+            },
+            {
+              "t": "27-",
+              "10% coupon": 123.62,
+              "5% coupon": 105.0,
+              "3% coupon": 97.55,
+              "Zero coupon": 86.38
+            },
+            {
+              "t": "27+",
+              "10% coupon": 113.62,
+              "5% coupon": 100.0,
+              "3% coupon": 94.55,
+              "Zero coupon": 86.38
+            },
+            {
+              "t": "28-",
+              "10% coupon": 119.3,
+              "5% coupon": 105.0,
+              "3% coupon": 99.28,
+              "Zero coupon": 90.7
+            },
+            {
+              "t": "28+",
+              "10% coupon": 109.3,
+              "5% coupon": 100.0,
+              "3% coupon": 96.28,
+              "Zero coupon": 90.7
+            },
+            {
+              "t": "29-",
+              "10% coupon": 114.76,
+              "5% coupon": 105.0,
+              "3% coupon": 101.1,
+              "Zero coupon": 95.24
+            },
+            {
+              "t": "29+",
+              "10% coupon": 104.76,
+              "5% coupon": 100.0,
+              "3% coupon": 98.1,
+              "Zero coupon": 95.24
+            },
+            {
+              "t": "30-",
+              "10% coupon": 110,
+              "5% coupon": 105,
+              "3% coupon": 103,
+              "Zero coupon": 100
+            }
+          ],
+          "x": "t",
+          "y": [
+            "10% coupon",
+            "5% coupon",
+            "3% coupon",
+            "Zero coupon"
+          ],
+          "xLabel": "Year (t- just before the coupon, t+ just after)",
+          "yLabel": "Price ($ per $100 face)",
+          "annotations": [
+            {
+              "x": "1-",
+              "y": 185.71,
+              "label": "$185.71 just before the first coupon"
+            }
+          ],
+          "caption": "The 10% bond starts at $176.86, rises to $185.71 just before the first coupon and drops to $175.71 just after it. Computed from Eq. 6.5 every year. Each coupon bond rises toward a coupon date and drops by the coupon; the zero is smooth; all reach $100 at maturity (the last point shows face + final coupon just before payment). He said he may show this chart and ask why it is jagged."
+        },
+        {
+          "type": "slider",
+          "id": "ch06-coupon-price-slider",
+          "title": "Coupon bond price: premium, par or discount",
+          "formula": "(c/100)*F/k * (1 - (1 + Y/100/k)^(-k*T)) / (Y/100/k) + F / (1 + Y/100/k)^(k*T)",
+          "vars": [
+            {
+              "name": "c",
+              "label": "Coupon rate (APR)",
+              "min": 0,
+              "max": 12,
+              "step": 0.5,
+              "default": 5,
+              "unit": "%"
+            },
+            {
+              "name": "Y",
+              "label": "YTM (APR)",
+              "min": 0.5,
+              "max": 12,
+              "step": 0.1,
+              "default": 5,
+              "unit": "%"
+            },
+            {
+              "name": "T",
+              "label": "Years to maturity",
+              "min": 1,
+              "max": 30,
+              "step": 1,
+              "default": 30
+            },
+            {
+              "name": "k",
+              "label": "Coupons per year",
+              "min": 1,
+              "max": 4,
+              "step": 1,
+              "default": 1
+            },
+            {
+              "name": "F",
+              "label": "Face value",
+              "min": 100,
+              "max": 1000,
+              "step": 900,
+              "default": 100,
+              "unit": "$"
+            }
+          ],
+          "output": {
+            "label": "Price",
+            "format": "currency",
+            "decimals": 2
+          },
+          "plot": {
+            "x": "Y",
+            "yLabel": "Price ($)"
+          },
+          "caption": "Defaults reproduce Example 6.5's par bond ($100.00). Set c = 10 for $176.86 (premium) or c = 3 for $69.26 (discount). The price crosses face value exactly where the YTM equals the coupon rate."
+        },
+        {
+          "type": "compare",
+          "id": "ch06-credit-table63",
+          "title": "Table 6.3 (slides 45-50, worked Oct 26): one-year, $1,000 zero, risk-free rate 4%",
+          "columns": [
+            "Case",
+            "Price",
+            "YTM (promised $1,000)",
+            "Expected return"
+          ],
+          "rows": [
+            {
+              "label": "Default-free",
+              "cells": [
+                "Default-free",
+                "$961.54",
+                "4.00%",
+                "4%"
+              ]
+            },
+            {
+              "label": "50% chance of default",
+              "cells": [
+                "50% default, $900 if default",
+                "$903.90",
+                "10.63%",
+                "5.1% (4% + 1.1% premium)"
+              ]
+            },
+            {
+              "label": "Certain default",
+              "cells": [
+                "Certain default, $900 paid",
+                "$865.38",
+                "15.56%",
+                "4%"
+              ]
+            }
+          ],
+          "caption": "Price falls and YTM rises as default becomes more likely; the YTM always exceeds the expected return once default is possible."
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Example 6.3: YTM of a coupon bond (set up, then convert)",
+          "prompt": "A five-year, $1,000 bond with a 5% coupon rate and semiannual coupons trades at $957.35. (a) Set up the equation for its yield. (b) Given that the solution is y = 3%, what is the YTM?",
+          "steps": [
+            {
+              "title": "Inputs",
+              "text": "Translate the words.",
+              "math": "CPN = 25, N = 10, FV = 1000, P = 957.35"
+            },
+            {
+              "title": "Set up (the exam answer for part a)",
+              "text": "Eq. 6.5 with y unknown. Stop here on the midterm.",
+              "math": "957.35 = 25 x (1/y)(1 - 1/(1+y)^10) + 1000/(1+y)^10"
+            },
+            {
+              "title": "Check the given y",
+              "text": "Plugging y = 0.03 back in gives $957.35, matching the price.",
+              "math": "25 x (1/0.03)(1 - 1/1.03^10) + 1000/1.03^10 = 957.35"
+            },
+            {
+              "title": "Convert to YTM",
+              "text": "YTM is an annual APR: multiply by k = 2.",
+              "math": "YTM = 0.03 x 2 = 6%"
+            }
+          ],
+          "answer": "**(a)** 957.35 = 25(1/y)(1 - 1/(1+y)^10) + 1000/(1+y)^10. **(b) YTM = 6%** (APR, semiannual compounding). Price below face, so the YTM (6%) is above the 5% coupon rate."
+        },
+        {
+          "title": "Example 6.6: price before and after the first coupon",
+          "prompt": "A 30-year bond has a 10% coupon rate (annual payments) and $100 face value, with a 5% YTM. What is its initial price? If the YTM is unchanged, what is the price immediately before and after the first coupon is paid?",
+          "steps": [
+            {
+              "title": "Initial price",
+              "text": "Eq. 6.5, N = 30.",
+              "math": "10(1/0.05)(1 - 1/1.05^30) + 100/1.05^30 = $176.86"
+            },
+            {
+              "title": "Just before",
+              "text": "Treat the $10 about to be paid separately (date 0), then 29 periods remain.",
+              "math": "10 + 10(1/0.05)(1 - 1/1.05^29) + 100/1.05^29 = $185.71"
+            },
+            {
+              "title": "Just after",
+              "text": "Remove the paid coupon.",
+              "math": "$185.71 - 10 = $175.71"
+            }
+          ],
+          "answer": "**$176.86 at issue, $185.71 just before, $175.71 just after.** The price rose toward the coupon date, dropped by $10, and is about $1 lower than a year earlier: pull to par."
+        },
+        {
+          "title": "Slides 39-43: replicate a coupon bond with zeros",
+          "prompt": "A 3-year, $1,000 bond pays a 10% annual coupon. Zero-coupon bonds trade at $96.62, $92.45 and $87.63 per $100 face for 1, 2 and 3 years. What must the coupon bond cost, and what is its YTM?",
+          "steps": [
+            {
+              "title": "List the bond's cash flows",
+              "text": "CPN = 0.10 x 1000 = $100.",
+              "math": "$100 (year 1), $100 (year 2), $1,100 (year 3)"
+            },
+            {
+              "title": "Match each date with zeros",
+              "text": "Face needed / 100 = number of $100 zeros.",
+              "math": "1 x 96.62 + 1 x 92.45 + 11 x 87.63"
+            },
+            {
+              "title": "Add up",
+              "text": "The replicating portfolio's cost.",
+              "math": "96.62 + 92.45 + 963.93 = $1,153.00"
+            },
+            {
+              "title": "Same thing with spot rates",
+              "text": "Spot rates 3.5%, 4%, 4.5% from Example 6.1.",
+              "math": "100/1.035 + 100/1.04^2 + 1100/1.045^3 = $1,153.00"
+            },
+            {
+              "title": "Bond's YTM (set up)",
+              "text": "Solved by computer: 4.44%. On the exam you would stop at the setup.",
+              "math": "1153 = 100/(1+y) + 100/(1+y)^2 + 1100/(1+y)^3  ->  y = 4.44%"
+            }
+          ],
+          "answer": "**$1,153 by the Law of One Price; YTM 4.44%.** The YTM is a blend of the spot rates, just under the 3-year 4.5% because most of the cash arrives in year 3."
+        },
+        {
+          "title": "Slides 48-49: 50% chance of default",
+          "prompt": "A 1-year, $1,000 zero has a 50% chance of paying in full and a 50% chance of paying $900. The risk-free rate is 4% and investors demand a 1.1% risk premium. Find the price and the YTM.",
+          "steps": [
+            {
+              "title": "Expected payoff",
+              "text": "Probability-weighted.",
+              "math": "0.5 x 1000 + 0.5 x 900 = $950"
+            },
+            {
+              "title": "Discount rate",
+              "text": "Risk-free plus premium.",
+              "math": "4.0% + 1.1% = 5.1%"
+            },
+            {
+              "title": "Price",
+              "text": "Expected payoff at the risky rate.",
+              "math": "950 / 1.051 = $903.90"
+            },
+            {
+              "title": "YTM",
+              "text": "Promised $1,000 against the price.",
+              "math": "1000 / 903.90 - 1 = 10.63%"
+            }
+          ],
+          "answer": "**Price $903.90, YTM 10.63%**, while the expected return is 5.1%. Yellow 6-26 asks exactly why these differ."
+        }
+      ],
+      "pitfalls": [
+        "Using the annual coupon as CPN on a semiannual bond, N in years, or the APR YTM as y. CPN = rate x FV / k, N = years x k, y = YTM / k.",
+        "Reporting y as the YTM or converting it with (1+y)^k - 1. YTM = y x k (3% semiannual is 6%, not 3% or 6.09%).",
+        "Trying to solve a coupon-bond YTM numerically. Write the equation with the right CPN, N, FV and discount; a zero's YTM needs the 1/n root: (FV/P)^(1/n) - 1, not (FV/P - 1)/n.",
+        "Reading 'discount' or 'premium' as a judgment on the investment. They only compare price with face; coupon rate > YTM means premium.",
+        "Discounting the coupon that is about to be paid. Just before payment it is at date 0 (counts in full, N reduced by one for the rest); just after, it is gone (price falls by the coupon).",
+        "Saying a premium bond keeps its premium, or that the zero's curve is jagged. At constant YTM every bond is pulled to face; only coupon bonds saw-tooth.",
+        "Rate up, price up. It is inverse. And a bond near maturity is far less rate sensitive than a long one.",
+        "Buying 1,100 three-year zeros instead of 11 (zero prices are per $100 face), discounting every replicated cash flow at the 3-year rate, or buying the expensive side in an arbitrage.",
+        "Discounting a risky bond at the risk-free rate (add the premium), except when the cash flow is certain even if reduced (certain default): then use the risk-free rate.",
+        "Computing a defaultable bond's YTM from the expected or actual payment. YTM always uses the promised payment, so it exceeds the expected return; never read a high YTM as the return you will earn.",
+        "Calling the certain-default bond risky: risk means uncertainty. And assuming junk bonds are always bad buys, or that all yields rise in a crisis (Treasury yields fall; the spread widens from both ends).",
+        "Mismatching a rate: 12% APR compounded monthly with semiannual payments needs 1.01^6 - 1 = 6.15%, not 6%; the unknown cash flow X at year t is moved with (1+r)^t, not the last date."
+      ],
+      "quotes": [
+        {
+          "date": "2026-10-19",
+          "quote": "Remember, they're loans.",
+          "why": "His grounding line for the whole chapter: when bond vocabulary gets confusing, go back to a loan with fixed cash flows."
+        },
+        {
+          "date": "2026-10-19",
+          "quote": "You got to translate the words into the formulas. So that's why you need to know this for our class.",
+          "why": "Exam questions use bond vocabulary (term, coupon rate, face value, semiannual); the points come from turning those into N, CPN, FV and y."
+        },
+        {
+          "date": "2026-10-19",
+          "quote": "It is the rate that connects the price today with the face value in the future.",
+          "why": "His definition of YTM for a zero. Write it next to YTM_n = (FV/P)^(1/n) - 1."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "So lots of new words, but the same math.",
+          "why": "His frame for coupon bonds: Eq. 6.5 is the Chapter 4 annuity plus a lump sum, nothing new."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "So this formula is always used for bonds.",
+          "why": "Eq. 6.5 is the one bond pricing formula to have on the sheet."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "It would usually say, \"Set up the equation,\" which you would solve, but don't actually solve it, just to acknowledge that that's difficult to solve for Y.",
+          "why": "Explicit exam flag: a coupon-bond YTM question asks for the setup, not a numerical y."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "So yield to maturity is always an annual rate.",
+          "why": "If you are told the periodic y, the answer is y x k. Expect this as the second half of a setup question."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "This point I really want you to get. The bond will move towards par value over time.",
+          "why": "Pull to par, stated as a must-know."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "I may show this graph on an exam, and I could ask you some kind of question, basically about what we just talked about, the sort of the dynamics and why is it jagged",
+          "why": "Direct exam flag for Figure 6.1: know why it rises between coupons, drops by the coupon, and ends at face."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "That's why even though it is fixed income, it's not fixed price.",
+          "why": "Fixed cash flows, moving discount rate: the inverse price-yield relationship."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "If the two cash flows are the same, the price must be the same. That's the key.",
+          "why": "The Law of One Price behind replication and the arbitrage questions (yellow 6-23, 6-24)."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "Investors pay a lower price for bonds with higher credit risk.",
+          "why": "The headline of the credit-risk slide; pair it with 'higher discount rate, higher yield'."
+        },
+        {
+          "date": "2026-10-21",
+          "quote": "Even if you're almost certain the company is just about to go bankrupt, it still could be a logical investment thesis to invest in those bonds if the price is low enough.",
+          "why": "Junk bonds are about price, not quality; a concept question could test this."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "Promise over price, minus 1.",
+          "why": "His formula for the YTM of a zero with default risk: the promised payment, not the expected one."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "Your money will not grow at this rate.",
+          "why": "Why a very high YTM is not a great investment: it is an artifact of how YTM is calculated."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "All of those seemingly different questions all have effectively the same answer.",
+          "why": "The whole lecture's message: solve for the coupon, the PV or the interest paid and you are using the same formula. Practise isolating each piece."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "You can't then take that price and solve for a YTM because it's too difficult.",
+          "why": "Reinforces 'set up, do not solve' from Oct 21. If you see a YTM question, expect an equation to choose, not a number to find."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "That coupon that was paid is not in the future anymore.",
+          "why": "The before/after coupon rule in one line: write the timeline and drop the coupon that is already in your account."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "You see, the curves never cross each other",
+          "why": "Treasury, AAA, BBB keep their order every year because of the risk premium. Quote is the intact start of his sentence."
+        },
+        {
+          "date": "2026-10-26",
+          "quote": "So the best thing you can do for the midterm and probably even for the final exercise at this point is be very familiar with the formula",
+          "why": "Said of price = PV of the coupon annuity + PV of the face. The transcript reads \"final exercise\"; \"final exam\" is the evident meaning."
+        }
+      ],
+      "checks": [
+        {
+          "type": "mcq",
+          "id": "ch06-zero-check-ytm3",
+          "q": "A 3-year zero-coupon bond with $1,000 face value trades at $863.84. What is its yield to maturity (closest)?",
+          "options": [
+            "15.76%",
+            "5.25%",
+            "4.76%",
+            "5.00%",
+            "3.00%"
+          ],
+          "answer": 3,
+          "why": "YTM_3 = (1000/863.84)^(1/3) - 1 = 5.00%. 15.76% is total growth (no root), 5.25% divides the total by 3, 4.76% comes from 1 - (P/FV)^(1/3)."
+        },
+        {
+          "type": "mcq",
+          "id": "ch06-coupon-check-setup",
+          "q": "Which is the correct setup for the YTM of a 4-year, $1,000, 8% annual-coupon bond priced at $1,035?",
+          "options": [
+            "1035 = 80 x (1/y)(1 - 1/(1+y)^4) + 1000/(1+y)^4, then YTM = y",
+            "1035 = 80 x (1/y)(1 - 1/(1+y)^4), then YTM = y",
+            "1035 = 80 x (1/y)(1 - 1/(1+y)^4) + 1000/(1+y), then YTM = y",
+            "1035 = 8 x (1/y)(1 - 1/(1+y)^4) + 1000/(1+y)^4, then YTM = y",
+            "1035 = 80/(1+y)^4 + 1000/(1+y)^4, then YTM = 4y"
+          ],
+          "answer": 0,
+          "why": "Annual coupons: CPN = $80, N = 4, k = 1 so YTM = y. The others drop the face value, discount the face only one year, use 8 instead of $80, or discount only one coupon."
+        },
+        {
+          "type": "mcq",
+          "id": "ch06-dyn-check-replicate",
+          "q": "Zeros trade at $96.62 (1 year) and $92.45 (2 years) per $100 face. By the Law of One Price, what is a 2-year, $1,000 bond with a 5% annual coupon worth (closest)?",
+          "options": [
+            "$1,016.95",
+            "$924.50",
+            "$1,019.04",
+            "$1,153.00",
+            "$1,000.00"
+          ],
+          "answer": 2,
+          "why": "Buy 0.5 one-year zeros ($50 face) and 10.5 two-year zeros ($1,050 face): 0.5 x 96.62 + 10.5 x 92.45 = $1,019.04. $1,016.95 discounts the year-1 coupon at the 2-year price; $924.50 ignores the coupons."
+        },
+        {
+          "type": "mcq",
+          "id": "ch06-toolkit-check-before-coupon",
+          "q": "A 3-year, $1,000 bond pays a 5% annual coupon and its yield is 5%. What is its price just before the first coupon is paid?",
+          "options": [
+            "$1,000",
+            "$1,050",
+            "$1,100",
+            "$950",
+            "$1,157.63"
+          ],
+          "answer": 1,
+          "why": "A bond whose coupon rate equals its yield is worth par. The first coupon is paid immediately, so the price just before it is $1,000 + $50 = $1,050; just after it, $1,000. $1,157.63 is 1,000 x 1.05^3, a future value, not a price."
+        },
+        {
+          "type": "mcq",
+          "id": "ch06-credit-check-ytm-vs-er",
+          "q": "Why is a corporate bond's YTM typically higher than its expected return (yellow 6-26)?",
+          "options": [
+            "Because coupons are taxed",
+            "Because YTM is computed from promised payments, which may not all be paid",
+            "Because YTM is an EAR and expected return is an APR",
+            "Because corporate bonds always trade at a premium",
+            "Because the risk-free rate is subtracted from the expected return"
+          ],
+          "answer": 1,
+          "why": "If default is possible you may receive less than promised, so the return you can expect is below the yield implied by the promised cash flows (slides 46-47)."
+        },
+        {
+          "type": "mcq",
+          "id": "ch06-credit-check-price",
+          "q": "The 1-year Treasury rate is 4% and an issuer's risk premium is 2.5%. What is the price of its 1-year, $1,000 zero (closest)?",
+          "options": [
+            "$961.54",
+            "$975.61",
+            "$935.00",
+            "$938.97",
+            "$1,065.00"
+          ],
+          "answer": 3,
+          "why": "Discount at 4% + 2.5% = 6.5%: 1000/1.065 = $938.97. $961.54 ignores the premium, $975.61 uses only the premium, $935 subtracts 6.5% of face."
+        }
+      ]
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "ch06-q1",
+      "sectionIds": [
+        "ch06-bonds"
+      ],
+      "title": "Price a semiannual coupon bond (not worked in class)",
+      "difficulty": 3,
+      "setup": "A corporation's 8-year bond has $1,000 face value and a 7.2% coupon rate paid semiannually. Its yield to maturity is 5.6% (APR with semiannual compounding).",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the bond's price (closest)?\n\n(A) $792.21\n(B) $1,056.63\n(C) $459.19\n(D) $1,102.04\n(E) $1,561.23",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Translate: k = 2, CPN = 1000 x 0.072 / 2 = $36, N = 8 x 2 = 16, y = 0.056 / 2 = 0.028. Annuity part: 36 x (1/0.028)(1 - 1/1.028^16) = $459.19 (1.028^16 = 1.5556). Face part: 1000/1.028^16 = $642.85. Price = **$1,102.04**, a premium, as expected since the 7.2% coupon exceeds the 5.6% YTM. Distractors: $792.21 uses the APR as the six-month rate; $1,056.63 uses N = 8; $459.19 forgets the face value; $1,561.23 uses the annual $72 as the semiannual coupon. (Pricing with annual periods would give $1,100.95, close but not the right method.) **Answer: (D)**"
+      ],
+      "rubric": [
+        "CPN = rate x FV / k = $36",
+        "N = years x k = 16",
+        "Periodic y = YTM / k = 2.8%",
+        "Adds PV of coupons and PV of face (Eq. 6.5)",
+        "Picks (D)"
+      ]
+    },
+    {
+      "id": "ch06-q2",
+      "sectionIds": [
+        "ch06-bonds"
+      ],
+      "title": "Set up, don't solve: YTM of a quarterly bond",
+      "difficulty": 2,
+      "setup": "A 6-year, $1,000 bond pays a 7% coupon rate quarterly and trades at $1,042.10. You have only a basic calculator.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "Which equation correctly sets up the bond's yield, and how is the YTM then stated?\n\n(A) 1042.10 = 17.50 x (1/y)(1 - 1/(1+y)^24) + 1000/(1+y)^24; YTM = 4y\n(B) 1042.10 = 70 x (1/y)(1 - 1/(1+y)^24) + 1000/(1+y)^24; YTM = 4y\n(C) 1042.10 = 17.50 x (1/y)(1 - 1/(1+y)^6) + 1000/(1+y)^6; YTM = y\n(D) 1042.10 = 17.50 x (1/y)(1 - 1/(1+y)^24) + 1000/(1+y)^6; YTM = 4y\n(E) 1042.10 = 17.50 x (1/y)(1 - 1/(1+y)^24) + 1000/(1+y)^24; YTM = y",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Translate: k = 4, CPN = 1000 x 0.07 / 4 = $17.50, N = 6 x 4 = 24. Eq. 6.5 with y unknown: 1042.10 = 17.50(1/y)(1 - 1/(1+y)^24) + 1000/(1+y)^24. y is a quarterly rate and the professor quotes YTM as an annual APR, so YTM = 4y. (B) uses the annual coupon; (C) counts years instead of quarters; (D) discounts the face over 6 periods; (E) forgets to annualize. Because the price is above face, the YTM will come out below 7%. **Answer: (A)**"
+      ],
+      "rubric": [
+        "CPN = $17.50 per quarter",
+        "N = 24 in both the annuity and the face term",
+        "Face value term included",
+        "States YTM = y x k (APR), does not attempt to solve for y",
+        "Picks (A)"
+      ]
+    },
+    {
+      "id": "ch06-q3",
+      "sectionIds": [
+        "ch06-bonds"
+      ],
+      "title": "Before and after the coupon (in the style of yellow 6-11)",
+      "difficulty": 3,
+      "setup": "A **10-year** bond has a **$1,000** face value and pays a **6% annual coupon**. The yield to maturity is **5%** and stays there. Today is the issue date.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "What is the price one year from now, just before the first coupon is paid (closest)?\n\n(A) $1,011.08 (B) $1,071.08 (C) $1,077.22 (D) $1,131.08 (E) $1,137.22",
+          "points": 1
+        },
+        {
+          "label": "b",
+          "prompt": "What is the price just after that coupon is paid (closest)?\n\n(A) $1,011.08 (B) $1,071.08 (C) $1,077.22 (D) $1,131.08 (E) $1,137.22",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Just before the coupon: count it at time 0 and add the PV of the nine remaining coupons and the face. 60 + 60 x (1 - 1.05^-9)/0.05 + 1,000/1.05^9 = **$1,131.08**. Answer **(D)**. $1,077.22 is today's price (10 years left, no coupon at time 0); $1,137.22 adds the coupon to today's price; $1,071.08 is the price after the coupon; $1,011.08 subtracts a coupon from that.",
+        "After the coupon it is in your bank account: only the nine remaining coupons and the face. 60 x (1 - 1.05^-9)/0.05 + 1,000/1.05^9 = **$1,071.08**, which is $1,131.08 - 60. Answer **(B)**. $1,131.08 is the price before the coupon; $1,077.22 is the issue price; $1,011.08 subtracts the coupon twice."
+      ],
+      "rubric": [
+        "Counts the coupon at time 0 for the 'before' price",
+        "Uses nine remaining payments for the annuity",
+        "Drops the paid coupon for the 'after' price",
+        "Picks D and B"
+      ]
+    },
+    {
+      "id": "ch06-q4",
+      "sectionIds": [
+        "ch06-bonds"
+      ],
+      "title": "Law of One Price: price a coupon bond from zero prices (not worked in class)",
+      "difficulty": 4,
+      "setup": "Default-free zero-coupon bonds trade at $97.09 (1 year), $93.35 (2 years) and $89.00 (3 years) per $100 face. A default-free 3-year bond with $1,000 face pays a 7% annual coupon.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What price must the coupon bond trade at so there is no arbitrage (closest)?\n\n(A) $1,076.90\n(B) $1,085.61\n(C) $1,023.31\n(D) $890.00\n(E) $1,000.00",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Cash flows: $70, $70, $1,070. Replicate with zeros: 0.7 one-year zeros ($70 face), 0.7 two-year zeros, 10.7 three-year zeros ($1,070 face). Cost = 0.7 x 97.09 + 0.7 x 93.35 + 10.7 x 89.00 = $67.96 + $65.34 + $952.30 = **$1,085.61**. Identical cash flows must have the same price. (The implied spot rates are 3.00%, 3.50%, 3.96%; the bond's own YTM is about 3.92%, which you would not solve for on the exam.) (A) prices every cash flow at the 3-year zero; (C) drops the year-3 coupon; (D) prices only the face; (E) assumes par. If the bond traded at, say, $1,080, you would sell it and buy the zeros to lock in about $-5.61 per bond. **Answer: (B)**"
+      ],
+      "rubric": [
+        "Lists cash flows 70, 70, 1,070",
+        "Scales zeros by cash flow / 100",
+        "Uses each date's own zero price",
+        "Invokes the Law of One Price",
+        "Picks (B)"
+      ]
+    },
+    {
+      "id": "ch06-q5",
+      "sectionIds": [
+        "ch06-bonds"
+      ],
+      "title": "Risk premium, price and YTM of a defaultable zero (in the style of slides 45-50)",
+      "difficulty": 4,
+      "setup": "The 1-year risk-free rate is **3%**. A firm's 1-year zero-coupon bond promises **$1,000**. With probability 60% it pays in full; with probability 40% it defaults and pays **$700**. Investors require a **1.5%** risk premium on top of the risk-free rate.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "What is the bond's price (closest)?\n\n(A) $854.37 (B) $956.94 (C) $842.11 (D) $970.87 (E) $880.00",
+          "points": 1
+        },
+        {
+          "label": "b",
+          "prompt": "What yield to maturity will be quoted for the bond (closest)?\n\n(A) 3.00% (B) 4.50% (C) 13.64% (D) 17.05% (E) 18.75%",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Expected payoff = 0.6 x 1,000 + 0.4 x 700 = $880. Discount rate = 3% + 1.5% = 4.5%. Price = 880/1.045 = **$842.11**. Answer **(C)**. $854.37 discounts the expected payoff at only 3%; $956.94 discounts the promise at 4.5%; $970.87 discounts the promise at 3%; $880.00 is the undiscounted expected payoff.",
+        "YTM uses the promised $1,000, not the expected payoff: 1,000/842.11 - 1 = **18.75%**. Answer **(E)**. The expected return is only 4.5% (the risk-free rate plus the premium), option (B): the YTM overstates it because the promise will not always be paid. 3.00% is the risk-free rate; 13.64% is 1,000/880 - 1, treating the expected payoff as the price; 17.05% is the YTM if the price were 880/1.03."
+      ],
+      "rubric": [
+        "Probability-weighted expected payoff",
+        "Discount rate = risk-free + premium",
+        "YTM computed from the promised cash flow",
+        "Distinguishes YTM (18.75%) from the expected return (4.5%)"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Coupon, N and y for a bond quoted semiannual?",
+      "back": "CPN = coupon rate x FV / k; N = years x k; y = YTM / k. YTM = y x k (an APR)."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Bond price formula (Eq. 6.5)?",
+      "back": "P = CPN x (1/y)[1 - 1/(1+y)^N] + FV/(1+y)^N: PV of the coupon annuity plus PV of the face. Drop FV for an annuity."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "YTM of an n-year zero; spot rate?",
+      "back": "YTM_n = (FV/P)^(1/n) - 1; r_n = YTM_n by the Law of One Price. Ex 6.1: 3.50, 4.00, 4.50, 4.75%."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Premium / par / discount; and the coupon-bond YTM exam rule?",
+      "back": "Coupon rate > YTM premium, = par, < discount (price vs face only). A coupon-bond YTM question: set up the equation, do not solve."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Why is the price path jagged? Price before and after a coupon?",
+      "back": "Rises toward each coupon, drops by the coupon when paid, pulled to par; zeros are smooth. Ex 6.6: $185.71 before, $175.71 after (issue $176.86). After = before - CPN."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Rates and bond prices; duration?",
+      "back": "Inverse. Longer maturity = higher duration = more sensitive; short T-bills are the cash parking spot."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Replication: price of the 3-year 10% coupon bond?",
+      "back": "1 + 2 + eleven 3-year zeros: 96.62 + 92.45 + 11 x 87.63 = $1,153; YTM 4.44% (not solved on exam). Buy the cheap side, sell the expensive side if the price differs."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "front": "Credit risk: three-case table (4% risk-free)?",
+      "back": "No default 961.54, YTM 4%; certain $900: 865.38, YTM 15.56% (risk-free, promise/price - 1); 50%: 950/1.051 = 903.90, YTM 10.63%, expected return 5.1%. YTM > expected return."
+    }
+  ],
+  "selfCheck": [
+    {
+      "sectionId": "ch06-bonds",
+      "item": "I can turn bond words into N, CPN, FV, y and k, and state YTM = y x k."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "item": "I can price a zero, a coupon bond and a bond just before and after a coupon, and write the YTM equation without solving it."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "item": "I can explain the jagged price path, pull to par and the inverse price-yield link, and price a coupon bond by replication with zeros."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "item": "I can work the credit-risk table and explain why YTM exceeds the expected return and why a certain-default bond is risk-free."
+    },
+    {
+      "sectionId": "ch06-bonds",
+      "item": "I can describe credit spreads, ratings, sovereign risk and why yield curves do not cross."
+    }
+  ],
+  "notesSheet": [
+    {
+      "heading": "Ch 6: bond formulas",
+      "lines": [
+        "CPN = coupon rate x FV / k ; N = yrs x k ; y = YTM / k ; YTM = y x k (APR)",
+        "P = CPN (1/y)[1 - 1/(1+y)^N] + FV/(1+y)^N   (drop FV for annuity/mortgage)",
+        "Zero: P = FV/(1+YTM_n)^n ; YTM_n = (FV/P)^(1/n) - 1 ; r_n = YTM_n",
+        "Coupon rate > YTM premium; = par; < discount (price vs face only)",
+        "Ex 6.5 (30y, 5% YTM, $100): 10% -> 176.86; 5% -> 100; 3% -> 69.26",
+        "YTM of coupon bond: SET UP equation, do not solve (CPN, N, FV)",
+        "Unknown CF X at yr t: X = (NPV + cost - other PVs) x (1+r)^t"
+      ]
+    },
+    {
+      "heading": "Ch 6: dynamics, replication, credit",
+      "lines": [
+        "Pull to par at constant YTM; zero smooth; coupon bonds jagged (up to coupon, down by CPN)",
+        "Ex 6.6: 176.86 issue; 185.71 before coupon; 175.71 after. After = before - CPN",
+        "Price before coupon = CPN + PV(rest, N-1 periods)",
+        "Rates up -> price down; longer maturity = higher duration = more sensitive",
+        "Replicate: 3y 10% $1000 bond = 100/1.035 + 100/1.04^2 + 1100/1.045^3 = $1,153; buy cheap side",
+        "r = r_f + premium; more credit risk -> lower price, higher yield",
+        "YTM uses PROMISED CF = promise/price - 1; YTM > expected return",
+        "Table: ND 961.54 (4%); certain $900 865.38 (YTM 15.56%); 50% 903.90 (10.63%, E[r] 5.1%)"
+      ]
+    },
+    {
+      "heading": "Ch 6: traps and big picture",
+      "lines": [
+        "Certain default is risk-free (risk = uncertainty): discount at r_f",
+        "Junk = BB and below; can be a good buy at a low price",
+        "Treasury < AAA < BBB curves never cross; spreads widen in crisis (Treasury yield falls)",
+        "Restructuring = certain lower payment: price = new promise/(1+r_f)",
+        "12% APR monthly, 6-mo pmts: 1.01^6 - 1 = 6.15%, not 6%"
+      ]
+    }
+  ]
+}

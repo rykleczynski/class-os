@@ -1,0 +1,825 @@
+{
+ "sections": [
+  {
+   "id": "ch10-risk-return",
+   "title": "Ch 10: Capital markets and the pricing of risk",
+   "lectures": [
+    "2026-11-04"
+   ],
+   "weight": "high",
+   "weightWhy": "Stated by the professor's Dec 1 final-exam notes (course-files/ECON 106F (Fall, 2026) - Notes for Final Exam.pdf): the exam is comprehensive, all multiple choice (about 35-40 questions, 2 hours), and roughly 60-70%+ of questions come from material after the midterm. Ch 10 is post-midterm material. No recording exists, so this chapter rests on the slides alone and is the likeliest place to lose points. Dated Nov 4 only as the nearest dated lecture because the schema needs a date; the slides carry no lecture date.",
+   "summary": "**Source.** Built from the posted slides (Econ 106F Chapter 10 final.pdf, all 81 pages); Ryan has no recording or lesson for this lecture. Ryan stopped attending after Nov 4, so nothing below comes from the professor's spoken words; it follows the slides and the textbook examples they reproduce (Berk, Corporate Finance, ch. 10). Everything is written to teach from zero.\n\n**The big idea in one breath.** Until now the course priced assets by discounting cash flows at a given rate. Chapter 10 asks where the discount rate comes from. Answer: a risky asset must pay more than a safe one, but **only for the part of its risk that cannot be diversified away**. That part is measured by **beta**, and the **CAPM** turns beta into a required return.\n\n**1. Return and risk, defined.** A *realized return* is what actually happened: (dividend + ending price) / starting price - 1, which splits into *dividend yield + capital gain rate*. A risky investment has a *probability distribution* of returns. Its **expected return** E[R] is the probability-weighted average of the possible returns. Its **variance** is the probability-weighted average of squared deviations from E[R]; the **standard deviation** (SD) is the square root, and in finance SD is called **volatility**. SD is easier to read because it is in the same units as the return. Slide example: BFI returns -20%, 10%, 40% with probabilities 25%, 50%, 25% give E[R] = 10%, variance 0.045, SD 21.2%. AMC has the same 10% expected return but a larger SD (35%), so it is riskier.\n\n**2. Estimating from history.** With T years of realized returns you estimate the mean as the simple average, and the variance as the sum of squared deviations from that average divided by **T - 1** (not T). Slide example (Table 10.2, S&P 500, 2002-2011): average about 5.0%, variance about 0.042, SD about 20.5%.\n\n**3. What history shows (1926-2011, slides).** Small stocks 18.7% average return with 39.2% SD; S&P 500 11.7% / 20.3%; corporate bonds 6.6% / 7.0%; T-bills 3.6% / 3.1%. Subtract the T-bill average to get **excess returns** (15.1%, 8.1%, 3.0%, 0%). For big portfolios, more volatility has meant more return: a rough upward line. Two warnings. (a) The average is only an estimate: its **standard error** is SD / sqrt(number of observations), and a 95% confidence interval is average +/- 2 standard errors (S&P 1926-2004: 12.3% +/- 4.6%). (b) For **individual stocks** there is *no* clean volatility-return relationship, and individual stocks have higher risk and lower return than big portfolios. That puzzle is the whole point of the next sections.\n\n**4. Why individual-stock volatility is the wrong risk.** Risk comes in two kinds. **Independent (firm-specific, idiosyncratic, diversifiable, unique)** risk hits one company: a product recall, a CEO retiring. In a large portfolio these average out. **Common (systematic, market, undiversifiable)** risk hits everything: recession, oil prices, geopolitics. It stays. The casino is the slide's analogy: one $1 roulette bet has an SD of $5.76, but averaging 9 million independent bets cuts it to $5.76 / sqrt(9,000,000) = $0.0019 per dollar. Same math: n independent identical risks have SD = (single SD) / sqrt(n), which goes to 0 as n grows. Type I firms in the slides (35% or -25%, independent) fall from 30% SD alone to 9.5% with ten firms; type S firms (all move with the economy: 40% or -20%) stay at 30% however many you hold.\n\n**5. Pricing risk.** If the market paid a premium for diversifiable risk, you could collect it, diversify the risk away for free and earn something for nothing: an arbitrage, which competition would erase. So the **risk premium for diversifiable risk is zero**; a security's risk premium depends **only on its systematic risk**. Total volatility mixes both kinds, so it is a poor predictor of a single stock's return. We need a measure of systematic risk only.\n\n**6. Beta and the CAPM.** An **efficient portfolio** holds only systematic risk (you cannot lower its volatility without lowering its expected return). The **market portfolio** is the efficient portfolio of all securities; the S&P 500 is the usual proxy. **Beta** is the expected % change in a security's excess return for a 1% change in the market's excess return. Slide example: the market moves +47% in a strong economy and -25% in a weak one (a 72-point swing); a type S stock moves +40% and -20% (a 60-point swing), so beta = 60/72 = 0.833. A pure firm-specific stock has beta 0. The **market risk premium** is E[R_mkt] - r_f, the reward for a beta of 1. The **Capital Asset Pricing Model**:\n\nE[R] = r_f + beta x (E[R_mkt] - r_f)\n\nis the most used method in practice for a traded security's cost of capital. Slide example: market return 15% (60%) or 5% (40%) gives E[R_mkt] = 11%; r_f = 6%; Microsoft beta 1.18 gives 6% + 1.18 x 5% = 11.9%. A firm uses this as the required rate of return on a project with that beta. A beta-zero risky investment should only earn r_f. If a stock's actual return beats its CAPM return, the gap is an **abnormal return** (slide: beta 1.0, market 8%, r_f 5%, stock 9% gives AR = +1.0%), read as firm-specific news.\n\n**7. Efficient markets (appendix slides).** The slides also cover weak, semistrong and strong-form market efficiency and a list of anomalies. On Nov 4 the professor said efficient market hypothesis was not tested then and would be revisited with portfolio theory, so treat it as concept-only, low priority.\n\n**Where this sits on the final.** Chapter 10 and 11 are the portfolio-theory pivot after the midterm. Calculators: basic scientific, so you will need sqrt and arithmetic, not statistics keys.",
+   "concepts": [
+    {
+     "term": "Realized return",
+     "definition": "What actually happened over a period: R = (Div + P_end)/P_start - 1 = dividend yield + capital gain rate. Annual from quarterly: 1 + R_annual = (1+R_Q1)(1+R_Q2)(1+R_Q3)(1+R_Q4)."
+    },
+    {
+     "term": "Probability distribution",
+     "definition": "Lists each possible return R with its probability P_R. Probabilities sum to 1."
+    },
+    {
+     "term": "Expected return E[R]",
+     "definition": "Probability-weighted average of possible returns: sum of P_R x R. Also called the mean return."
+    },
+    {
+     "term": "Variance and standard deviation (volatility)",
+     "definition": "Variance = expected squared deviation from the mean. SD = sqrt(variance), called volatility in finance. SD is in return units, so it is easier to interpret."
+    },
+    {
+     "term": "Empirical distribution",
+     "definition": "A probability distribution plotted from historical (realized) returns by counting how often returns fell in each range."
+    },
+    {
+     "term": "Average annual return and sample variance",
+     "definition": "Average = (1/T) x sum of R_t. Variance estimate = (1/(T-1)) x sum of (R_t - average)^2. SD estimate = its square root."
+    },
+    {
+     "term": "Standard error and 95% confidence interval",
+     "definition": "Standard error of an average of independent, identical observations = SD / sqrt(number of observations). 95% interval = average +/- 2 x standard error. More observations give a tighter estimate."
+    },
+    {
+     "term": "Excess return",
+     "definition": "Average return of an investment minus the average T-bill return."
+    },
+    {
+     "term": "Common (systematic) risk",
+     "definition": "Risk that affects all securities (perfectly correlated across them): recession, oil prices, war. Also called market or undiversifiable risk."
+    },
+    {
+     "term": "Independent (firm-specific) risk",
+     "definition": "Risk that affects one security and is uncorrelated with others. Also idiosyncratic, unique, unsystematic or diversifiable risk."
+    },
+    {
+     "term": "Diversification",
+     "definition": "Averaging out independent risks in a large portfolio. Firm-specific risk goes toward zero as the number of stocks grows; systematic risk remains."
+    },
+    {
+     "term": "Risk premium and no-arbitrage",
+     "definition": "Compensation for bearing risk. Diversifiable risk earns none, because investors could otherwise earn a premium while diversifying the risk away for free (an arbitrage). Only systematic risk earns a premium."
+    },
+    {
+     "term": "Efficient portfolio and market portfolio",
+     "definition": "Efficient portfolio: holds only systematic risk; volatility cannot be cut without cutting expected return. Market portfolio: the efficient portfolio of all shares and securities; S&P 500 is the usual proxy."
+    },
+    {
+     "term": "Beta",
+     "definition": "Sensitivity to systematic risk: expected % change in the security's excess return per 1% change in the market's excess return. Beta measures systematic risk only; SD measures total risk."
+    },
+    {
+     "term": "Market risk premium",
+     "definition": "E[R_mkt] - r_f: the reward investors expect for holding a portfolio with beta 1."
+    },
+    {
+     "term": "CAPM and cost of capital",
+     "definition": "E[R] = r_f + beta x (E[R_mkt] - r_f). Gives the required return (cost of capital) for an investment of a given beta."
+    },
+    {
+     "term": "Abnormal return",
+     "definition": "Actual return minus the CAPM expected return. Nonzero suggests news; equilibrium pulls prices back to the CAPM."
+    },
+    {
+     "term": "Market efficiency forms (appendix)",
+     "definition": "Weak: prices reflect market data (prices, volume). Semistrong: all public information. Strong: all information, even private. Slides say weak holds after costs, semistrong mostly holds, strong does not consistently hold. Concept only per the Nov 4 note."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Realized return",
+     "expr": "R = (Div + P1)/P0 - 1 = Div/P0 + (P1 - P0)/P0",
+     "meaning": "Dividend yield plus capital gain rate. P0 start price, P1 end price."
+    },
+    {
+     "name": "Annual return from quarters",
+     "expr": "1 + R_annual = (1+R_Q1)(1+R_Q2)(1+R_Q3)(1+R_Q4)",
+     "meaning": "Compound the quarterly realized returns (dividends reinvested)."
+    },
+    {
+     "name": "Expected return",
+     "expr": "E[R] = sum over R of P_R x R",
+     "meaning": "P_R probability of return R."
+    },
+    {
+     "name": "Variance and SD",
+     "expr": "Var(R) = sum P_R x (R - E[R])^2;  SD(R) = sqrt(Var(R))",
+     "meaning": "Weighted squared deviations from the mean; SD is volatility."
+    },
+    {
+     "name": "Historical average",
+     "expr": "Rbar = (1/T) x sum of R_t",
+     "meaning": "R_t realized return in year t, t = 1..T."
+    },
+    {
+     "name": "Historical variance",
+     "expr": "Var(R) = (1/(T-1)) x sum of (R_t - Rbar)^2",
+     "meaning": "Divide by T - 1. SD = square root."
+    },
+    {
+     "name": "Standard error",
+     "expr": "SE = SD(individual) / sqrt(n)",
+     "meaning": "For an average of n independent, identical risks (eq 10.8). Also the SD of n independent equal bets."
+    },
+    {
+     "name": "95% confidence interval",
+     "expr": "Rbar +/- 2 x SE",
+     "meaning": "Range the true expected return very likely lies in."
+    },
+    {
+     "name": "Excess return",
+     "expr": "Excess = average return - average T-bill return",
+     "meaning": "Compensation over the risk-free asset."
+    },
+    {
+     "name": "Beta",
+     "expr": "beta = %change in security's excess return per 1% change in market's excess return",
+     "meaning": "Slide example: 60/72 = 0.833. Ch 11 gives the cov/var form: beta = Cov(R_i, R_mkt)/Var(R_mkt)."
+    },
+    {
+     "name": "Market risk premium",
+     "expr": "MRP = E[R_mkt] - r_f",
+     "meaning": "Reward for beta 1."
+    },
+    {
+     "name": "CAPM (eq 10.11)",
+     "expr": "E[R] = r_f + beta x (E[R_mkt] - r_f)",
+     "meaning": "r_f risk-free rate, beta of the security, E[R_mkt] expected market return."
+    },
+    {
+     "name": "Abnormal return",
+     "expr": "AR = actual R - (r_f + beta x (R_mkt - r_f))",
+     "meaning": "Using the realized market return; the part CAPM does not explain."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "id": "ch10-hist-scatter",
+     "kind": "scatter",
+     "title": "Historical risk and return, 1926-2011 (Table 10.5, slide 27)",
+     "data": [
+      {
+       "name": "T-bills",
+       "vol": 3.1,
+       "ret": 3.6
+      },
+      {
+       "name": "Corporate bonds",
+       "vol": 7.0,
+       "ret": 6.6
+      },
+      {
+       "name": "S&P 500",
+       "vol": 20.3,
+       "ret": 11.7
+      },
+      {
+       "name": "Small stocks",
+       "vol": 39.2,
+       "ret": 18.7
+      }
+     ],
+     "x": "vol",
+     "y": "ret",
+     "xLabel": "Volatility (SD, %)",
+     "yLabel": "Average annual return (%)",
+     "annotations": [
+      {
+       "x": 3.1,
+       "y": 3.6,
+       "label": "T-bills"
+      },
+      {
+       "x": 7.0,
+       "y": 6.6,
+       "label": "Corp bonds"
+      },
+      {
+       "x": 20.3,
+       "y": 11.7,
+       "label": "S&P 500"
+      },
+      {
+       "x": 39.2,
+       "y": 18.7,
+       "label": "Small stocks"
+      }
+     ],
+     "caption": "Big portfolios sit on a rising line: more total volatility, more average return. Individual stocks do not (slide 29-31)."
+    },
+    {
+     "type": "chart",
+     "id": "ch10-diversify-line",
+     "kind": "line",
+     "title": "Volatility of an equally weighted portfolio of identical stocks, 30% SD each (slides 42-46)",
+     "data": [
+      {
+       "n": 1,
+       "typeI": 30.0,
+       "typeS": 30
+      },
+      {
+       "n": 2,
+       "typeI": 21.21,
+       "typeS": 30
+      },
+      {
+       "n": 5,
+       "typeI": 13.42,
+       "typeS": 30
+      },
+      {
+       "n": 10,
+       "typeI": 9.49,
+       "typeS": 30
+      },
+      {
+       "n": 20,
+       "typeI": 6.71,
+       "typeS": 30
+      },
+      {
+       "n": 50,
+       "typeI": 4.24,
+       "typeS": 30
+      },
+      {
+       "n": 100,
+       "typeI": 3.0,
+       "typeS": 30
+      }
+     ],
+     "x": "n",
+     "y": [
+      "typeI",
+      "typeS"
+     ],
+     "xLabel": "Number of stocks in the portfolio",
+     "yLabel": "Portfolio volatility (%)",
+     "caption": "Type I (independent, firm-specific risk): 30/sqrt(n), 9.5% at n = 10 as on slide 46. Type S (all move with the economy): stays 30%. Values computed from 30/sqrt(n); the slide shows the same pattern in Figure 10.8."
+    },
+    {
+     "type": "slider",
+     "id": "ch10-capm-slider",
+     "title": "CAPM required return",
+     "formula": "rf + beta*(rm - rf)",
+     "vars": [
+      {
+       "name": "rf",
+       "label": "Risk-free rate",
+       "min": 0,
+       "max": 8,
+       "step": 0.5,
+       "default": 6,
+       "unit": "%"
+      },
+      {
+       "name": "rm",
+       "label": "Expected market return",
+       "min": 4,
+       "max": 16,
+       "step": 0.5,
+       "default": 11,
+       "unit": "%"
+      },
+      {
+       "name": "beta",
+       "label": "Beta",
+       "min": 0,
+       "max": 2.5,
+       "step": 0.05,
+       "default": 1.18
+      }
+     ],
+     "output": {
+      "label": "Required return",
+      "format": "number",
+      "decimals": 2,
+      "unit": "%"
+     },
+     "plot": {
+      "x": "beta",
+      "yLabel": "Required return (%)"
+     },
+     "caption": "Defaults are the Microsoft example (slide 65): 6% + 1.18 x (11% - 6%) = 11.9%. Beta 0 returns the risk-free rate; beta 1 returns the market."
+    },
+    {
+     "type": "compare",
+     "id": "ch10-risk-types",
+     "title": "Two kinds of risk",
+     "columns": [
+      "Firm-specific (independent)",
+      "Systematic (common)"
+     ],
+     "rows": [
+      {
+       "label": "Also called",
+       "cells": [
+        "Idiosyncratic, unique, unsystematic, diversifiable",
+        "Market, undiversifiable"
+       ]
+      },
+      {
+       "label": "Examples (slides 37-40)",
+       "cells": [
+        "CEO retires, product recall, home robbery",
+        "Recession, oil prices, earthquake, geopolitics"
+       ]
+      },
+      {
+       "label": "In a large portfolio",
+       "cells": [
+        "Averages out toward 0",
+        "Remains"
+       ]
+      },
+      {
+       "label": "Earns a risk premium?",
+       "cells": [
+        "No (arbitrage argument)",
+        "Yes"
+       ]
+      },
+      {
+       "label": "Measured by",
+       "cells": [
+        "Part of total SD",
+        "Beta"
+       ]
+      }
+     ],
+     "highlight": 1
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "Expected return and volatility from a distribution (slides 13-16)",
+     "prompt": "BFI returns -20%, 10% or 40% with probabilities 25%, 50%, 25%. AMC returns -25% or 45% with probabilities 50% each. Find E[R] and SD for both.",
+     "steps": [
+      {
+       "title": "BFI expected return",
+       "text": "Weight each return by its probability and add.",
+       "math": "0.25(-0.20) + 0.50(0.10) + 0.25(0.40) = 0.10"
+      },
+      {
+       "title": "BFI variance",
+       "text": "Weight each squared deviation from 10%.",
+       "math": "0.25(-0.30)^2 + 0.50(0)^2 + 0.25(0.30)^2 = 0.045"
+      },
+      {
+       "title": "BFI volatility",
+       "text": "Square root of the variance.",
+       "math": "sqrt(0.045) = 21.2%"
+      },
+      {
+       "title": "AMC",
+       "text": "E[R] = 0.5(-25%) + 0.5(45%) = 10%. Deviations are +/-35%, so variance = 0.1225 and SD = 35%.",
+       "math": "sqrt(0.1225) = 35%"
+      }
+     ],
+     "answer": "Both have E[R] = 10%. BFI SD = 21.2%, AMC SD = 35%. Same reward, more risk for AMC (slide 15)."
+    },
+    {
+     "title": "Historical average, variance and SD of the S&P 500, 2002-2011 (slides 17, 22-23)",
+     "prompt": "Using the ten annual S&P 500 realized returns from Table 10.2: -22.1%, 28.7%, 10.9%, 4.9%, 15.8%, 5.5%, -37.0%, 26.5%, 15.1%, 2.1%, find the average, variance and volatility.",
+     "steps": [
+      {
+       "title": "Average",
+       "text": "Add the ten returns and divide by T = 10.",
+       "math": "Rbar = 5.04%  (slide rounds to 5.0%)"
+      },
+      {
+       "title": "Sum of squared deviations",
+       "text": "Square each return's distance from the average and add.",
+       "math": "sum = 0.3784"
+      },
+      {
+       "title": "Variance",
+       "text": "Divide by T - 1 = 9, not 10.",
+       "math": "0.3784 / 9 = 0.0420  (slide: 0.042)"
+      },
+      {
+       "title": "Volatility",
+       "text": "Square root.",
+       "math": "sqrt(0.0420) = 20.5%  (slide: 20.5%)"
+      }
+     ],
+     "answer": "Average 5.0%, variance 0.042, SD 20.5%. Slide 21 prints an average of 0.7% for 1999-2008 whose terms do not reconcile with Table 10.2; this example uses the 2002-2011 data that slide 23 actually uses."
+    },
+    {
+     "title": "Diversification: independent versus common risk (slides 34-35, 45-46)",
+     "prompt": "A roulette bet of $1 on one number pays $36 total if it wins (probability 1/38) and nothing otherwise. (a) Casino's expected profit and SD per bet. (b) SD of the casino's average profit per dollar over 9,000,000 independent bets. (c) Ten type I firms (35% or -25%, independent) versus ten type S firms (40% or -20%, move together).",
+     "steps": [
+      {
+       "title": "Casino expected profit",
+       "text": "Loses $35 with probability 1/38, wins $1 with probability 37/38.",
+       "math": "(1/38)(-35) + (37/38)(1) = $0.0526"
+      },
+      {
+       "title": "SD of one bet",
+       "text": "Weighted squared deviations from $0.0526, then square root.",
+       "math": "SD = $5.76"
+      },
+      {
+       "title": "Average of 9 million independent bets",
+       "text": "Divide the single-bet SD by the square root of the number of bets.",
+       "math": "5.76 / sqrt(9,000,000) = $0.0019"
+      },
+      {
+       "title": "Type I and type S",
+       "text": "Each type has SD 30% alone. Ten type I firms: independent, so 30%/sqrt(10) = 9.5%. Ten type S firms: perfectly correlated, so the average still has SD 30%.",
+       "math": "30/sqrt(10) = 9.49%"
+      }
+     ],
+     "answer": "Casino: $0.0526 expected profit, SD $5.76 per bet, but only $0.0019 per dollar over 9 million bets. Ten type I firms: 9.5%; ten type S firms: 30%. Independence is the key assumption; correlated risk does not diversify."
+    },
+    {
+     "title": "Beta and CAPM (slides 57-58, 64-65, 70-71)",
+     "prompt": "(a) The market rises 47% in a strong economy and falls 25% in a weak one. A type S firm returns 40% or -20%. Find its beta. (b) Market returns 15% (60%) or 5% (40%), r_f = 6%, Microsoft beta 1.18: find E[R]. (c) A beta-1.0 stock returned 9% when the market returned 8% and r_f = 5%: abnormal return?",
+     "steps": [
+      {
+       "title": "(a) Beta from the swing",
+       "text": "Divide the stock's swing by the market's swing across the two economic states.",
+       "math": "(40 - (-20)) / (47 - (-25)) = 60/72 = 0.833"
+      },
+      {
+       "title": "(b) Expected market return",
+       "text": "Probability-weight the market scenarios.",
+       "math": "0.6(15%) + 0.4(5%) = 11%"
+      },
+      {
+       "title": "(b) Apply CAPM",
+       "text": "Risk premium of the market is 11% - 6% = 5%; scale by beta.",
+       "math": "6% + 1.18 x 5% = 11.9%"
+      },
+      {
+       "title": "(c) Abnormal return",
+       "text": "CAPM says 5% + 1.0(8% - 5%) = 8%. Actual was 9%.",
+       "math": "9% - 8% = +1.0%"
+      }
+     ],
+     "answer": "(a) 0.833. (b) 11.9%. (c) +1.0% abnormal return, which the slide reads as firm-specific good news."
+    }
+   ],
+   "pitfalls": [
+    "**Dividing by T instead of T - 1** when estimating variance from historical returns. Slide 22 uses T - 1. (Dividing the ten S&P returns by 10 would give 0.0379, SD 19.5%, wrong.)",
+    "**Reporting variance when asked for volatility.** Volatility is SD, the square root. Variance of 0.045 is 21.2% volatility, not 4.5%.",
+    "**Using total volatility to price a stock.** Standard deviation mixes systematic and firm-specific risk. Only beta (systematic) drives the required return. Slide 55-56 quiz: beta = systematic only, SD = total.",
+    "**Thinking diversification kills all risk.** Idiosyncratic risk goes toward zero; systematic risk stays (type S firms never fell below 30%). And the 1/sqrt(n) shrinkage only works for independent risks.",
+    "**Mixing up the market premium and the security's premium.** MRP = E[R_mkt] - r_f is for beta 1. The stock's premium is beta x MRP, then add r_f once.",
+    "**Multiplying beta by the whole market return.** CAPM is r_f + beta x (E[R_mkt] - r_f), not beta x E[R_mkt].",
+    "**Reading a beta-0 risky asset as earning 0%.** It should earn r_f, not 0 (slide 81, question 12).",
+    "**Trusting the CI slide arithmetic.** Slide 25 states 12.3% +/- 4.6% gives 7.7% to 19.9%; the upper end is 16.9%. Use average +/- 2 x SE = 7.7% to 16.9%."
+   ],
+   "quotes": [],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch10-chk1",
+     "q": "Standard deviation and beta both measure risk. How do they differ?",
+     "options": [
+      "Beta measures total risk and SD measures only firm-specific risk",
+      "Beta measures only systematic risk, while SD measures total risk",
+      "Both measure only systematic risk, but on different scales",
+      "Beta measures only firm-specific risk, SD measures systematic risk",
+      "SD is only for bonds, and beta is only for stocks"
+     ],
+     "answer": 1,
+     "why": "SD includes systematic plus firm-specific risk. Beta isolates the sensitivity to market (systematic) risk. Slide 55-56 quiz."
+    },
+    {
+     "type": "mcq",
+     "id": "ch10-chk2",
+     "q": "Each of 25 independent, identical stocks has a 30% standard deviation. What is the volatility of an equally weighted portfolio of all 25?",
+     "options": [
+      "30.0%",
+      "15.0%",
+      "1.2%",
+      "6.0%",
+      "0.0%"
+     ],
+     "answer": 3,
+     "why": "Independent risks: SD / sqrt(n) = 30% / 5 = 6.0%. 15% divides by 2, 1.2% divides by 25, 0% overstates diversification."
+    },
+    {
+     "type": "mcq",
+     "id": "ch10-chk3",
+     "q": "r_f = 5%, E[R_mkt] = 11%, and a stock has beta 0.5. What is its CAPM expected return?",
+     "options": [
+      "5.5%",
+      "3.0%",
+      "8.0%",
+      "11.0%",
+      "10.5%"
+     ],
+     "answer": 2,
+     "why": "5% + 0.5 x (11% - 5%) = 8%. 5.5% is beta x market return; 3% is beta x premium without adding r_f; 10.5% is r_f plus beta x E[R_mkt]."
+    },
+    {
+     "type": "mcq",
+     "id": "ch10-chk4",
+     "q": "Historically, what is the relationship between volatility and average return for individual stocks?",
+     "options": [
+      "No precise relationship, unlike large portfolios",
+      "Exactly linear, with a slope of 1",
+      "Higher volatility always means lower return",
+      "Larger stocks have higher volatility than smaller stocks",
+      "Individual stocks beat large portfolios on both risk and return"
+     ],
+     "answer": 0,
+     "why": "Slides 29-31: no precise relationship for individual stocks; they also have higher risk and lower return than large portfolios. Larger stocks tend to have lower volatility."
+    },
+    {
+     "type": "mcq",
+     "id": "ch10-chk5",
+     "q": "A stock was $40, paid a $2 dividend, and ended at $44. What is its realized return?",
+     "options": [
+      "10%",
+      "5%",
+      "20%",
+      "4.5%",
+      "15%"
+     ],
+     "answer": 4,
+     "why": "(2 + 44)/40 - 1 = 15%. That is 5% dividend yield plus 10% capital gain. 10% ignores the dividend, 5% ignores the gain."
+    },
+    {
+     "type": "mcq",
+     "id": "ch10-chk6",
+     "q": "Why is the risk premium for diversifiable risk zero?",
+     "options": [
+      "Because diversifiable risk is smaller than systematic risk",
+      "Because firms can always remove it by changing management",
+      "Because bond investors do not face firm-specific risk",
+      "Because a premium would let investors diversify the risk away for free and earn it, an arbitrage that competition erases",
+      "Because it is already included in the risk-free rate"
+     ],
+     "answer": 3,
+     "why": "Slide 48: if such risk paid a premium, investors could earn it and diversify it away for free. That something-for-nothing would be bid away."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch10-q1",
+   "sectionIds": [
+    "ch10-risk-return"
+   ],
+   "title": "Expected return and volatility of a three-state stock (not worked in class)",
+   "setup": "Stock X returns -15%, 5% or 20% with probabilities 25%, 45% and 30%. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is E[R] for stock X?\n\n(A) 3.3%\n(B) 12.0%\n(C) 4.5%\n(D) 5.0%\n(E) 20.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the standard deviation of stock X's return?\n\n(A) 1.7%\n(B) 12.9%\n(C) 14.5%\n(D) 20.0%\n(E) 4.5%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "E[R] = 0.25(-15%) + 0.45(5%) + 0.30(20%) = -3.75 + 2.25 + 6.00 = 4.5%. Distractors: 3.3% is the equal-weight average; 12.0% drops the negative sign. **Answer: (C)**",
+    "Deviations from 4.5%: -19.5, +0.5, +15.5. Variance = 0.25(0.195)^2 + 0.45(0.005)^2 + 0.30(0.155)^2 = 0.009506 + 0.0000113 + 0.007208 = 0.016725. SD = sqrt(0.016725) = 12.9%. 1.7% is the variance as a percent; 14.5% ignores the probabilities. **Answer: (B)**"
+   ],
+   "rubric": [
+    "Probability-weighted mean",
+    "Squares deviations from the mean and weights by probability",
+    "Takes the square root for volatility",
+    "Picks C then B"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch10-q2",
+   "sectionIds": [
+    "ch10-risk-return"
+   ],
+   "title": "CAPM required return and which risk counts",
+   "setup": "Next year the market returns 16% with probability 40% and 6% with probability 60%. The risk-free rate is 3%. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the expected market return?\n\n(A) 11.0%\n(B) 10.0%\n(C) 22.0%\n(D) 16.0%\n(E) 7.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "A stock has beta 1.6. What is its CAPM required return?\n\n(A) 11.2%\n(B) 16.0%\n(C) 19.0%\n(D) 14.2%\n(E) 8.8%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "A risky project has beta 0 (all its risk is firm-specific). Its CAPM required return is closest to:\n\n(A) 10%\n(B) 0%\n(C) 3%\n(D) 6.5%\n(E) 13%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "E[R_mkt] = 0.4(16%) + 0.6(6%) = 6.4 + 3.6 = 10%. 11% is the equal-weight average. **Answer: (B)**",
+    "Market premium = 10% - 3% = 7%. Required = 3% + 1.6 x 7% = 14.2%. 11.2% forgets to add r_f; 16% is beta x 10%; 19% is r_f + beta x 10%. **Answer: (D)**",
+    "Beta 0 means no systematic risk, so the required return is r_f = 3%. Firm-specific risk earns no premium because it can be diversified away. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Probability-weighted market return",
+    "Premium = E[R_mkt] - r_f, scaled by beta, plus r_f",
+    "Beta 0 gives r_f, justified by diversifiable risk earning no premium"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch10-q3",
+   "sectionIds": [
+    "ch10-risk-return"
+   ],
+   "title": "Diversification of independent risks",
+   "setup": "A manager holds 49 stocks with independent, identical firm-specific risks. Each stock alone has an SD of 28%. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the SD of an equally weighted portfolio of the 49 stocks?\n\n(A) 28.0%\n(B) 4.0%\n(C) 0.6%\n(D) 14.0%\n(E) 0.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "Now suppose every one of the 49 stocks also moves one-for-one with the economy (all risk is systematic and perfectly correlated). The portfolio SD is closest to:\n\n(A) 28.0%\n(B) 14.0%\n(C) 4.0%\n(D) 0.6%\n(E) 0.0%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Independent risks: SD / sqrt(n) = 28% / 7 = 4.0%. 0.6% divides by 49; 14% divides by 2. **Answer: (B)**",
+    "Perfectly correlated risk cannot be averaged away, so the portfolio SD stays 28% (the type S case on slide 43). **Answer: (A)**"
+   ],
+   "rubric": [
+    "Applies SD/sqrt(n) only for independent risks",
+    "Recognises common risk does not diversify",
+    "Picks B then A"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch10-q4",
+   "sectionIds": [
+    "ch10-risk-return"
+   ],
+   "title": "Estimating from five years of returns (not worked in class)",
+   "setup": "A fund earned 12%, -8%, 20%, 4% and 7% over five years. Use the closest-answer convention and the slide's estimators.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the average annual return?\n\n(A) 7.0%\n(B) 35.0%\n(C) 5.6%\n(D) 8.75%\n(E) 4.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the estimated standard deviation (divide by T - 1)?\n\n(A) 9.3%\n(B) 1.1%\n(C) 10.3%\n(D) 7.0%\n(E) 14.4%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Using standard error = SD / sqrt(5), the 95% confidence interval for the expected return (average +/- 2 SE) is closest to:\n\n(A) 0.0% to 14.0%\n(B) -2.3% to 16.3%\n(C) -3.3% to 17.3%\n(D) 4.0% to 10.0%\n(E) -10.3% to 24.3%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Sum = 35%, so average = 35/5 = 7.0%. **Answer: (A)**",
+    "Deviations: 5, -15, 13, -3, 0 (in points). Squares: 25 + 225 + 169 + 9 + 0 = 428 (in %^2). Variance = 428/4 = 107 -> 0.0107. SD = sqrt(0.0107) = 10.3%. Dividing by T = 5 would give 9.3%. **Answer: (C)**",
+    "SE = 10.3%/sqrt(5) = 4.63%. Interval: 7% +/- 9.25% = -2.3% to 16.3%. With only five observations the range is huge, the slide's point that more data gives a tighter estimate. **Answer: (B)**"
+   ],
+   "rubric": [
+    "Simple average",
+    "Squared deviations divided by T - 1, then square root",
+    "SE = SD/sqrt(n); interval = average +/- 2 SE"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch10-q5",
+   "sectionIds": [
+    "ch10-risk-return"
+   ],
+   "title": "Realized return, abnormal return and risk type (new setting)",
+   "setup": "An investor bought a stock at $50. During the year it paid a $1.50 dividend and she sold it at $53. That year the market returned 7%, the risk-free rate was 2%, and the stock's beta is 1.2. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What was the stock's realized return?\n\n(A) 3.0%\n(B) 6.0%\n(C) 3.5%\n(D) 9.0%\n(E) 12.0%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What return does the CAPM predict for the stock that year, using the realized market return?\n\n(A) 8.4%\n(B) 8.0%\n(C) 5.0%\n(D) 10.4%\n(E) 7.0%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "The stock's abnormal return is closest to:\n\n(A) +1.0%\n(B) -1.0%\n(C) +4.0%\n(D) +0.6%\n(E) 0.0%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "(1.50 + 53)/50 - 1 = 9.0% (3% dividend yield plus 6% capital gain). 6.0% ignores the dividend; 3.0% is only the dividend yield. **Answer: (D)**",
+    "2% + 1.2 x (7% - 2%) = 8.0%. 8.4% is beta x 7%; 10.4% is 2% + 1.2 x 7%. **Answer: (B)**",
+    "AR = 9.0% - 8.0% = +1.0%, which slide 71 reads as firm-specific news. **Answer: (A)**"
+   ],
+   "rubric": [
+    "Dividend yield plus capital gain",
+    "CAPM with r_f + beta x (R_mkt - r_f)",
+    "Abnormal = actual minus CAPM"
+   ],
+   "difficulty": 3
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "Expected return formula",
+   "back": "E[R] = sum of P_R x R: probability-weighted average of possible returns."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "Variance vs volatility",
+   "back": "Variance = expected squared deviation from the mean; volatility = SD = sqrt(variance), in return units."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "Historical variance divisor",
+   "back": "Divide the sum of squared deviations by T - 1."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "Standard error and 95% interval",
+   "back": "SE = SD/sqrt(n); 95% interval = average +/- 2 SE."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "Firm-specific vs systematic risk",
+   "back": "Firm-specific (independent) averages out in a large portfolio and earns no premium; systematic (common) remains and earns the premium."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "n independent identical risks",
+   "back": "SD of their average = single SD / sqrt(n); goes to 0 as n grows. Perfectly correlated risk does not shrink."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "What does beta measure?",
+   "back": "Sensitivity of a security's excess return to the market's excess return; systematic risk only (SD is total risk)."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "front": "CAPM",
+   "back": "E[R] = r_f + beta x (E[R_mkt] - r_f). Beta 0 -> r_f; beta 1 -> market return."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can compute an expected return, variance and SD from a probability distribution."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can estimate average, variance (T - 1) and SD from a list of historical returns."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can build a 95% confidence interval from a standard error."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can explain why diversifiable risk earns no premium and only systematic risk does."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can compute SD of a portfolio of n independent identical risks and say why correlated risk is different."
+  },
+  {
+   "sectionId": "ch10-risk-return",
+   "item": "I can compute a beta from two scenarios and a CAPM required return."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 10 formulas (slides only)",
+   "lines": [
+    "Realized R = (Div + P1)/P0 - 1 = div yield + cap gain; annual: 1+R = prod (1+R_Q)",
+    "E[R] = sum P x R;  Var = sum P (R - E[R])^2;  SD = sqrt(Var) = volatility",
+    "Historical: Rbar = sum R / T;  Var = sum (R - Rbar)^2 / (T - 1)",
+    "SE = SD/sqrt(n);  95% CI = Rbar +/- 2 SE;  n independent identical risks: SD/sqrt(n)",
+    "Beta = %chg stock excess ret per 1% chg market excess ret (slide: 60/72 = 0.833)",
+    "CAPM: E[R] = rf + beta (E[Rm] - rf);  MRP = E[Rm] - rf;  abnormal ret = actual - CAPM",
+    "History 1926-2011 avg/SD: small 18.7/39.2, S&P 11.7/20.3, corp bonds 6.6/7.0, T-bills 3.6/3.1"
+   ]
+  },
+  {
+   "heading": "Ch 10 traps",
+   "lines": [
+    "Volatility = SD, not variance. Variance divisor T - 1.",
+    "Only systematic risk earns a premium (no-arbitrage). SD = total risk, beta = systematic only.",
+    "Diversification kills firm-specific risk only; needs independent risks. Beta 0 -> earns rf.",
+    "CAPM: add rf once; beta x (premium), not beta x Rm.",
+    "Slide 25 CI upper end 19.9% is a typo; 12.3 + 4.6 = 16.9. EMH forms: concept only (weak/semi/strong)."
+   ]
+  }
+ ]
+}

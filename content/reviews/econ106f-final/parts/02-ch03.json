@@ -1,0 +1,722 @@
+{
+  "sections": [
+    {
+      "id": "ch03-npv-arbitrage",
+      "title": "Chapter 3: Financial decision making and the law of one price",
+      "lectures": [
+        "2026-10-05",
+        "2026-10-07"
+      ],
+      "weight": "medium",
+      "weightWhy": "Taught Oct 5 and the first part of Oct 7. The midterm review's Oct 21 source says Chapters 2 and 3 questions are possible but simpler than Chapters 4 to 6; for the cumulative final expect one or two one-period items (PV, accept or reject, biggest NPV, buy-or-sell arbitrage, implied rate). It is medium rather than low because every later chapter (annuities, bonds, stocks, capital budgeting) ends by discounting cash flows and comparing with a price, so this is the grammar the rest is written in. He also gave an explicit exam rule on Oct 7 (\"if it's overpriced, you always sell it\") and said arbitrage is only \"4 or 5 pages in our full quarter\". Final exam notes (Dec 1): 35-40 MC questions in 2 hours, and roughly 60-70%+ come from material after the midterm, so Chapters 2-6 share only about 12-15 questions.",
+      "summary": "Chapter 3 is \"a thought process\" for financial decisions; Chapters 4 and 5 add the math. The professor's framing for Oct 5:\n\n**Value is not price.** Price is what the market charges; you look it up. **Value** is what you calculate: the discounted future cash flows an asset will produce. Buffett's **intrinsic value** (\"the discounted value of the cash that can be taken out of a business during its remaining life\") is exactly net present value. It is an *estimate*, and it changes whenever interest rates move or cash-flow forecasts are revised, so false precision is an illusion. Price and value meet in the long run; in the short run price swings far more than value. A value investor buys when price is well below value, and wants a **margin of safety** because the estimate can be wrong.\n\n**Use competitive market prices.** In a **competitive market** goods can be bought and sold at the same price. When you convert costs and benefits into dollars you use the current market price, not what the good is worth to you, and you do not ask whether the price feels fair or whether you need the goods (you sell what you do not use). The oil-and-copper offer: 200 barrels at $50 plus 3,000 lb of copper at $2 is $16,000 of goods for $12,000, so NPV = +$4,000 and you take it.\n\n**The interest rate is an exchange rate across time.** At a 7% risk-free rate you can trade $1.00 today for $1.07 in a year, in either direction, by lending or borrowing. The **interest rate factor** is (1 + r_f) and the **discount factor** is 1/(1 + r_f). The **risk-free rate** (U.S. Treasuries, the rate the Fed moves) is the base; real-world rates pile risk premiums and inflation on top, so a riskier version of the same deal might be discounted at 11%.\n\n**Compare values only at the same date.** Pay $100,000 now for $105,000 in a year at 7%: in year-1 dollars the cost is $107,000, so the deal is -$2,000 in one year; in today's dollars the benefit is $105,000/1.07 = $98,130.84, so NPV = -$1,869.16 today. Same sign, same decision: \"the investment decision does not change in different time periods\". Value in today's dollars is the **present value (PV)**; in future dollars it is the **future value (FV)**.\n\n**NPV = PV(benefits) - PV(costs).** Equivalently, the PV of all net cash flows with costs negative. **NPV decision rule:** accept positive NPV, reject negative NPV; among alternatives (or with limited cash) pick the largest NPV. NPV is \"a bucket of cash today\": accepting a positive-NPV project is the same as receiving its NPV in cash now, because in liquid, efficient markets you could sell the project for about its NPV.\n\n**Separate investment from consumption preferences.** \"Regardless of our preferences for cash today versus cash in the future, always maximize NPV first.\" Do not pick a project because it pays earlier; you can borrow or lend at the risk-free rate to reshape the timing. In the web-hosting example the cash-today option (sell for $200,000) costs you $22,727 versus the best option. Choosing it anyway is fine, but know the price.\n\n**Periods must match.** The discount rate must match the period of the cash flow: an annual 7% does not discount a cash flow one month away. Rules that ignore timing, like a four-year payback rule on $1M returning $250k a year, contradict NPV: undiscounted break-even is negative NPV at any positive rate.\n\n**Oct 7 (first part of the lecture, from the Wispr recording).**\n\n**Arbitrage and the law of one price.** **Arbitrage** is buying and selling equivalent goods in different markets to take advantage of a price difference; an **arbitrage opportunity** is a way to make a profit without taking any risk or making any investment. The **law of one price**: if equivalent investment opportunities trade at the same time in different competitive markets, they must trade for the same price in both. The same textbook at $100 on campus and $80 online breaks it. Oil priced differently around the world does *not*, because shipping costs make the goods non-equivalent. A **normal market** is a competitive market with no arbitrage opportunities; the professor uses it interchangeably with an **efficient market**, and the rest of the course assumes one. Arbitrage is real but rare in liquid markets: a $20 bill on the sidewalk that only you pick up.\n\n**No-arbitrage price = PV of the cash flows.** A risk-free security paying $1,000 in one year at r_f = 5% must cost 1,000/1.05 = $952.38 in any normal market. Unless the market price equals the PV of the security's cash flows, an arbitrage opportunity appears. The professor's shorthand: price = PV (the slides write it as \"= NPV\"; the transcript garbles it as \"entropy\").\n\n**The exam rule: overpriced, sell; underpriced, buy.** At $960 the bond is overpriced: sell it for $960, bank $952.38 at 5% (it grows to the $1,000 you owe the bond holder), and pocket $7.62 today with no risk. At $900 it is underpriced: buy it and borrow $952.38 against its $1,000 payoff, pocketing $52.38 today. Everyone doing this pushes the price back to $952.38, which is why arbitrage is hard to find.\n\n**Price reveals the discount rate.** Since you always know the price, price = PV can be run backwards: a risk-free bond paying $1,000 in one year at $929.80 implies r_f = 1,000/929.80 - 1 = 7.55%. For risky cash flows, **r = r_f + risk premium**, and \"no one tells you what the risk premium is\". The premium is higher the more the returns vary with overall risk in the economy. Higher risk means a higher discount rate, a lower PV and a lower price: a seller cutting the price and buyers raising their discount rate are the same thing.\n\n**Trading at a fair price is zero-NPV.** In a normal market, NPV of buying or selling a security = PV(cash flows) - price = 0. Swapping $355 of cash for a $355 share (the transcript says both $335 and $355) changes nothing. \"Security transactions in an efficient (normal) market neither create nor destroy value on their own.\" Gains come later, when expected cash flows change (the iPhone). Beating the S&P 500 over decades is very rare, and a manager who only matches it still charges a fee (say 1%).\n\n**Investment and financing are separate.** A fairly priced bond is itself zero-NPV, so how you fund a project does not change its NPV. $10M project, $12M in a year, r = 10%: all cash gives 12/1.1 - 10 = $0.909M; issuing a $5M bond that promises $5.5M gives (12 - 5.5)/1.1 - 5 = $0.909M. Evaluate the project without considering financing (real-world interest tax breaks aside).\n\nTransaction costs and bid-ask bounds on the no-arbitrage price (in the textbook's Chapter 3 appendix) were not covered in the slides or the lecture.\n\n**Personal NPV (Oct 5, slides 27-30).** He asked the class to put numbers on their own NPV (starting salary, salary growth, debt, savings, years worked, costs) and noted that, since NPV is equivalent to cash today, \"several of you\" are NPV millionaires today. Illustrative only; no formula to memorize.",
+      "concepts": [
+        {
+          "term": "Price",
+          "definition": "What the market charges today. You look it up; there is nothing to calculate."
+        },
+        {
+          "term": "Value (intrinsic value)",
+          "definition": "What you calculate: the discounted future cash flows an asset produces. Buffett: \"the discounted value of the cash that can be taken out of a business during its remaining life\", which the course calls net present value. It is an estimate, not a precise figure."
+        },
+        {
+          "term": "Margin of safety",
+          "definition": "Buying only when price is well below your value estimate, because the estimate may be wrong. Buffett might pass on a $100-value asset at $98 even at 99% confidence."
+        },
+        {
+          "term": "Competitive market",
+          "definition": "A market in which goods can be bought and sold at the same price."
+        },
+        {
+          "term": "Market price rule",
+          "definition": "Convert every cost and benefit to dollars at the current market price. Ignore whether you think the price is fair and whether you need the goods."
+        },
+        {
+          "term": "Time value of money",
+          "definition": "The difference in value between money today and money in the future. A dollar later is worth less: counterparty risk, macro events, inflation."
+        },
+        {
+          "term": "Risk-free interest rate r_f",
+          "definition": "The rate at which money can be borrowed or lent without risk (U.S. Treasuries; the rate the Fed moves). Risk premiums and inflation pile on top of it for risky cash flows."
+        },
+        {
+          "term": "Interest rate factor / discount factor",
+          "definition": "Interest rate factor = (1 + r_f): converts dollars today into dollars in one year. Discount factor = 1/(1 + r_f): converts dollars in one year into dollars today. The rate is an exchange rate across time."
+        },
+        {
+          "term": "Present value (PV) and future value (FV)",
+          "definition": "The value of a cash flow or investment expressed in dollars today (PV) or in dollars at a future date (FV). The two are equivalent at different dates: -$1,869.16 today x 1.07 = -$2,000 in one year."
+        },
+        {
+          "term": "Net present value (NPV)",
+          "definition": "PV(benefits) - PV(costs). Equivalent to receiving that much cash today."
+        },
+        {
+          "term": "NPV decision rule",
+          "definition": "Invest only in positive-NPV projects; reject negative NPV. Among alternatives, choose the highest NPV; with limited cash, fund the largest NPVs first."
+        },
+        {
+          "term": "Separation of investment from cash-timing preferences",
+          "definition": "Maximize NPV first, whatever your preference for cash now versus later; borrowing or lending at r_f then shifts the cash to the pattern you want."
+        },
+        {
+          "term": "Arbitrage",
+          "definition": "Buying and selling equivalent goods in different markets to take advantage of a price difference."
+        },
+        {
+          "term": "Arbitrage opportunity",
+          "definition": "A situation where you can make a profit without taking any risk or making any investment."
+        },
+        {
+          "term": "Law of one price",
+          "definition": "If equivalent investment opportunities trade simultaneously in different competitive markets, they must trade for the same price in both. Value is the same all over the world."
+        },
+        {
+          "term": "Normal (efficient) market",
+          "definition": "A competitive market with no arbitrage opportunities. Price equals PV of future cash flows. Assumed for the rest of the course unless stated otherwise."
+        },
+        {
+          "term": "No-arbitrage price",
+          "definition": "The price at which no arbitrage exists: the PV of all the security's future cash flows, discounted at the market rate."
+        },
+        {
+          "term": "Security",
+          "definition": "A financial instrument with future cash flows, such as a bond or a stock."
+        },
+        {
+          "term": "Short sale (selling what you do not own)",
+          "definition": "Selling a security you do not hold, taking on its future payments. Mentioned only so the 'sell the overpriced bond' step makes sense; the mechanics are out of scope."
+        },
+        {
+          "term": "Risk premium",
+          "definition": "The additional return investors expect to compensate them for a security's risk. r = r_f + risk premium. Higher when returns vary more with overall risk in the economy."
+        },
+        {
+          "term": "Zero-NPV of trading",
+          "definition": "In a normal market, buying or selling a security at its price has NPV = 0, because price = PV of its cash flows."
+        },
+        {
+          "term": "Separation of investment and financing",
+          "definition": "Fairly priced financing is zero-NPV, so a project's NPV does not depend on how it is funded."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Net present value",
+          "expr": "NPV = PV(benefits) - PV(costs)",
+          "meaning": "Discount every benefit and cost to today, then subtract. Equivalent to the PV of the net cash flows with costs entered as negatives."
+        },
+        {
+          "name": "One-period present value",
+          "expr": "PV = C_1 / (1 + r)",
+          "meaning": "C_1 = cash flow one period from now; r = discount rate per period (must match the period). Dividing by (1 + r) multiplies by the discount factor."
+        },
+        {
+          "name": "One-period future value",
+          "expr": "FV_1 = C_0 x (1 + r)",
+          "meaning": "C_0 = cash today; (1 + r) is the interest rate factor. Use it to compare costs and benefits in year-1 dollars."
+        },
+        {
+          "name": "One-period NPV",
+          "expr": "NPV = -C_0 + C_1 / (1 + r)",
+          "meaning": "C_0 = upfront cost (paid today, so negative), C_1 = benefit in one period. Accept if NPV > 0."
+        },
+        {
+          "name": "PV and FV of the same NPV",
+          "expr": "NPV_future = NPV_today x (1 + r)",
+          "meaning": "The same verdict at different dates: -1,869.16 x 1.07 = -2,000. The sign never changes."
+        },
+        {
+          "name": "Risky discount rate",
+          "expr": "r = r_f + risk premium",
+          "meaning": "Risky cash flows are discounted at the risk-free rate plus a premium; a higher r means a lower PV and NPV."
+        },
+        {
+          "name": "No-arbitrage price",
+          "expr": "Price = PV(all future cash flows of the security)",
+          "meaning": "Holds in any normal market. One-period case: P = C_1 / (1 + r)."
+        },
+        {
+          "name": "Arbitrage profit (overpriced: sell)",
+          "expr": "Profit_0 = P_market - PV",
+          "meaning": "Sell at P_market, invest PV at r to cover the payment you owe. Profit is locked in today."
+        },
+        {
+          "name": "Arbitrage profit (underpriced: buy)",
+          "expr": "Profit_0 = PV - P_market",
+          "meaning": "Buy at P_market, borrow PV at r and repay it with the security's payoff. Profit is locked in today."
+        },
+        {
+          "name": "Implied one-period rate",
+          "expr": "r = C_1 / P - 1",
+          "meaning": "Solve P = C_1/(1 + r) for r. For a risk-free bond this is r_f. One period only; no rate-solving over many periods on this exam."
+        },
+        {
+          "name": "NPV of trading a security",
+          "expr": "NPV(buy) = PV(cash flows) - Price = 0",
+          "meaning": "In a normal market. Selling is the mirror image, also 0."
+        },
+        {
+          "name": "NPV with fair financing",
+          "expr": "NPV = (C_1 - D(1 + r))/(1 + r) - (C_0 - D) = C_1/(1 + r) - C_0",
+          "meaning": "D = amount raised by a fairly priced bond that repays D(1 + r). The D terms cancel, so financing leaves NPV unchanged."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "timeline",
+          "id": "ch03-timeline-105",
+          "title": "Pay $100,000 now, get $105,000 in a year (r = 7%)",
+          "events": [
+            {
+              "when": "Today (t = 0)",
+              "title": "Pay the cost",
+              "detail": "PV of the benefit is 105,000 / 1.07 = 98,130.84, so NPV = -1,869.16 today.",
+              "amount": -100000
+            },
+            {
+              "when": "Year 1 (t = 1)",
+              "title": "Receive the benefit",
+              "detail": "The bank would have turned 100,000 into 107,000, so the deal is -2,000 in year-1 dollars.",
+              "amount": 105000
+            }
+          ],
+          "caption": "Same verdict at either date: -$1,869.16 today x 1.07 = -$2,000 in one year. Reject."
+        },
+        {
+          "type": "slider",
+          "id": "ch03-npv-curve",
+          "title": "NPV of the $100,000 / $105,000 deal as the discount rate moves",
+          "formula": "-C0 + C1 / (1 + r/100)",
+          "vars": [
+            {
+              "name": "r",
+              "label": "Discount rate",
+              "min": 0,
+              "max": 15,
+              "step": 0.25,
+              "default": 7,
+              "unit": "%"
+            },
+            {
+              "name": "C0",
+              "label": "Cost today",
+              "min": 50000,
+              "max": 150000,
+              "step": 1000,
+              "default": 100000,
+              "unit": "$"
+            },
+            {
+              "name": "C1",
+              "label": "Benefit in one year",
+              "min": 50000,
+              "max": 150000,
+              "step": 1000,
+              "default": 105000,
+              "unit": "$"
+            }
+          ],
+          "output": {
+            "label": "NPV today",
+            "format": "currency",
+            "decimals": 2
+          },
+          "plot": {
+            "x": "r",
+            "range": [
+              0,
+              15
+            ],
+            "points": 61,
+            "yLabel": "NPV ($)",
+            "zeroLine": true
+          },
+          "caption": "At 7% NPV = -1,869.16; at 11% (a riskier version) -5,405.41; at 4% +961.54. NPV crosses zero at exactly 5%, where 100,000 grows to 105,000. Higher rate, lower NPV."
+        },
+        {
+          "type": "stepper",
+          "id": "ch03-sell-overpriced",
+          "title": "Overpriced bond: sell it (Oct 7, slides 41-42)",
+          "frames": [
+            {
+              "title": "No-arbitrage price",
+              "text": "Risk-free bond paying $1,000 in one year, r_f = 5%.",
+              "math": "PV = 1,000 / 1.05 = 952.38"
+            },
+            {
+              "title": "Spot the gap",
+              "text": "It is quoted at $960, above its PV. Overpriced, so sell.",
+              "math": "960 > 952.38"
+            },
+            {
+              "title": "Sell the bond",
+              "text": "Cash comes in today; you now owe the buyer $1,000 in a year.",
+              "math": "+960 today"
+            },
+            {
+              "title": "Cover the obligation",
+              "text": "Deposit $952.38 at 5%. In a year it is exactly the $1,000 you owe.",
+              "math": "952.38 x 1.05 = 1,000"
+            },
+            {
+              "title": "Pocket the difference",
+              "text": "Year-1 flows net to zero; the profit is risk-free and locked in today. Scale it up and the price is pushed down to 952.38.",
+              "math": "960 - 952.38 = 7.62 today"
+            }
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Oct 5: $100,000 today for $105,000 in a year at 7%, both ways",
+          "prompt": "An investment costs $100,000 today and pays a certain $105,000 in one year. The risk-free rate is 7%. Should you invest? Show the comparison in year-1 dollars and in today's dollars.",
+          "steps": [
+            {
+              "title": "Year-1 dollars",
+              "text": "Convert the cost forward with the interest rate factor.",
+              "math": "100,000 x 1.07 = 107,000"
+            },
+            {
+              "title": "Net value in one year",
+              "text": "Compare at the same date.",
+              "math": "105,000 - 107,000 = -2,000 in one year"
+            },
+            {
+              "title": "Today's dollars",
+              "text": "Convert the benefit back with the discount factor.",
+              "math": "105,000 / 1.07 = 98,130.84"
+            },
+            {
+              "title": "NPV today",
+              "text": "Subtract the cost.",
+              "math": "98,130.84 - 100,000 = -1,869.16"
+            },
+            {
+              "title": "Consistency",
+              "text": "The two answers are the same value at different dates.",
+              "math": "-1,869.16 x 1.07 = -2,000"
+            }
+          ],
+          "answer": "Reject. NPV = -$1,869.16 today (equivalently -$2,000 in one year). In the professor's words, you would be choosing to destroy $2,000."
+        },
+        {
+          "title": "Oct 5: the web-hosting business (Textbook Example 3.5)",
+          "prompt": "You must go back to school. An investor will pay $200,000 for your web-hosting business whenever you sell. r = 10%. (1) Sell now. (2) Run it part-time: pay $30,000 in expenses now, earn $50,000 at year end, then sell. (3) Hire a manager: pay $50,000 now, earn $100,000 at year end, then sell. Which option, and what does the cash-now option cost you?",
+          "steps": [
+            {
+              "title": "Option 1",
+              "text": "Cash today, nothing to discount.",
+              "math": "NPV1 = 200,000"
+            },
+            {
+              "title": "Option 2",
+              "text": "Cost now; profit plus sale price in a year.",
+              "math": "NPV2 = -30,000 + (50,000 + 200,000)/1.10 = 197,272.73"
+            },
+            {
+              "title": "Option 3",
+              "text": "Bigger cost now, bigger payoff in a year.",
+              "math": "NPV3 = -50,000 + (100,000 + 200,000)/1.10 = 222,727.27"
+            },
+            {
+              "title": "Choose",
+              "text": "Largest bucket of money wins. Not having $50,000 today is a financing problem, not a reason to pick a smaller NPV.",
+              "math": "NPV3 - NPV1 = 22,727.27"
+            }
+          ],
+          "answer": "Option 3 (NPV $222,727). Choosing option 1 because you prefer cash now costs about $22,727 in today's dollars."
+        },
+        {
+          "title": "Oct 7: the $960 bond, and the $900 version (slides 41-42)",
+          "prompt": "A risk-free bond pays $1,000 in one year; the risk-free rate is 5%. (a) What is its price in a normal market? (b) It is quoted at $960: what is the arbitrage trade and profit today? (c) It is quoted at $900 instead: what is the trade and profit today?",
+          "steps": [
+            {
+              "title": "No-arbitrage price",
+              "text": "Price = PV of the cash flow.",
+              "math": "1,000 / 1.05 = 952.38"
+            },
+            {
+              "title": "Direction",
+              "text": "Market price is above PV: overpriced, so sell.",
+              "math": "960 > 952.38 => sell"
+            },
+            {
+              "title": "Hedge the obligation",
+              "text": "Invest the PV at 5% to deliver $1,000 next year.",
+              "math": "952.38 x 1.05 = 1,000"
+            },
+            {
+              "title": "Profit today",
+              "text": "What is left after funding the hedge.",
+              "math": "960 - 952.38 = 7.62"
+            },
+            {
+              "title": "Underpriced version ($900)",
+              "text": "Market below PV, so buy. Borrow $952.38 at 5% (owed exactly $1,000 in a year, which the bond pays), spend $900, keep the rest today.",
+              "math": "952.38 - 900 = 52.38"
+            }
+          ],
+          "answer": "(a) $952.38. (b) Sell the bond, deposit $952.38, keep **$7.62** today risk-free. (c) Buy and borrow $952.38: **$52.38** today. (The transcript says \"952.30\"; the slides and the math give 952.38, which is the only figure that matches the $7.62. On Oct 7 he left the $900 case to students.)"
+        },
+        {
+          "title": "Oct 7: price reveals the rate (slides 46-48)",
+          "prompt": "A risk-free bond paying $1,000 in one year trades at $929.80. What risk-free rate does its price imply? If a risky cash flow of the same size deserves a 5% risk premium, what rate do you use for it?",
+          "steps": [
+            {
+              "title": "Set price = PV",
+              "text": "In a normal market the price equals the PV of the $1,000.",
+              "math": "929.80 = 1,000 / (1 + r)"
+            },
+            {
+              "title": "Solve one period",
+              "text": "Divide and subtract 1 (one period only, so a basic calculator is enough).",
+              "math": "r = 1,000 / 929.80 - 1 = 0.0755"
+            },
+            {
+              "title": "Add a premium for risk",
+              "text": "The professor's real-estate illustration: risk-free rate plus a premium you judge yourself.",
+              "math": "r = 7.55% + 5% = 12.55%"
+            }
+          ],
+          "answer": "r_f = 7.55%. The risky cash flow is discounted at about 12.55%, so it is worth less than $929.80 today."
+        }
+      ],
+      "pitfalls": [
+        "Comparing dollars at different dates. $105,000 next year vs $100,000 today is not +$5,000; convert one of them first.",
+        "Using what the good is worth to you, or whether you need it, instead of the market price ($4 coffee goes in at $4, not $15).",
+        "Multiplying by (1 - r) instead of dividing by (1 + r): 84,000 x 0.95 = 79,800, but the PV at 5% is 84,000 / 1.05 = 80,000.",
+        "Reporting the future-dollar difference (-$2,000) when the question asks for NPV today (-$1,869.16). Read which date the question wants.",
+        "Picking the option that pays cash soonest, or the one you can afford today, instead of the largest NPV. Financing is a separate step.",
+        "Discounting a monthly cash flow with an annual rate. The rate must match the period.",
+        "Payback logic: $1M out, 4 x $250k back is undiscounted break-even and negative NPV at any positive rate (about -$207,534 at 10%).",
+        "Getting the direction backwards. Overpriced (market > PV): sell. Underpriced (market < PV): buy.",
+        "Reporting the gap to the face value (1,000 - 960 = 40, or 1,000 - 900 = 100) instead of the gap to the PV (7.62, 52.38).",
+        "Reporting the profit in year-1 dollars (7.62 x 1.05 = 8.00). The arbitrage profit is locked in today; year-1 flows net to zero.",
+        "Calling a price difference arbitrage when the goods differ (oil in different places carries transport costs).",
+        "Implied rate: 1 - P/C (=1 - 929.80/1,000 = 7.02%) is not the rate; use C/P - 1 = 7.55%.",
+        "Thinking that borrowing makes a good project worse. Fair financing is zero-NPV; the D terms cancel.",
+        "Thinking buying a fairly priced stock creates value. NPV of a trade in a normal market is 0.",
+        "Higher risk means a higher discount rate, a lower PV and a lower price (never the reverse)."
+      ],
+      "quotes": [
+        {
+          "date": "2026-10-05",
+          "quote": "Value is what we're going to calculate. It's a quantitative calculation.",
+          "why": "The price/value split frames the course: value is the PV you compute, price is what the market quotes."
+        },
+        {
+          "date": "2026-10-05",
+          "quote": "But if I came to you and said, would you like to destroy $2,000? I think it's clear.",
+          "why": "NPV turns a fuzzy offer into a plain gain or loss of money."
+        },
+        {
+          "date": "2026-10-05",
+          "quote": "Negative NPV, you reject. Positive NPV, you invest.",
+          "why": "The decision rule in one line (captions garble NPV as MPV); the sign decides, at any date."
+        },
+        {
+          "date": "2026-10-05",
+          "quote": "You want the biggest bucket of money, right?",
+          "why": "How to choose among several alternatives: largest NPV."
+        },
+        {
+          "date": "2026-10-05",
+          "quote": "The other requirement is that the discount rate must match the period.",
+          "why": "Early warning for the Chapter 5 rate conversions (EAR, APR, monthly rates)."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "The way you answer that is, if it's overpriced, you always sell it.",
+          "why": "His exam rule for \"do you buy or sell?\" questions."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "If it's underpriced, you always buy it. The logic is very simple.",
+          "why": "The other half of the rule; he left the $900 case as an exercise."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "The choice that you need financing versus not does not change the investment decision.",
+          "why": "Conclusion of the $10M / $12M example: judge NPV first, financing second."
+        }
+      ],
+      "checks": [
+        {
+          "type": "mcq",
+          "id": "ch03-check-npv",
+          "q": "You can pay $60,000 today for a certain $63,600 in one year. The interest rate is 8%. What is the NPV today? Pick the closest.",
+          "options": [
+            "+$3,600",
+            "-$1,200",
+            "+$1,111",
+            "-$1,111",
+            "$58,889"
+          ],
+          "answer": 3,
+          "why": "NPV = -60,000 + 63,600 / 1.08 = -60,000 + 58,888.89 = -1,111.11: reject. +3,600 ignores time value; -1,200 is the shortfall in year-1 dollars (63,600 - 64,800), not today; +1,111 flips the sign; 58,889 is the PV of the benefit only."
+        },
+        {
+          "type": "mcq",
+          "id": "ch03-check-market",
+          "q": "A supplier offers 40 tonnes of wheat and 1,000 gallons of diesel for $14,000, delivered today. Wheat trades at $250 per tonne and diesel at $3.50 per gallon. Your firm uses neither. What is the NPV of accepting?",
+          "options": [
+            "+$500: accept, since the goods are useful to someone",
+            "-$14,000: reject, since the firm has no use for them",
+            "-$500: reject",
+            "$0: the firm is indifferent",
+            "+$13,500: accept"
+          ],
+          "answer": 2,
+          "why": "Price the goods at market: 40 x 250 + 1,000 x 3.50 = 10,000 + 3,500 = 13,500. NPV = 13,500 - 14,000 = -500, so reject. Whether the firm needs them is irrelevant (you could resell at market), which rules out -$14,000."
+        },
+        {
+          "type": "mcq",
+          "id": "ch03-check-risk",
+          "q": "Same Oct 5 deal: pay $100,000 today for $105,000 in one year, but the cash flow is risky and the right discount rate is 11% instead of 7%. What is the NPV today? Pick the closest.",
+          "options": [
+            "-$5,405",
+            "-$1,869",
+            "+$5,000",
+            "-$6,000",
+            "-$6,550"
+          ],
+          "answer": 0,
+          "why": "NPV = -100,000 + 105,000 / 1.11 = -100,000 + 94,594.59 = -5,405.41. A higher rate shrinks the PV, so NPV falls further below the -1,869 it had at 7%. -6,000 is the year-1 shortfall (105,000 - 111,000); -6,550 multiplies by (1 - 0.11) instead of dividing by 1.11."
+        },
+        {
+          "type": "mcq",
+          "id": "ch03-check-direction",
+          "q": "That same security (worth $943.40) is quoted at $930. What is the arbitrage trade and the profit locked in today?",
+          "options": [
+            "Sell it; $13.40",
+            "Buy it and borrow $943.40; $13.40",
+            "Buy it; $70.00",
+            "Sell it; $56.60",
+            "No trade; the gap is within rounding"
+          ],
+          "answer": 1,
+          "why": "Market price below PV: underpriced, so buy. Borrow 943.40 at 6% (you owe exactly 1,000 next year, which the security pays), spend 930 on it, keep 943.40 - 930 = 13.40 today. 70 measures the gap to face value; selling is the wrong direction."
+        },
+        {
+          "type": "mcq",
+          "id": "ch03-check-rate",
+          "q": "A risk-free bond paying $1,000 in one year trades at $961.54. What risk-free rate does its price imply? Pick the closest.",
+          "options": [
+            "3.85%",
+            "104.00%",
+            "4.00%",
+            "3.70%",
+            "4.15%"
+          ],
+          "answer": 2,
+          "why": "r = 1,000 / 961.54 - 1 = 0.0400. 3.85% is 1 - 961.54/1,000, which treats the discount as a share of face value; 104% forgets to subtract 1."
+        },
+        {
+          "type": "mcq",
+          "id": "ch03-check-financing",
+          "q": "A project costs $4M today and pays a risk-free $4.6M in one year; r = 8%. The firm pays $2M in cash and raises $2M with a fairly priced one-year bond promising $2.16M. What is the project's NPV to the firm? Pick the closest.",
+          "options": [
+            "$0.26M",
+            "$0.60M",
+            "$0.11M",
+            "$0.44M",
+            "$2.26M"
+          ],
+          "answer": 0,
+          "why": "With financing: (4.6 - 2.16)/1.08 - 2 = 2.259 - 2 = 0.259M, identical to all cash, 4.6/1.08 - 4 = 0.259M. 0.60M ignores discounting; 0.44M is the undiscounted equity gain (4.6 - 2.16 - 2); 0.11M subtracts the 0.16M interest as if financing cost value; 2.26M forgets the firm's own $2M."
+        }
+      ]
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "ch03-q1",
+      "sectionIds": [
+        "ch03-npv-arbitrage"
+      ],
+      "title": "Pay now or pay later",
+      "setup": "Multiple choice. Compute, then choose the closest of the five options.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "A lab-equipment vendor lets your startup pay $47,500 today or $50,000 in exactly one year. Your risk-free rate is 6% per year. Which statement is closest to correct?\n\n(A) Pay today; it saves $2,500.\n(B) Pay in one year; it saves about $330 in today's dollars.\n(C) Pay in one year; it saves about $2,830 in today's dollars.\n(D) Pay today; paying later costs about $330 more in today's dollars.\n(E) Pay in one year; it saves about $350 in today's dollars.",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Compare at the same date. PV of paying later = 50,000 / 1.06 = 47,169.81. Paying today costs 47,500. Deferring is cheaper by 47,500 - 47,169.81 = **330.19 in today's dollars** (the same as 350 in year-1 dollars: 47,500 x 1.06 = 50,350 vs 50,000; 330.19 x 1.06 = 350). (A) compares undiscounted dollars at different dates. (C) is 50,000 - 47,169.81, the discount on the deferred payment, not the saving. (D) flips the direction. (E) is the saving in year-1 dollars, not today's. **Answer: (B).**"
+      ],
+      "rubric": [
+        "Discounts the deferred $50,000 by dividing by 1.06 (not multiplying by 0.94)",
+        "Compares both payments at the same date",
+        "Picks the cheaper option and states the saving in today's dollars: (B)"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ch03-q2",
+      "sectionIds": [
+        "ch03-npv-arbitrage"
+      ],
+      "title": "Food truck: three alternatives and the price of cash now (setting not worked in class)",
+      "setup": "Multiple choice. Compute, then choose the closest of the five options. All cash flows are certain; r = 8% per year.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "You are leaving for a semester abroad. A buyer will pay $80,000 for your food truck whenever you sell. (1) Sell today. (2) Run it with a friend: pay $12,000 in setup costs today, collect $20,000 net in one year, then sell. (3) Hire a manager: pay $25,000 today, collect $40,000 net in one year, then sell. You prefer option 1 because you want cash now. In today's dollars, how much value does that preference cost you relative to the NPV-maximizing choice?\n\n(A) $15,000\n(B) $592.59\n(C) $5,518.52\n(D) $6,111.11\n(E) $6,600.00",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "NPV1 = 80,000. NPV2 = -12,000 + (20,000 + 80,000)/1.08 = -12,000 + 92,592.59 = 80,592.59. NPV3 = -25,000 + (40,000 + 80,000)/1.08 = -25,000 + 111,111.11 = 86,111.11. Option 3 has the largest NPV, so the cash-now preference costs 86,111.11 - 80,000 = **6,111.11** today. (A) ignores discounting (95,000 - 80,000). (B) compares option 2 with option 1. (C) is the gap between options 3 and 2. (E) is the right gap in year-1 dollars (6,111.11 x 1.08). Maximize NPV first; borrowing or lending can reshape the timing afterward. **Answer: (D).**"
+      ],
+      "rubric": [
+        "Includes the $80,000 sale price in the year-1 cash flow of options 2 and 3",
+        "Discounts year-1 flows at 8% and leaves today's flows undiscounted",
+        "Identifies option 3 as the maximum NPV and measures the gap in today's dollars: (D)"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ch03-q3",
+      "sectionIds": [
+        "ch03-npv-arbitrage"
+      ],
+      "title": "Underpriced zero: the arbitrage trade",
+      "setup": "Multiple choice. Compute, then choose the closest of the five options.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "A risk-free security pays $2,000 in one year. The risk-free rate is 4% and you can borrow or lend at that rate. The security is quoted at $1,890. Which is the arbitrage trade and the profit per security locked in today?\n\n(A) Sell the security and invest $1,923.08 at 4%; profit $33.08.\n(B) Buy the security and borrow $1,923.08 at 4%; profit $33.08.\n(C) Buy the security; profit $110.00.\n(D) Buy the security and borrow $1,923.08 at 4%; profit $34.40.\n(E) Sell the security; profit $75.60.",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "No-arbitrage price = PV = 2,000 / 1.04 = 1,923.08. The quote of 1,890 is below PV, so the security is underpriced: **buy**. Borrow 1,923.08 at 4% (you will owe 1,923.08 x 1.04 = 2,000, exactly the security's payoff), spend 1,890 on the security and keep 1,923.08 - 1,890 = **33.08 today**; year-1 flows net to zero. (A) is the right number in the wrong direction. (C) measures the gap to face value. (D) is the profit expressed in year-1 dollars (33.08 x 1.04). (E) is 4% of 1,890, not an arbitrage profit. **Answer: (B).**"
+      ],
+      "rubric": [
+        "Computes the no-arbitrage price as 2,000/1.04",
+        "Underpriced => buy (and borrows the PV to fund it)",
+        "States the profit today, 33.08: (B)"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ch03-q4",
+      "sectionIds": [
+        "ch03-npv-arbitrage"
+      ],
+      "title": "From a Treasury price to a risky price (setting not worked in class)",
+      "setup": "Multiple choice. Compute, then choose the closest of the five options. Use one-period discounting only.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "A one-year Treasury bill pays $10,000 at maturity and trades today at $9,569.38. A startup promises an expected $10,000 in one year, and investors demand a 6% risk premium over the risk-free rate on it. In a normal market, what is the most you should pay today for the startup's claim?\n\n(A) $9,569.38\n(B) $9,433.96\n(C) $9,049.77\n(D) $8,950.00\n(E) $9,000.00",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Step 1, price reveals the rate: r_f = 10,000 / 9,569.38 - 1 = 0.0450 = 4.5%. Step 2, risky rate: r = r_f + premium = 4.5% + 6% = 10.5%. Step 3, price = PV = 10,000 / 1.105 = **9,049.77**. (A) ignores the risk premium. (B) discounts at the premium alone (6%). (D) multiplies by (1 - 0.105). (E) is a round-number guess near the answer; at 10.5% the PV is 9,049.77, so (C) is closer. **Answer: (C).**"
+      ],
+      "rubric": [
+        "Backs out r_f = 4.5% from the T-bill price (C/P - 1)",
+        "Adds the 6% premium to get a 10.5% discount rate",
+        "Divides by 1.105, not multiplying by 0.895: (C)"
+      ],
+      "difficulty": 3
+    }
+  ],
+  "flashcards": [
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "Price vs value; intrinsic value",
+      "back": "Price: what the market charges. Value: what you calculate, the discounted future cash flows (Buffett's intrinsic value = NPV). An estimate, revised when rates or forecasts change."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "Which price converts costs and benefits to dollars?",
+      "back": "The current competitive market price. Not worth to you, not fairness, not whether you need it."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "NPV and the decision rule",
+      "back": "NPV = PV(benefits) - PV(costs). Accept positive, reject negative; among alternatives take the largest NPV."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "Why maximize NPV even if you want cash now?",
+      "back": "NPV equals cash today and you can borrow or lend at r_f to reshape timing. Web business: cash now costs $22,727."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "One-period PV, FV and NPV",
+      "back": "PV = C1/(1+r); FV = C0(1+r); NPV = -C0 + C1/(1+r). $100,000 for $105,000 at 7%: -1,869.16 today = -2,000 in a year."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "Overpriced vs underpriced (exam rule)",
+      "back": "Overpriced (price > PV): sell, invest the PV. Underpriced (price < PV): buy, borrow the PV. Profit = |price - PV| today."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "No-arbitrage price; implied rate",
+      "back": "Price = PV of all cash flows ($1,000 at 5% -> $952.38). Implied one-period rate r = C/P - 1 ($929.80 -> 7.55%)."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "front": "Risky discount rate; zero-NPV trading; financing",
+      "back": "r = r_f + risk premium (higher r, lower PV). Buying at a fair price has NPV 0. Fair financing leaves NPV unchanged ($10M -> $12M at 10%: $0.909M either way)."
+    }
+  ],
+  "selfCheck": [
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can explain the difference between price and value, and why value is an estimate that changes with rates and forecasts."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can value costs and benefits at market prices and get the NPV of a same-day deal like the oil-and-copper offer."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can compute a one-period PV and NPV and reach the same decision in today's dollars and in year-1 dollars."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can choose among alternatives by NPV and say what picking a lower-NPV option for cash timing costs in today's dollars."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can compute a no-arbitrage price, say whether to buy or sell a mispriced security, and compute the profit today."
+    },
+    {
+      "sectionId": "ch03-npv-arbitrage",
+      "item": "I can back out the rate a one-year bond price implies, add a risk premium, and explain why trading and fair financing are zero-NPV."
+    }
+  ],
+  "notesSheet": [
+    {
+      "heading": "Ch 3: NPV rule (Oct 5)",
+      "lines": [
+        "NPV = PV(benefits) - PV(costs); 1 period: NPV = -C0 + C1/(1+r)",
+        "PV = C1/(1+r)   FV = C0(1+r)   discount factor 1/(1+r)",
+        "NPV>0 invest, <0 reject; several: biggest NPV first. Same sign at any date (-1,869.16 x 1.07 = -2,000)",
+        "Price goods at MARKET price; ignore need/fairness (oil+copper 16k for 12k: +4k)",
+        "Max NPV regardless of cash-now preference (web biz: cash now costs 22,727)",
+        "Traps: divide by (1+r), not x(1-r); compare at same date; rate period = cash-flow period; higher r -> lower NPV"
+      ]
+    },
+    {
+      "heading": "Ch 3: arbitrage, LOOP (Oct 7)",
+      "lines": [
+        "No-arb price = PV of all cash flows (1,000/1.05 = 952.38)",
+        "Overpriced -> SELL, invest PV: profit = P - PV (960: +7.62 today)",
+        "Underpriced -> BUY, borrow PV: profit = PV - P (900: +52.38 today)",
+        "Implied rate r = C/P - 1 (929.80 -> 7.55%). Risky r = rf + premium",
+        "Trading at fair price: NPV = 0. Fair financing: NPV unchanged (10M->12M @10%: 0.909M)",
+        "Traps: profit vs PV not face; profit is TODAY not year 1; r = C/P - 1 not 1 - P/C"
+      ]
+    }
+  ]
+}

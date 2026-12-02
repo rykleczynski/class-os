@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "slug": "econ106f-final",
+  "courseCode": "ECON 106F",
+  "title": "ECON 106F Final review",
+  "generatedAt": "2026-12-01T18:00:00-08:00",
+  "exam": {
+    "title": "Final",
+    "kind": "final",
+    "startsAt": "2026-12-07T15:00:00-08:00",
+    "format": [
+      "Monday 2026-12-07, 3:00 PM PT, 2 hours, in Dodd 147 (Final Exam Notes PDF, posted Dec 1; it supersedes the syllabus).",
+      "All multiple choice, about 35 to 40 questions: roughly 3 minutes each. Almost every question is a calculation or a one-step concept check, so expect to do the arithmetic and then pick the closest option.",
+      "Comprehensive: \"it covers Chapter 13 and everything before that\". Roughly 60 to 70 percent or more is material after the midterm (Chapter 8 onward, which began Nov 2), so Chapters 2 to 6 share about 12 to 15 questions and Chapters 8 to 13 about 23 to 28.",
+      "Aids: a 2-page formula sheet, anything you want, front and back, so four sides in all. Bring your student ID, a pencil and a calculator.",
+      "Calculator type is not restated for the final. The midterm allowed a simple calculator with no financial, programmable or graphing functions, so practise with y^x and the four operations only (no TVM keys, no solving for a rate).",
+      "The final is 45% of the course grade (syllabus); the midterm is the other exam, and the four lab reports are 10% together. No make-up exam."
+    ],
+    "scope": {
+      "summary": "The whole course through **Chapter 13**: the final is comprehensive. About a third is the midterm material (Ch 2 financial statements, Ch 3 NPV and arbitrage, Ch 4 time value of money, Ch 5 interest rates, Ch 6 bonds) and **60 to 70 percent or more** comes after the midterm: **Ch 8** capital budgeting (taught Nov 2 and 4), **Ch 9** valuing stocks, **Ch 10** capital markets and the pricing of risk, **Ch 11** optimal portfolio choice and the CAPM, **Ch 12** the cost of capital (beta) and **Ch 13** investor behavior and market efficiency (alpha). Weights: Ch 2 low, Ch 3 low to medium, Ch 4 high, Ch 5 and 6 medium, Ch 8 to 13 high.\n\nThe review is organised by textbook chapter, one module each. Modules for **All modules, Ch 2 to Ch 13, are written**; Ch 12 and Ch 13 are slides-only chapters, built from the posted slides. Ch 9 to Ch 13 came after Nov 4 and have no recording: Ryan stopped attending after Nov 4, so those modules rest on the slides and the professor's assigned Book Q&A.\n\nThe Nov 4 lecture was recorded but has no generated lesson. It finished Ch 8 (tax loss carryforwards, breakeven, sensitivity and scenario analysis) and opened Ch 9 (discounted free cash flow, enterprise value, terminal value, comparables), so the Ch 8, 9, 10 and 11 modules point to it.",
+      "lectures": [
+        {
+          "date": "2026-09-28",
+          "title": "Class overview: accounting is the language of finance",
+          "lessonSlug": "econ106f-class1",
+          "topics": [
+            "Course map and exam policy",
+            "Why finance needs accounting"
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "title": "Financial statements and ratios (Ch 2)",
+          "lessonSlug": "econ106f-class2",
+          "topics": [
+            "Balance sheet, income statement, cash flow statement",
+            "Book vs market value",
+            "Earnings vs cash",
+            "Ratios"
+          ]
+        },
+        {
+          "date": "2026-10-05",
+          "title": "Value, price and the NPV rule (Ch 3)",
+          "lessonSlug": "econ106f-class3",
+          "topics": [
+            "Valuation principle",
+            "Interest rate as an exchange rate across time",
+            "NPV decision rule"
+          ]
+        },
+        {
+          "date": "2026-10-07",
+          "title": "Arbitrage, no-arbitrage pricing and the time value of money (Ch 3-4)",
+          "lessonSlug": "econ106f-2026-10-07",
+          "topics": [
+            "Arbitrage and the law of one price",
+            "Timelines and the rules of time travel",
+            "PV and FV of cash-flow streams"
+          ]
+        },
+        {
+          "date": "2026-10-12",
+          "title": "Perpetuities and annuities (Ch 4)",
+          "lessonSlug": "econ106f-2026-10-12",
+          "topics": [
+            "Perpetuities and growing perpetuities",
+            "Annuities and growing annuities",
+            "Solving for payments and periods"
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "title": "Interest rates: EAR, APR and loans (Ch 5)",
+          "lessonSlug": "econ106f-2026-10-14",
+          "topics": [
+            "EAR vs APR",
+            "Matching the rate to the period",
+            "Loan amortization"
+          ]
+        },
+        {
+          "date": "2026-10-19",
+          "title": "Yield curves, risk and zero-coupon bonds (Ch 5-6)",
+          "lessonSlug": "econ106f-2026-10-19",
+          "topics": [
+            "Yield curve and inversions",
+            "Bond terminology",
+            "Zero-coupon bonds and their YTM"
+          ]
+        },
+        {
+          "date": "2026-10-21",
+          "title": "Coupon bonds: YTM, par and credit risk (Ch 6)",
+          "lessonSlug": "econ106f-2026-10-21",
+          "topics": [
+            "Coupon bond pricing",
+            "Premium, discount, par",
+            "Price path over time",
+            "Credit risk"
+          ]
+        },
+        {
+          "date": "2026-10-26",
+          "title": "Credit risk, spreads and the one bond formula (Ch 6)",
+          "lessonSlug": "econ106f-2026-10-26",
+          "topics": [
+            "YTM vs expected return",
+            "Credit spreads and sovereign risk",
+            "The bond formula as the core tool"
+          ]
+        },
+        {
+          "date": "2026-11-02",
+          "title": "Capital budgeting: HomeNet from forecast to free cash flow (Ch 8)",
+          "lessonSlug": "econ106f-2026-11-02",
+          "topics": [
+            "Incremental earnings",
+            "Opportunity cost, cannibalization, sunk costs",
+            "Free cash flow",
+            "Terminal value and make vs buy"
+          ]
+        },
+        {
+          "date": "2026-11-04",
+          "title": "Capital budgeting wrap-up and discounted cash flow stock valuation (Ch 8-9)",
+          "lessonSlug": null,
+          "topics": [
+            "Tax loss carryforwards, breakeven, sensitivity and scenario analysis",
+            "Free cash flow model, enterprise value, terminal value",
+            "Comparables",
+            "Ch 10 and 11 opened from the slides (Ryan has no recording)"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source": "announcement",
+          "quote": "The exam is comprehensive, thus it covers Chapter 13 and everything before that.",
+          "meaning": "Every chapter through Ch 13 is in scope, including the two (Ch 12 and 13) that were never lectured on a recording Ryan has."
+        },
+        {
+          "source": "announcement",
+          "quote": "Note that roughly ~60-70%+ will be based on material after the MT",
+          "meaning": "Spend most of the study time on Ch 8 to 13; Ch 2 to 6 is only about a third of the questions."
+        },
+        {
+          "source": "announcement",
+          "quote": "All MCs, about 35-40 questions in total.",
+          "meaning": "About 3 minutes per question in 2 hours; no long free-response work."
+        },
+        {
+          "source": "announcement",
+          "quote": "2 page formula sheet is allowed, anything you want, front and back",
+          "meaning": "Four sides of notes; formulas and traps go on them, so the sheet is a study target too."
+        },
+        {
+          "source": "announcement",
+          "quote": "Date/time Monday, Dec 7 at 3:00PM PST. This is a 2 hour final. Location Dodd 147",
+          "meaning": "Fixes the date, start time, length and room."
+        },
+        {
+          "source": "lecture",
+          "date": "2026-09-28",
+          "quote": "there's really the final and a midterm, so those are the traditional sit-down exams.",
+          "meaning": "The two exams, not the labs, differentiate grades; the four labs are 2.5% each (10% total)."
+        }
+      ],
+      "excluded": [
+        "Dividend discount model calculations: decided on Nov 4 that they are not on the exam (Ch 9 Book Q&A says 'NO dividend questions'). Know only the concept: a firm pays dividends when it is out of positive-NPV investments.",
+        "The efficient market hypothesis was 'not tested now' on Nov 4 and revisited after the midterm with portfolio theory, so expect it only as the Ch 13 concept (alpha, why beating the market is rare).",
+        "WACC detail: described as beyond this course; the Ch 12 focus is estimating the cost of capital from beta.",
+        "Solving for a YTM or a rate by trial and error: no TVM keys on the calculator, so rate questions are set-ups or ones that use y^x.",
+        "Ch 9 Book Q&A: only questions 20, 21, 24 and 28 are assigned."
+      ],
+      "gaps": [
+        "There are no recordings after Nov 4 (Ryan stopped attending, though the lectures happened; notes in the inbox calling them cancelled are wrong). Ch 9 (second half), Ch 10 and Ch 11 are built from the slides only; Ch 12 and Ch 13 slides were downloaded Dec 1 and are slides-only too.",
+        "The Nov 4 recording (Wispr Flow 5dc90213-2f42-4f55-8765-c1c245a5fb46) has no generated lesson, so the Nov 4 lecture entry carries no lesson link.",
+        "The Final Exam Notes PDF does not restate the calculator rule or the number of questions per chapter; those are estimated from the 60 to 70 percent statement.",
+        "No past finals exist for this course; the practice questions are original and calibrated to the assigned Book Q&A and the midterm style.",
+        "Book Q&A questions are cited by number only; the textbook problems and their posted solutions are not reproduced."
+      ]
+    }
+  },
+  "studyPlan": [
+    {
+      "when": "Tue Dec 1 (today, about 3 hours): lock the facts and start the heavy chapters",
+      "tasks": [
+        "Read this exam's scope once (10 minutes): comprehensive, 35 to 40 MC, 2 hours, 2-page formula sheet, 60 to 70 percent after the midterm.",
+        "Ch 8 module (Topic guide, then the flashcards): incremental earnings, free cash flow, sunk costs. Then do Ch 8 worksheet questions in worksheets/Ch8 worksheet.pdf (10 yellow Book Q&A), cold, before checking.",
+        "Print the Ch 4, Ch 5 and Ch 6 worksheets in worksheets/ for tomorrow."
+      ]
+    },
+    {
+      "when": "Wed Dec 2 (about 3 hours): Ch 9 and Ch 10",
+      "tasks": [
+        "Ch 9 module, then the Ch 9 worksheet: only 4 questions (9-20, 9-21, 9-24, 9-28), no dividend questions.",
+        "Ch 10 module (risk, return, volatility, diversification) and the Ch 10 worksheet (12 questions).",
+        "Practice questions ch08-q1 to ch10-q5, then flashcards for Ch 8 to 10 (15 minutes)."
+      ]
+    },
+    {
+      "when": "Thu Dec 3 (about 3 hours): Ch 11 and the new Ch 12 module",
+      "tasks": [
+        "Ch 11 module (portfolio choice, the security market line, CAPM) and the Ch 11 worksheet (8 questions).",
+        "Read the Ch 12 module and do the Ch 12 worksheet (6 questions). Ch 12 is beta and the cost of capital; WACC detail is beyond the course.",
+        "Practice questions ch11-q1 to ch11-q5."
+      ]
+    },
+    {
+      "when": "Fri Dec 4 (about 3 hours): Ch 13, then the midterm chapters",
+      "tasks": [
+        "Read the Ch 13 module and do the Ch 13 worksheet (7 questions; 13-2 is part (a) only); know alpha, why beating the market is rare, and the behavioral biases.",
+        "Ch 4 worksheet (16 questions, the biggest set), cold, then fix every miss by section. Ch 4 is high weight because everything in Ch 5, 6, 8 and 9 reuses it.",
+        "Ch 5 worksheet (12 questions) and Ch 6 worksheet (8 questions)."
+      ]
+    },
+    {
+      "when": "Sat Dec 5 (about 3 hours): build the 4-sided sheet and sit a half mock",
+      "tasks": [
+        "Draft the formula sheet from the Notes sheet tab: formulas first, then traps. Four sides; roughly one side for Ch 2 to 6 and three sides for Ch 8 to 13.",
+        "Quick pass on Ch 2 and Ch 3 (low weight, simple questions): flashcards and the ch02 and ch03 practice questions.",
+        "Sit the first 18 questions of the timed mock in 54 minutes with a basic calculator, grade it, and note every miss by chapter."
+      ]
+    },
+    {
+      "when": "Sun Dec 6 (about 3 hours): full timed mock",
+      "tasks": [
+        "Sit the full timed mock: 120 minutes, only the sheet and a basic calculator, about 3 minutes per question.",
+        "Grade it, then redo every miss by section. Fix the sheet where you reached for something that was not on it.",
+        "Final pass on the cross-topic connections list; finish and print the sheet (four sides, front and back)."
+      ]
+    },
+    {
+      "when": "Mon Dec 7, before 3:00 PM",
+      "tasks": [
+        "Flashcards for 15 minutes, nothing new.",
+        "Pack: student ID, a pencil, a calculator, the 2-page sheet. Be in Dodd 147 early.",
+        "In the exam: about 3 minutes per question, so skip a stalled calculation and come back. Do the arithmetic, then pick the closest option. If you are down to a guess, rule out the classic distractors: APR instead of EAR, forgetting the tax shield, using total instead of excess return."
+      ]
+    }
+  ],
+  "bigPicture": "The course is one idea used over and over: **value is the present value of future cash flows, discounted at a rate that matches their risk.** Chapters 2 to 6 build the machinery: statements for the vocabulary, NPV and arbitrage for the decision rule, time value of money and interest rates for moving cash across time, and bonds as the cleanest application (a price is the PV of coupons and face at the yield). After the midterm the same engine runs on **uncertain** cash flows. Chapter 8 forecasts a project's incremental free cash flow and discounts it for NPV. Chapter 9 values a whole firm or a share the same way, with a terminal value and comparables as a cross-check. Chapter 10 asks where the discount rate comes from: risk. Volatility measures it, and diversification removes the part that is unique to a firm, so only market risk earns a premium. Chapter 11 turns that into the CAPM: the required return is the risk-free rate plus beta times the market premium. Chapter 12 estimates beta and the cost of capital for a real firm, which is the discount rate Chapter 8 and 9 asked for. Chapter 13 asks whether anyone can earn more than the CAPM predicts (positive alpha), and why the evidence says it is rare. On an exam question, find the cash flows, find the right discount rate for their risk, and do the present value.",
+  "connections": [
+    "**The discount rate for a project or a stock is a CAPM question.** Ch 8 and 9 say 'discount at the cost of capital'; Ch 10 to 12 say where it comes from: the risk-free rate (Ch 5) plus beta times the market risk premium. Expect a question that estimates a required return and then uses it in an NPV or a stock price.",
+    "**A stock price is the present value of its free cash flows.** Enterprise value is the PV of FCF (Ch 8 forecast, Ch 4 growing perpetuity for the terminal value), equity value is enterprise value less net debt, and price per share is equity value over shares. Every Ch 4 annuity and perpetuity trap reappears in the terminal value.",
+    "**Ch 4 and Ch 5 feed every later chapter.** Match the rate to the period (EAR vs APR) before you discount a Ch 8 cash flow, a Ch 9 terminal value or a Ch 6 bond.",
+    "**A bond is the cleanest valuation model, and its yield is a discount rate.** The risk-free yield from a Treasury (Ch 6) is the CAPM risk-free rate (Ch 11); credit spreads are the bond version of a risk premium.",
+    "**Diversification explains why only beta is paid for.** Ch 10 shows idiosyncratic risk averages out in a portfolio; Ch 11 draws the efficient frontier and the security market line; a stock plotted above or below the line has a positive or negative alpha, which is Ch 13.",
+    "**Free cash flow links Ch 2 to Ch 8.** Net income is not cash (Ch 2): add back depreciation, subtract capex and the change in net working capital to get the FCF that Ch 8 and 9 discount.",
+    "**The law of one price from Ch 3 returns in Ch 11 and 13.** Two assets with the same risk must earn the same return; a gap is an alpha or an arbitrage, and in an efficient market it should disappear quickly."
+  ],
+  "practiceExam": {
+    "instructions": "Mirror the real final: **120 minutes**, all multiple choice, about **36 questions** (the real exam has 35 to 40 at about 3 minutes each), a basic calculator and only your 2-page formula sheet (four sides). The mock is weighted like the real final: about 65 percent from Chapters 8 and later and the rest from Chapters 2 to 6. Do the arithmetic, choose the closest option, and move on after 3 minutes. Grade yourself against the model answers and note every miss by chapter. Ryan's printable worksheets of the professor's yellow-highlighted Book Q&A are in worksheets/ (Ch 4: 16 questions, Ch 5: 12, Ch 6: 8, Ch 8: 10, Ch 9: 4, Ch 10: 12, Ch 11: 8, Ch 12: 6, Ch 13: 6); do those cold first, then the mock.",
+    "minutes": 120,
+    "questions": [],
+    "order": [],
+    "drop": [],
+    "mock": [
+      "ch02-q1",
+      "ch03-q1",
+      "ch03-q3",
+      "ch04-q1",
+      "ch04-q3",
+      "ch04-q4",
+      "ch05-q1",
+      "ch05-q2",
+      "ch05-q4",
+      "ch06-q1",
+      "ch06-q4",
+      "ch08-q1",
+      "ch08-q2",
+      "ch08-q3",
+      "ch08-q4",
+      "ch08-q5",
+      "ch09-q1",
+      "ch09-q2",
+      "ch09-q3",
+      "ch09-q4",
+      "ch09-q5",
+      "ch09-q6",
+      "ch10-q1",
+      "ch10-q2",
+      "ch10-q3",
+      "ch10-q4",
+      "ch10-q5",
+      "ch11-q1",
+      "ch11-q2",
+      "ch11-q3",
+      "ch11-q4",
+      "ch11-q5",
+      "ch12-q1",
+      "ch12-q2",
+      "ch12-q3",
+      "ch13-q1",
+      "ch13-q2",
+      "ch13-q3"
+    ]
+  },
+  "notesSheet": {
+    "allowance": "2 pages, front and back (four sides): anything you want (Final Exam Notes PDF, posted Dec 1).",
+    "sides": 4,
+    "lead": [
+      {
+        "heading": "Every question",
+        "lines": [
+          "Find the cash flows, the timing and the right discount rate; match the rate to the period (APR/12 for monthly)",
+          "Discount rate = risk-free + beta x market premium (CAPM); annuity and perpetuity formulas value one period before the first payment",
+          "Do the arithmetic, then pick the closest option"
+        ]
+      },
+      {
+        "heading": "Exam day (about 36 MC, 120 min)",
+        "lines": [
+          "About 3 min each; skip a stalled calculation and come back",
+          "Basic calculator: y^x and four operations, no TVM keys",
+          "Dividend discount model calculations are not on the exam; bring ID, pencil, calculator"
+        ]
+      }
+    ]
+  }
+}
