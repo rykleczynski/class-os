@@ -1,0 +1,986 @@
+{
+ "sections": [
+  {
+   "id": "ch11-portfolio-capm",
+   "title": "Ch 11: Optimal portfolio choice and the CAPM",
+   "lectures": [
+    "2026-11-04"
+   ],
+   "weight": "high",
+   "weightWhy": "Stated by the professor's Dec 1 final-exam notes (course-files/ECON 106F (Fall, 2026) - Notes for Final Exam.pdf): the exam is comprehensive, all multiple choice (about 35-40 questions, 2 hours), and roughly 60-70%+ of questions come from material after the midterm. Ch 11 is post-midterm material. The calculations (two-stock variance, Sharpe ratio, T-bill mixes, CAPM) are the compute-then-pick-the-closest style of the midterm. No recording exists, so this chapter rests on the slides alone. Dated Nov 4 only as the nearest dated lecture; the slides carry no lecture date.",
+   "summary": "**Source.** Built from the posted slides (Econ 106F Chapter 11 final.pdf, all 82 pages); Ryan has no recording or lesson for this lecture. Ryan stopped attending after Nov 4, so there are no professor words here, only what the slides and their textbook examples (Berk, ch. 11) show. This chapter builds on Chapter 10 (risk, diversification, beta, CAPM), so read that section first.\n\n**The big idea.** Chapter 10 said diversification removes firm-specific risk. Chapter 11 asks *how much* to hold of *which* assets. The answer, step by step: (1) a portfolio's expected return is a simple weighted average, but its **risk is not**, because it depends on how the stocks move together; (2) among all stock portfolios some are **efficient**; (3) mixing the efficient stock portfolio with a risk-free asset gives the best risk-return tradeoff for everyone; (4) if everyone reasons this way, the efficient portfolio must be the **market portfolio**, and each security's required return follows from its **beta**: the CAPM.\n\n**1. Portfolio weights and return.** The weight x_i of investment i = value of i / total portfolio value; weights sum to 1 (100%). The portfolio's return is the weighted average of the returns, and its **expected return** is the weighted average of the expected returns. Nothing about how the stocks co-move enters.\n\n**2. Covariance and correlation: the co-movement measure.** **Covariance** = the expected product of the two returns' deviations from their means. Positive: they tend to move together; negative: opposite. **Correlation** = Cov / (SD_i x SD_j), always between -1 and +1, and it removes the volatility units so you can read co-movement directly. A stock's covariance with itself is its variance, and its correlation with itself is 1. Slide example (Table 11.2): North Air and West Air: covariance 0.0112, correlation about 0.62 (slide prints 0.624); West Air and Tex Oil: covariance -0.0128, correlation -0.713. Stocks hit by the same economic events (two airlines, or Heinz and General Mills at 0.50) are highly correlated.\n\n**3. Volatility of a two-stock portfolio (eq 11.8/11.9).**\n\nVar(R_p) = x1^2 Var(R1) + x2^2 Var(R2) + 2 x1 x2 Cov(R1, R2) = x1^2 SD1^2 + x2^2 SD2^2 + 2 x1 x2 Corr SD1 SD2\n\nTake the square root for volatility. Slide Example 11.6: 50/50 Microsoft (SD 35%) and Dell (SD 47%) with correlation 0.63 gives variance 0.1377, SD 37.1%. Dell and Alaska Air (SD 38%, correlation 0.19) gives 32.9%: *lower than either stock alone*, because the correlation is low. **Correlation has no effect on expected return, but a profound effect on volatility**: the lower the correlation, the lower the portfolio SD. Only if all pairs are perfectly correlated (+1) is portfolio SD the weighted average of the stocks' SDs; otherwise it is lower (eq 11.14).\n\n**4. Large portfolios.** In general Var(R_p) = sum over all pairs i,j of x_i x_j Cov(R_i, R_j): total co-movement matters. For an equally weighted portfolio of n stocks (eq 11.12): variance = (1/n)(average variance) + (1 - 1/n)(average covariance). As n grows the first term vanishes and the portfolio's risk is determined by the **average covariance**, i.e. market risk. If risks are independent (covariance 0) volatility = SD/sqrt(n) -> 0. Slide Fig 11.2: nearly half an individual stock's risk is gone by about 30 stocks, but some remains even beyond 100. Eq 11.13 writes portfolio SD as the sum of each stock's contribution x_i x SD_i x Corr(R_i, R_p).\n\n**5. Efficient frontier.** A portfolio is **inefficient** if another portfolio has both higher expected return and lower volatility; **efficient** if volatility cannot be cut without cutting expected return. Slide example (Table 11.4): Intel (E 26%, SD 50%) and Coca-Cola (E 6%, SD 25%). All Coke is inefficient: 20% Intel / 80% Coke gives 10% expected and 22.4% SD, and 40% Intel / 60% Coke has the same 25% SD as all Coke but expected return 14% instead of 6% (Textbook Ex 11.9, Sally Ferson). With many stocks, the **efficient frontier** is the upper-left edge of the region of all possible portfolios; in the three-stock example none of the single stocks lies on it. Adding even a lower-return stock can help through diversification. Slides list **short selling** as an objective but I found no slide content explaining it, so it is not sourced here.\n\n**6. Risk-free saving and borrowing.** Put fraction x in a risky portfolio P and 1 - x in T-bills (eq 11.15, 11.16):\n\nE[R_xP] = r_f + x (E[R_P] - r_f);   SD(R_xP) = x SD(R_P)\n\nBoth are linear in x, because r_f has no variance, so all mixes lie on a **straight line** from the risk-free point through P. x > 1 means borrowing at r_f to invest more (leverage). The steepest such line touches the efficient frontier at the **tangent (efficient) portfolio**, the one with the highest **Sharpe ratio** = (E[R_p] - r_f) / SD(R_p) = excess return per unit of volatility. Every investor should hold the *same* tangent portfolio regardless of risk taste; they differ only in how much goes to T-bills versus the tangent portfolio (conservative: less in tangent, aggressive: more, possibly levered). Slide Ex 11.12: uncle holds P (E 10.5%, SD 8%); tangent T has E 18.5%, SD 13%, r_f 5%. To keep SD at 8%: x = 8/13 = 61.5%, return 13.3%. To keep return at 10.5%: x = 40.7%, SD 5.29%.\n\n**7. Portfolio improvement, beta and required return.** Should you add investment i to portfolio P? Adding it helps the Sharpe ratio if E[R_i] - r_f > SD(R_i) x Corr(R_i,R_P) x Sharpe(P) (eq 11.18). Define beta of i with P = SD(R_i) x Corr(R_i,R_P) / SD(R_P) = Cov(R_i,R_P)/Var(R_P): how sensitive i is to P, from the risk it shares with P. The **required return** r_i = r_f + beta_i^P x (E[R_P] - r_f) (eq 11.20). If E[R_i] > r_i, increasing i improves the portfolio. A portfolio is efficient only if every security's expected return equals its required return.\n\n**8. The CAPM.** The CAPM finds the efficient portfolio without knowing any expected returns by using three assumptions: (1) investors trade all securities at competitive prices with no taxes or transaction costs and can borrow and lend at r_f; (2) investors hold only efficient portfolios; (3) **homogeneous expectations**: everyone has the same estimates of volatilities, correlations and expected returns. Then everyone wants the same efficient portfolio of risky assets, and the sum of everyone's holdings is by definition the **market portfolio**, so *the market portfolio is the efficient portfolio*. Buffett's index-fund advice on the slides rests on the S&P 500 being a near proxy for it.\n\n**CML versus SML.** The **capital market line (CML)** is the tangent line through r_f and the market portfolio: expected return vs **total risk (SD)**, E[R] = r_f + x(E[R_mkt] - r_f), SD = x SD(R_mkt). Efficient portfolios sit on it; individual stocks have diversifiable risk and lie to its right. The **security market line (SML)** plots expected return vs **beta**, E[R_i] = r_f + beta_i (E[R_mkt] - r_f) (eq 11.22, which is the Chapter 10 CAPM), with beta_i = SD_i Corr(R_i,R_mkt)/SD(R_mkt) = Cov(R_i,R_mkt)/Var(R_mkt) (eq 11.23). Every stock and portfolio should lie on the SML. The risk premium is proportional to beta, i.e. to systematic risk only. Appendix: if borrowing and lending rates differ, the market is no longer the unique efficient portfolio, but the SML still holds with a rate r* between them.",
+   "concepts": [
+    {
+     "term": "Portfolio weight",
+     "definition": "x_i = value of investment i / total portfolio value. Weights sum to 1."
+    },
+    {
+     "term": "Portfolio return and expected return",
+     "definition": "R_p = sum x_i R_i. E[R_p] = sum x_i E[R_i]: a plain weighted average."
+    },
+    {
+     "term": "Covariance",
+     "definition": "Expected product of the deviations of two returns from their means. Positive: move together; negative: move opposite. Estimate from history: (1/(T-1)) sum of (R_i,t - Rbar_i)(R_j,t - Rbar_j)."
+    },
+    {
+     "term": "Correlation",
+     "definition": "Cov(R_i,R_j)/(SD_i SD_j). Between -1 and +1; measures common risk independent of volatility. Own-correlation is 1; Cov with itself is the variance."
+    },
+    {
+     "term": "Diversification benefit in portfolios",
+     "definition": "Lower correlation means lower portfolio volatility at the same expected return. Only perfect correlation (+1) gives the weighted-average SD; otherwise SD is lower."
+    },
+    {
+     "term": "Equally weighted portfolio",
+     "definition": "Same amount in each of n stocks (weight 1/n). Variance = (1/n)(avg variance) + (1 - 1/n)(avg covariance)."
+    },
+    {
+     "term": "Inefficient and efficient portfolios",
+     "definition": "Inefficient: another portfolio has higher return and lower volatility. Efficient: volatility cannot be reduced without lowering expected return."
+    },
+    {
+     "term": "Efficient frontier",
+     "definition": "The upper-left edge of the set of all portfolios of risky stocks: highest expected return for each volatility level."
+    },
+    {
+     "term": "Risk-free saving and borrowing",
+     "definition": "Mixing a risky portfolio with T-bills (x in risky, 1-x in T-bills) gives a straight line in return-vs-SD. x > 1 is borrowing at r_f, i.e. leverage."
+    },
+    {
+     "term": "Sharpe ratio",
+     "definition": "(E[R_p] - r_f)/SD(R_p): reward-to-volatility. Highest at the tangent portfolio."
+    },
+    {
+     "term": "Tangent (efficient) portfolio",
+     "definition": "The risky portfolio where the line from r_f is tangent to the efficient frontier; steepest line; best for every investor regardless of risk appetite."
+    },
+    {
+     "term": "Beta of i with portfolio P",
+     "definition": "beta = SD_i x Corr(i,P)/SD_P = Cov(i,P)/Var(P): sensitivity of i to P due to the common risk they share."
+    },
+    {
+     "term": "Required return",
+     "definition": "r_i = r_f + beta_i^P (E[R_P] - r_f): the expected return needed to compensate for the risk i adds to P. If E[R_i] > r_i, adding i improves the Sharpe ratio."
+    },
+    {
+     "term": "CAPM assumptions",
+     "definition": "(1) Competitive markets, no taxes or transaction costs, borrow/lend at r_f. (2) Investors hold only efficient portfolios. (3) Homogeneous expectations."
+    },
+    {
+     "term": "Market portfolio is efficient",
+     "definition": "With homogeneous expectations all investors demand the same efficient risky portfolio; their combined holdings are the market portfolio; so it is efficient. S&P 500 is the usual proxy."
+    },
+    {
+     "term": "Capital market line (CML)",
+     "definition": "Line of portfolios combining r_f and the market portfolio; return vs total risk (SD). Individual stocks lie to the right of it."
+    },
+    {
+     "term": "Security market line (SML)",
+     "definition": "Graph of the CAPM: expected return vs beta. All securities should lie on it. Slope = market risk premium."
+    },
+    {
+     "term": "Differing saving/borrowing rates (appendix)",
+     "definition": "Then investors choose different risky portfolios and the market is not uniquely efficient; the SML holds with an in-between rate r*."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Weight",
+     "expr": "x_i = value of i / total value of portfolio",
+     "meaning": "Weights sum to 1."
+    },
+    {
+     "name": "Portfolio expected return",
+     "expr": "E[R_p] = sum of x_i E[R_i]",
+     "meaning": "Weighted average (eq 11.3)."
+    },
+    {
+     "name": "Covariance",
+     "expr": "Cov(R_i,R_j) = E[(R_i - E[R_i])(R_j - E[R_j])]",
+     "meaning": "Historical: (1/(T-1)) sum of products of deviations (eq 11.5)."
+    },
+    {
+     "name": "Correlation",
+     "expr": "Corr(R_i,R_j) = Cov(R_i,R_j)/(SD(R_i) SD(R_j))",
+     "meaning": "In [-1, +1] (eq 11.6)."
+    },
+    {
+     "name": "Two-stock variance",
+     "expr": "Var(R_p) = x1^2 SD1^2 + x2^2 SD2^2 + 2 x1 x2 Corr SD1 SD2",
+     "meaning": "Same as using Cov in the last term (eq 11.8/11.9). SD_p = sqrt of it."
+    },
+    {
+     "name": "Equal-weight variance",
+     "expr": "Var(R_p) = (1/n) avg Var + (1 - 1/n) avg Cov",
+     "meaning": "n stocks, weight 1/n (eq 11.12)."
+    },
+    {
+     "name": "Contribution to volatility",
+     "expr": "SD(R_p) = sum of x_i SD(R_i) Corr(R_i,R_p)",
+     "meaning": "Each stock's contribution (eq 11.13)."
+    },
+    {
+     "name": "Mix with T-bills (return)",
+     "expr": "E[R_xP] = r_f + x (E[R_P] - r_f)",
+     "meaning": "x = fraction in the risky portfolio (eq 11.15)."
+    },
+    {
+     "name": "Mix with T-bills (risk)",
+     "expr": "SD(R_xP) = x SD(R_P)",
+     "meaning": "r_f has no variance (eq 11.16)."
+    },
+    {
+     "name": "Sharpe ratio",
+     "expr": "Sharpe = (E[R_p] - r_f)/SD(R_p)",
+     "meaning": "Excess return per unit of volatility."
+    },
+    {
+     "name": "Improvement test",
+     "expr": "E[R_i] - r_f > SD(R_i) Corr(R_i,R_P) x Sharpe(P)",
+     "meaning": "Adding i raises P's Sharpe ratio (eq 11.18)."
+    },
+    {
+     "name": "Beta with a portfolio",
+     "expr": "beta_i^P = SD_i Corr(R_i,R_P)/SD_P = Cov(R_i,R_P)/Var(R_P)",
+     "meaning": "Eq 11.19 / 11.23 with P = market."
+    },
+    {
+     "name": "Required return",
+     "expr": "r_i = r_f + beta_i^P (E[R_P] - r_f)",
+     "meaning": "Eq 11.20. For P = market this is the CAPM/SML (eq 11.22)."
+    },
+    {
+     "name": "CML",
+     "expr": "E[R] = r_f + x (E[R_mkt] - r_f);  SD = x SD(R_mkt)",
+     "meaning": "x = fraction in the market portfolio (slide 61)."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "chart",
+     "id": "ch11-table114",
+     "kind": "scatter",
+     "title": "Intel and Coca-Cola portfolios (Table 11.4, slide 34)",
+     "data": [
+      {
+       "name": "100% Intel",
+       "wI": 1,
+       "ret": 26,
+       "vol": 50
+      },
+      {
+       "name": "80/20",
+       "wI": 0.8,
+       "ret": 22,
+       "vol": 40.3
+      },
+      {
+       "name": "60/40",
+       "wI": 0.6,
+       "ret": 18,
+       "vol": 31.6
+      },
+      {
+       "name": "40/60",
+       "wI": 0.4,
+       "ret": 14,
+       "vol": 25
+      },
+      {
+       "name": "20/80",
+       "wI": 0.2,
+       "ret": 10,
+       "vol": 22.4
+      },
+      {
+       "name": "100% Coke",
+       "wI": 0,
+       "ret": 6,
+       "vol": 25
+      }
+     ],
+     "x": "vol",
+     "y": "ret",
+     "xLabel": "Volatility (SD, %)",
+     "yLabel": "Expected return (%)",
+     "annotations": [
+      {
+       "x": 50,
+       "y": 26,
+       "label": "All Intel"
+      },
+      {
+       "x": 25,
+       "y": 6,
+       "label": "All Coke"
+      },
+      {
+       "x": 25,
+       "y": 14,
+       "label": "40/60: same risk, 14%"
+      },
+      {
+       "x": 22.4,
+       "y": 10,
+       "label": "20/80 (lowest SD)"
+      }
+     ],
+     "caption": "All Coke (25%, 6%) is inefficient: the 40/60 mix has the same 25% SD and 14% expected return (Example 11.9). Points below the 20/80 mix are the inefficient part of the curve."
+    },
+    {
+     "type": "slider",
+     "id": "ch11-twostock",
+     "title": "Two-stock portfolio volatility",
+     "formula": "sqrt(x^2*sa^2 + (1-x)^2*sb^2 + 2*x*(1-x)*c*sa*sb)",
+     "vars": [
+      {
+       "name": "x",
+       "label": "Weight in stock A",
+       "min": 0,
+       "max": 1,
+       "step": 0.05,
+       "default": 0.5
+      },
+      {
+       "name": "sa",
+       "label": "SD of A",
+       "min": 10,
+       "max": 60,
+       "step": 1,
+       "default": 35,
+       "unit": "%"
+      },
+      {
+       "name": "sb",
+       "label": "SD of B",
+       "min": 10,
+       "max": 60,
+       "step": 1,
+       "default": 47,
+       "unit": "%"
+      },
+      {
+       "name": "c",
+       "label": "Correlation",
+       "min": -1,
+       "max": 1,
+       "step": 0.01,
+       "default": 0.63
+      }
+     ],
+     "output": {
+      "label": "Portfolio SD",
+      "format": "number",
+      "decimals": 1,
+      "unit": "%"
+     },
+     "plot": {
+      "x": "c",
+      "yLabel": "Portfolio SD (%)"
+     },
+     "caption": "Defaults are Microsoft/Dell from Example 11.6: 37.1%. Slide the correlation down and the volatility falls; at +1 it equals the weighted average of 35% and 47%."
+    },
+    {
+     "type": "chart",
+     "id": "ch11-cml",
+     "kind": "line",
+     "title": "Capital market line using the uncle example (slides 54-55)",
+     "data": [
+      {
+       "x": 0,
+       "vol": 0,
+       "ret": 5.0
+      },
+      {
+       "x": 0.25,
+       "vol": 3.25,
+       "ret": 8.38
+      },
+      {
+       "x": 0.5,
+       "vol": 6.5,
+       "ret": 11.75
+      },
+      {
+       "x": 0.75,
+       "vol": 9.75,
+       "ret": 15.12
+      },
+      {
+       "x": 1,
+       "vol": 13,
+       "ret": 18.5
+      },
+      {
+       "x": 1.25,
+       "vol": 16.25,
+       "ret": 21.88
+      },
+      {
+       "x": 1.5,
+       "vol": 19.5,
+       "ret": 25.25
+      }
+     ],
+     "x": "vol",
+     "y": "ret",
+     "xLabel": "Volatility (SD, %)",
+     "yLabel": "Expected return (%)",
+     "annotations": [
+      {
+       "x": 0,
+       "y": 5,
+       "label": "T-bills 5%"
+      },
+      {
+       "x": 13,
+       "y": 18.5,
+       "label": "Tangent 18.5%, 13%"
+      },
+      {
+       "x": 19.5,
+       "y": 25.25,
+       "label": "Levered x = 1.5"
+      }
+     ],
+     "caption": "E = 5% + x(13.5%), SD = 13% x, for x = 0, 0.25 ... 1.5 (computed). Beyond x = 1 means borrowing at r_f. Slope = Sharpe ratio of the tangent portfolio = 13.5/13 = 1.04."
+    },
+    {
+     "type": "chart",
+     "id": "ch11-ew",
+     "kind": "line",
+     "title": "Equally weighted portfolio volatility floors at the average covariance (eq 11.12; illustrative numbers)",
+     "data": [
+      {
+       "n": 1,
+       "vol": 30.0,
+       "floor": 13.42
+      },
+      {
+       "n": 2,
+       "vol": 23.24,
+       "floor": 13.42
+      },
+      {
+       "n": 4,
+       "vol": 18.97,
+       "floor": 13.42
+      },
+      {
+       "n": 10,
+       "vol": 15.87,
+       "floor": 13.42
+      },
+      {
+       "n": 25,
+       "vol": 14.45,
+       "floor": 13.42
+      },
+      {
+       "n": 50,
+       "vol": 13.94,
+       "floor": 13.42
+      },
+      {
+       "n": 100,
+       "vol": 13.68,
+       "floor": 13.42
+      }
+     ],
+     "x": "n",
+     "y": [
+      "vol",
+      "floor"
+     ],
+     "xLabel": "Number of stocks",
+     "yLabel": "Volatility (%)",
+     "caption": "Illustrative, not a slide table: each stock SD 30% (variance 0.09), average pairwise covariance 0.018. Volatility falls toward sqrt(0.018) = 13.4%, the market-risk floor, as on Fig 11.2."
+    },
+    {
+     "type": "compare",
+     "id": "ch11-cml-sml",
+     "title": "CML versus SML",
+     "columns": [
+      "Capital market line",
+      "Security market line"
+     ],
+     "rows": [
+      {
+       "label": "Horizontal axis",
+       "cells": [
+        "Total risk (SD)",
+        "Systematic risk (beta)"
+       ]
+      },
+      {
+       "label": "Vertical axis",
+       "cells": [
+        "Expected return",
+        "Expected return"
+       ]
+      },
+      {
+       "label": "What lies on it",
+       "cells": [
+        "Efficient portfolios: r_f mixed with the market portfolio",
+        "All securities and portfolios, if CAPM holds"
+       ]
+      },
+      {
+       "label": "Individual stocks",
+       "cells": [
+        "To the right of it (diversifiable risk)",
+        "On it"
+       ]
+      },
+      {
+       "label": "Equation",
+       "cells": [
+        "E = r_f + x(E[R_mkt] - r_f), SD = x SD(R_mkt)",
+        "E = r_f + beta(E[R_mkt] - r_f)"
+       ]
+      },
+      {
+       "label": "Slope",
+       "cells": [
+        "Sharpe ratio of market",
+        "Market risk premium"
+       ]
+      }
+     ],
+     "highlight": 1
+    },
+    {
+     "type": "stepper",
+     "id": "ch11-improve",
+     "title": "Would adding this asset improve my portfolio? (eq 11.18-11.20)",
+     "frames": [
+      {
+       "title": "Gather inputs",
+       "text": "Portfolio P: E 12%, SD 15%. Candidate (gold): E 8%, SD 25%, correlation with P -0.05. r_f = 2%."
+      },
+      {
+       "title": "Beta with P",
+       "text": "Beta = SD_i x Corr / SD_P.",
+       "math": "25% x (-0.05)/15% = -0.0833"
+      },
+      {
+       "title": "Required return",
+       "text": "r_i = r_f + beta x (E[R_P] - r_f).",
+       "math": "2% + (-0.0833)(12% - 2%) = 1.17%"
+      },
+      {
+       "title": "Compare",
+       "text": "Expected 8% > required 1.17%, so adding it raises the Sharpe ratio.",
+       "math": "8% > 1.17%  ->  add"
+      }
+     ]
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "Two-stock portfolio volatility (Example 11.6, slides 22-25)",
+     "prompt": "50% in Microsoft (SD 35%) and 50% in Dell (SD 47%), correlation 0.63. Then 50% Dell and 50% Alaska Air (SD 38%), correlation 0.19. Find each portfolio's volatility.",
+     "steps": [
+      {
+       "title": "Microsoft + Dell variance",
+       "text": "Squared weights times variances plus twice the weight product times covariance (correlation x both SDs).",
+       "math": "0.5^2(0.35)^2 + 0.5^2(0.47)^2 + 2(0.5)(0.5)(0.63)(0.35)(0.47) = 0.1377"
+      },
+      {
+       "title": "Microsoft + Dell volatility",
+       "text": "Square root.",
+       "math": "sqrt(0.1377) = 37.1%"
+      },
+      {
+       "title": "Dell + Alaska Air variance",
+       "text": "Same formula with the lower correlation.",
+       "math": "0.5^2(0.47)^2 + 0.5^2(0.38)^2 + 2(0.5)(0.5)(0.19)(0.47)(0.38) = 0.1083"
+      },
+      {
+       "title": "Dell + Alaska Air volatility",
+       "text": "Square root. Compare with the weighted average SD of (47 + 38)/2 = 42.5%.",
+       "math": "sqrt(0.1083) = 32.9%"
+      }
+     ],
+     "answer": "37.1% and 32.9%. The second portfolio is below both stocks' SDs and below the first portfolio, because Alaska Air's correlation with Dell (0.19) is far lower than Microsoft's (0.63), even though Alaska Air is more volatile than Microsoft."
+    },
+    {
+     "title": "Covariance and correlation from historical returns (Table 11.2, slide 19)",
+     "prompt": "Using the deviations from the mean for six years (2007-2012): North Air 11, 20, -3, -15, -12, -1 (%), West Air -1, 11, -3, -12, -15, 20, Tex Oil -12, -15, -1, 11, 20, -3. Find Cov and Corr for North/West and West/Tex, and each stock's SD.",
+     "steps": [
+      {
+       "title": "Sum of cross-products (North x West)",
+       "text": "Multiply each year's deviations and add (as decimals).",
+       "math": "-0.0011 + 0.0220 + 0.0009 + 0.0180 + 0.0180 - 0.0020 = 0.0558"
+      },
+      {
+       "title": "Covariance",
+       "text": "Divide by T - 1 = 5.",
+       "math": "0.0558/5 = 0.0112"
+      },
+      {
+       "title": "Each SD",
+       "text": "Same method: each stock's squared deviations sum to 0.09, over 5 gives 0.018.",
+       "math": "SD = sqrt(0.018) = 13.4%"
+      },
+      {
+       "title": "Correlation",
+       "text": "Cov / (SD x SD).",
+       "math": "0.01116/(0.1342 x 0.1342) = 0.62  (slide 0.624)"
+      },
+      {
+       "title": "West / Tex Oil",
+       "text": "Sum of cross-products is -0.0642.",
+       "math": "Cov = -0.0642/5 = -0.0128;  Corr = -0.713"
+      }
+     ],
+     "answer": "North/West: Cov 0.0112, Corr about 0.62 (slide 0.624 from unrounded data). West/Tex: Cov -0.0128, Corr -0.713. The slide's 'volatility 12.1% and 5.1%' beside the table are the volatilities of the 50/50 portfolios of these pairs (e.g. sqrt(0.5^2(0.018) + 0.5^2(0.018) + 2(0.5)(0.5)(0.01116)) = 12.1%), not of the single stocks, which are each 13.4%."
+    },
+    {
+     "title": "Optimal portfolio choice with a risk-free asset (Example 11.12, slides 54-55)",
+     "prompt": "Your uncle has $100,000 in portfolio P (E 10.5%, SD 8%). r_f = 5%. The tangent portfolio T has E 18.5% and SD 13%. (a) Keep volatility at 8% but maximize return. (b) Keep expected return at 10.5% but minimize risk. (c) Compare Sharpe ratios.",
+     "steps": [
+      {
+       "title": "(a) Fraction in T for SD 8%",
+       "text": "SD = x(13%) = 8%.",
+       "math": "x = 8/13 = 61.5%  ->  $61,500 in T, $38,500 in T-bills"
+      },
+      {
+       "title": "(a) Expected return",
+       "text": "E = r_f + x(E[R_T] - r_f).",
+       "math": "5% + 0.615(13.5%) = 13.3%"
+      },
+      {
+       "title": "(b) Fraction for E = 10.5%",
+       "text": "5% + x(13.5%) = 10.5%.",
+       "math": "x = 5.5/13.5 = 40.7%  ->  $40,700 in T"
+      },
+      {
+       "title": "(b) New volatility",
+       "text": "SD = x(13%).",
+       "math": "0.407(13%) = 5.29%"
+      },
+      {
+       "title": "(c) Sharpe ratios",
+       "text": "Excess return over volatility.",
+       "math": "P: 5.5/8 = 0.6875;  T: 13.5/13 = 1.0385"
+      }
+     ],
+     "answer": "(a) 61.5% in T: return 13.3% at the same 8% SD. (b) 40.7% in T: SD 5.29% at the same 10.5% return. Both beat P because T's Sharpe ratio (1.04) is higher than P's (0.69)."
+    },
+    {
+     "title": "Should I add gold to my portfolio? (Example 11.13, slides 78-79)",
+     "prompt": "Your 25-stock portfolio has E 12% and SD 15%. Gold: E 8%, SD 25%, correlation with your portfolio -0.05. r_f = 2%. Will adding gold improve your Sharpe ratio?",
+     "steps": [
+      {
+       "title": "Beta of gold with your portfolio",
+       "text": "SD_i x Corr / SD_P.",
+       "math": "25% x (-0.05)/15% = -0.0833"
+      },
+      {
+       "title": "Required return",
+       "text": "r_f + beta x (E[R_P] - r_f), using the portfolio's 12%.",
+       "math": "2% + (-0.0833)(12% - 2%) = 1.17%"
+      },
+      {
+       "title": "Compare with expected return",
+       "text": "Expected 8% exceeds required 1.17%.",
+       "math": "8% > 1.17%"
+      },
+      {
+       "title": "Cross-check with eq 11.18",
+       "text": "Left side E[R_i] - r_f = 6%. Right side = SD_i x Corr x Sharpe(P) = 25% x (-0.05) x (10/15) = -0.83%.",
+       "math": "6% > -0.83%"
+      }
+     ],
+     "answer": "Yes, add gold: its expected return beats its required return, because its negative correlation lets it reduce the portfolio's risk. The slide's numbers do not reconcile: it plugs in 8% in place of the portfolio's 12% in the required-return line and prints 2.50%; using E[R_P] = 12% as eq 11.20 requires gives 1.17%. The conclusion is the same either way."
+    }
+   ],
+   "pitfalls": [
+    "**Averaging the SDs.** Portfolio volatility is the weighted average of volatilities only when correlation is +1. Otherwise it is lower. Microsoft/Dell 37.1% is below (35+47)/2 = 41%.",
+    "**Forgetting the cross term or the 2.** Var = x1^2 Var1 + x2^2 Var2 + **2** x1 x2 Cov. Dropping it treats the stocks as independent.",
+    "**Reporting variance as volatility.** Take the square root at the end (0.1377 -> 37.1%).",
+    "**Thinking correlation changes expected return.** It does not; it changes only the volatility.",
+    "**Reading beta as total risk.** Beta with the market is the systematic part; SD is total. Individual stocks lie on the SML but to the right of the CML.",
+    "**Mixing T-bill mixes.** E = r_f + x(E[R_P] - r_f), not x E[R_P]; SD = x SD(R_P), no r_f term. x > 1 is borrowing and raises both return and risk.",
+    "**Believing aggressive and conservative investors hold different risky portfolios.** They hold the same tangent (CAPM: market) portfolio and differ only in T-bills versus tangent.",
+    "**Comparing expected return to the wrong benchmark.** The improvement test compares E[R_i] with the *required* return r_f + beta(E[R_P] - r_f), not with E[R_P] or r_f alone.",
+    "**Trusting printed slide arithmetic blindly.** Example 11.13's printed required return (2.50%) does not follow from its own inputs; recompute. The Table 11.2 side labels '12.1% / 5.1%' are portfolio volatilities."
+   ],
+   "quotes": [],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch11-chk1",
+     "q": "What are the covariance and correlation of a stock's return with itself?",
+     "options": [
+      "Covariance 0 and correlation 0",
+      "Covariance 1 and correlation equal to the variance",
+      "Covariance 0 and correlation 1",
+      "Covariance equal to the variance and correlation 1",
+      "Covariance equal to the SD and correlation equal to the SD"
+     ],
+     "answer": 3,
+     "why": "Cov(R,R) = Var(R); Corr = Var/(SD x SD) = 1. Example 11.3."
+    },
+    {
+     "type": "mcq",
+     "id": "ch11-chk2",
+     "q": "In a 50/50 two-stock portfolio the correlation between the stocks falls from 0.6 to 0.2, with all else equal. What happens?",
+     "options": [
+      "Expected return and volatility both fall",
+      "Expected return falls; volatility is unchanged",
+      "Expected return rises; volatility falls",
+      "Expected return is unchanged; volatility rises",
+      "Expected return is unchanged; volatility falls"
+     ],
+     "answer": 4,
+     "why": "Correlation does not enter the expected return (weighted average). A lower correlation lowers the cross term in the variance, so volatility falls (slide 38)."
+    },
+    {
+     "type": "mcq",
+     "id": "ch11-chk3",
+     "q": "A portfolio has E[R] = 12%, SD = 16% and r_f = 4%. What is its Sharpe ratio?",
+     "options": [
+      "0.75",
+      "0.33",
+      "0.50",
+      "2.00",
+      "0.25"
+     ],
+     "answer": 2,
+     "why": "(12% - 4%)/16% = 0.50. 0.75 forgets to subtract r_f; 2.00 inverts the ratio."
+    },
+    {
+     "type": "mcq",
+     "id": "ch11-chk4",
+     "q": "A cautious investor and an aggressive investor face the CAPM world with the same information. Which statement is correct?",
+     "options": [
+      "They hold different risky portfolios, matching their risk tolerance",
+      "They hold the same risky portfolio and differ only in how much goes to T-bills",
+      "The aggressive investor avoids the tangent portfolio",
+      "Both should hold only T-bills",
+      "Only the cautious investor should diversify"
+     ],
+     "answer": 1,
+     "why": "Slide 53: everyone holds the same tangent portfolio; they differ only in x, the amount in it versus T-bills (the aggressive one may borrow)."
+    },
+    {
+     "type": "mcq",
+     "id": "ch11-chk5",
+     "q": "Which of the CAPM assumptions makes all investors want the same risky portfolio?",
+     "options": [
+      "No taxes or transaction costs",
+      "Investors may borrow and lend at r_f",
+      "Investors hold only traded securities",
+      "Investors hold only portfolios with beta below 1",
+      "Homogeneous expectations about volatilities, correlations and expected returns"
+     ],
+     "answer": 4,
+     "why": "If everyone has the same estimates and holds efficient portfolios, everyone computes the same tangent portfolio; their sum is the market portfolio (slide 59)."
+    },
+    {
+     "type": "mcq",
+     "id": "ch11-chk6",
+     "q": "r_f = 3% and E[R_mkt] = 9%. A stock has beta 1.5. Under the SML, where does it plot in expected return?",
+     "options": [
+      "13.5%",
+      "9.0%",
+      "4.5%",
+      "12.0%",
+      "7.5%"
+     ],
+     "answer": 3,
+     "why": "3% + 1.5 x 6% = 12%. 13.5% is beta x E[R_mkt]; 4.5% is beta x r_f."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch11-q1",
+   "sectionIds": [
+    "ch11-portfolio-capm"
+   ],
+   "title": "Two-stock portfolio (not worked in class)",
+   "setup": "A portfolio is 60% stock A (E 14%, SD 30%) and 40% stock B (E 8%, SD 20%). The correlation between A and B is 0.25. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the portfolio's expected return?\n\n(A) 11.0%\n(B) 11.6%\n(C) 10.4%\n(D) 22.0%\n(E) 6.4%",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is Cov(A,B)?\n\n(A) 0.0600\n(B) 0.2500\n(C) 0.0075\n(D) 0.0150\n(E) 0.0300",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "What is the portfolio's volatility?\n\n(A) 26.0%\n(B) 4.6%\n(C) 21.4%\n(D) 19.7%\n(E) 15.6%",
+     "points": 1
+    },
+    {
+     "label": "(d)",
+     "prompt": "If the correlation were +1, the portfolio's volatility would be closest to:\n\n(A) 21.4%\n(B) 26.0%\n(C) 19.7%\n(D) 30.0%\n(E) 14.0%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "0.6(14%) + 0.4(8%) = 8.4 + 3.2 = 11.6%. 11.0% is equal weights; 10.4% flips the weights. **Answer: (B)**",
+    "Cov = 0.25 x 0.30 x 0.20 = 0.0150. **Answer: (D)**",
+    "Var = 0.6^2(0.09) + 0.4^2(0.04) + 2(0.6)(0.4)(0.015) = 0.0324 + 0.0064 + 0.0072 = 0.0460. SD = sqrt(0.046) = 21.4%. 4.6% is the variance read as a percent; 26% is the weighted average SD (the correlation +1 case); 19.7% is the correlation 0 case. **Answer: (C)**",
+    "At correlation +1, SD = 0.6(30%) + 0.4(20%) = 18 + 8 = 26.0%. Diversification at 0.25 correlation saves about 4.6 points. **Answer: (B)**"
+   ],
+   "rubric": [
+    "Weighted average return",
+    "Covariance = corr x SD x SD",
+    "Full variance with cross term then square root",
+    "Knows +1 gives the weighted-average SD"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch11-q2",
+   "sectionIds": [
+    "ch11-portfolio-capm"
+   ],
+   "title": "Mixing the tangent portfolio with T-bills",
+   "setup": "The risk-free rate is 3%. The tangent portfolio has E[R] = 11% and SD = 16%. An investor has $200,000 and wants a portfolio of T-bills plus the tangent portfolio. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the tangent portfolio's Sharpe ratio?\n\n(A) 2.00\n(B) 0.69\n(C) 0.50\n(D) 0.19\n(E) 0.08",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "To keep volatility at 12%, she puts 75% in the tangent portfolio. Her expected return is closest to:\n\n(A) 8.25%\n(B) 9.00%\n(C) 11.00%\n(D) 12.00%\n(E) 7.00%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "Instead she borrows at 3% to invest 125% of her wealth in the tangent portfolio. Expected return and SD:\n\n(A) 13.0% and 20.0%\n(B) 11.0% and 16.0%\n(C) 13.0% and 16.0%\n(D) 14.0% and 20.0%\n(E) 10.0% and 20.0%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Sharpe = (11% - 3%)/16% = 0.50. 0.69 forgets to subtract r_f; 2.00 inverts. **Answer: (C)**",
+    "E = r_f + x(E[R_T] - r_f) = 3% + 0.75(8%) = 9.0%. 8.25% is x times E[R_T] only (drops the T-bill part). SD = 0.75(16%) = 12%, matching the target. **Answer: (B)**",
+    "x = 1.25: E = 3% + 1.25(8%) = 13.0%; SD = 1.25(16%) = 20.0%. Borrowing scales both return and risk along the same straight line. **Answer: (A)**"
+   ],
+   "rubric": [
+    "Excess return over SD",
+    "Uses r_f + x(E - r_f) and x SD",
+    "Recognises x > 1 as leverage"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch11-q3",
+   "sectionIds": [
+    "ch11-portfolio-capm"
+   ],
+   "title": "Should a commodity fund be added to your portfolio? (new setting)",
+   "setup": "Your portfolio P has E[R] = 10% and SD = 12%. A commodity fund has E[R] = 7%, SD = 20% and correlation 0.30 with P. The risk-free rate is 3%. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the commodity fund's beta with P?\n\n(A) 0.30\n(B) 1.67\n(C) 0.50\n(D) 0.06\n(E) 1.00",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the required return on the commodity fund?\n\n(A) 8.0%\n(B) 6.5%\n(C) 5.0%\n(D) 7.0%\n(E) 10.0%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "What should you conclude?\n\n(A) Add it: its expected return exceeds its required return, so the Sharpe ratio rises\n(B) Do not add it: its expected return is below the portfolio's 10%\n(C) Do not add it: its SD of 20% exceeds the portfolio's 12%\n(D) Add it only because its correlation is positive\n(E) It cannot be decided without the market return",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Beta = SD_i x Corr/SD_P = 20% x 0.30/12% = 0.50. 1.67 is just SD ratio; 0.06 is Cov. **Answer: (C)**",
+    "r_i = 3% + 0.50 x (10% - 3%) = 6.5%. 8.0% uses 0.5 x 10% + 3%; 5.0% is beta x 10%. **Answer: (B)**",
+    "Expected 7% > required 6.5%, so adding it improves the Sharpe ratio (eq 11.18-11.20). Comparing with the portfolio's return or SD alone is the wrong test, because what matters is the risk it contributes through correlation. **Answer: (A)**"
+   ],
+   "rubric": [
+    "Beta from SD, correlation and portfolio SD",
+    "Required return uses E[R_P] - r_f",
+    "Compares expected to required return, not to total SD"
+   ],
+   "difficulty": 4
+  },
+  {
+   "id": "ch11-q4",
+   "sectionIds": [
+    "ch11-portfolio-capm"
+   ],
+   "title": "Beta, SML and where assets plot",
+   "setup": "The market portfolio has expected return 9%, SD 15%, so Var(R_mkt) = 0.0225. r_f = 3%. A stock has Cov(R_i,R_mkt) = 0.0270 and SD 40%. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the stock's beta?\n\n(A) 0.83\n(B) 0.18\n(C) 1.50\n(D) 1.20\n(E) 0.60",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is its expected return under the CAPM?\n\n(A) 7.2%\n(B) 10.2%\n(C) 12.0%\n(D) 10.8%\n(E) 3.6%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "According to the CAPM, where does this stock plot?\n\n(A) On the capital market line\n(B) Above the capital market line\n(C) On the security market line, to the right of the capital market line\n(D) Below the security market line\n(E) On neither line",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Beta = Cov/Var(mkt) = 0.0270/0.0225 = 1.20. 0.83 inverts it; 0.18 divides by SD. **Answer: (D)**",
+    "E = 3% + 1.2 x (9% - 3%) = 10.2%. 7.2% is beta x premium without r_f; 10.8% is beta x 9%. **Answer: (B)**",
+    "Under CAPM every security lies on the SML. Individual stocks carry diversifiable risk, so they are to the right of the CML (they have more total risk than an efficient portfolio with the same expected return). **Answer: (C)**"
+   ],
+   "rubric": [
+    "Beta = Cov/Var",
+    "SML calculation",
+    "Distinguishes CML (efficient portfolios) from SML (all securities)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch11-q5",
+   "sectionIds": [
+    "ch11-portfolio-capm"
+   ],
+   "title": "Equally weighted portfolios and the floor of diversification (new setting)",
+   "setup": "A manager holds an equally weighted portfolio of n stocks. Each stock has an SD of 20% (variance 0.04) and every pair has covariance 0.01. Use the closest-answer convention.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the correlation between any two of the stocks?\n\n(A) 0.50\n(B) 0.01\n(C) 0.25\n(D) 0.10\n(E) 1.00",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the portfolio's volatility when n = 4?\n\n(A) 10.0%\n(B) 13.2%\n(C) 20.0%\n(D) 17.5%\n(E) 11.4%",
+     "points": 1
+    },
+    {
+     "label": "(c)",
+     "prompt": "As n grows very large, the portfolio's volatility approaches:\n\n(A) 0%\n(B) 20%\n(C) 10%\n(D) 5%\n(E) 25%",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Corr = Cov/(SD x SD) = 0.01/(0.2 x 0.2) = 0.25. **Answer: (C)**",
+    "Var = (1/4)(0.04) + (1 - 1/4)(0.01) = 0.010 + 0.0075 = 0.0175. SD = sqrt(0.0175) = 13.2%. 10.0% treats the risks as independent (SD/sqrt(4)); 11.4% is the n = 10 answer. **Answer: (B)**",
+    "As n grows, the (1/n) term vanishes and variance tends to the average covariance 0.01, so SD tends to sqrt(0.01) = 10%. Only the common (market) risk remains. **Answer: (C)**"
+   ],
+   "rubric": [
+    "Corr from Cov and SDs",
+    "Uses eq 11.12 with both terms",
+    "Limit is sqrt(average covariance), not 0"
+   ],
+   "difficulty": 3
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Portfolio expected return",
+   "back": "E[R_p] = sum x_i E[R_i]: weighted average; correlation does not matter."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Two-stock variance formula",
+   "back": "Var = x1^2 Var1 + x2^2 Var2 + 2 x1 x2 Cov12; Cov12 = Corr x SD1 x SD2. Take the square root for SD."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Covariance vs correlation",
+   "back": "Covariance: direction of co-movement, in return-squared units. Correlation = Cov/(SD x SD): between -1 and +1, scale-free."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Efficient vs inefficient portfolio",
+   "back": "Inefficient: another portfolio has higher return and lower volatility. Efficient: volatility can't fall without lowering expected return."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Mix with T-bills (x in risky)",
+   "back": "E = r_f + x(E[R_P] - r_f); SD = x SD(R_P). Straight line; x > 1 is borrowing."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Sharpe ratio and tangent portfolio",
+   "back": "Sharpe = (E - r_f)/SD. Tangent portfolio has the highest Sharpe; everyone holds it and chooses only how much."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "Required return and improvement test",
+   "back": "r_i = r_f + beta_i^P (E[R_P] - r_f), beta = SD_i Corr/SD_P. Add i if E[R_i] > r_i."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "front": "CML vs SML",
+   "back": "CML: return vs SD, efficient portfolios only. SML: return vs beta, all securities. CAPM: market portfolio is efficient."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can compute a portfolio's expected return from weights."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can compute covariance, correlation and the volatility of a two-stock portfolio."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can explain why lower correlation lowers volatility but not expected return."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can define the efficient frontier and the tangent portfolio and compute a Sharpe ratio."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can compute the return and SD of a mix of T-bills and a risky portfolio, including borrowing."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can compute a beta and required return and decide whether adding an asset improves a portfolio."
+  },
+  {
+   "sectionId": "ch11-portfolio-capm",
+   "item": "I can state the three CAPM assumptions and contrast the CML with the SML."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 11 formulas (slides only)",
+   "lines": [
+    "Weight x = value i/total;  E[Rp] = sum x E[R] (corr doesn't matter)",
+    "Cov = E[(Ri-Ei)(Rj-Ej)], hist /(T-1);  Corr = Cov/(SDi SDj) in [-1,1]",
+    "2-stock Var = x1^2 SD1^2 + x2^2 SD2^2 + 2 x1 x2 Corr SD1 SD2;  SD = sqrt. Corr=+1 -> weighted avg SD",
+    "Equal wt: Var = (1/n)avgVar + (1-1/n)avgCov -> avg Cov;  independent: SD/sqrt(n)",
+    "Mix w/ T-bills: E = rf + x(E[P] - rf); SD = x SD[P]; x>1 borrow",
+    "Sharpe = (E - rf)/SD; tangent = max Sharpe; all hold same tangent",
+    "beta_i^P = SDi Corr/SDp = Cov/Var(P); required r_i = rf + beta(E[P] - rf); add if E[Ri] > r_i",
+    "SML/CAPM: E = rf + beta(E[Rm] - rf); CML: E = rf + x(E[Rm] - rf), SD = x SD[Rm]"
+   ]
+  },
+  {
+   "heading": "Ch 11 traps and slide numbers",
+   "lines": [
+    "Class nums: MSFT/Dell 50/50 corr .63 -> 37.1%; Dell/Alaska corr .19 -> 32.9%",
+    "Uncle: P 10.5/8, T 18.5/13, rf 5 -> x=61.5% gives 13.3%; x=40.7% gives SD 5.29%",
+    "Gold ex: beta -0.083, required 1.17% (slide prints 2.5%, wrong), E 8% > req -> add",
+    "CAPM assumptions: competitive mkts/no tax or cost/borrow-lend rf; hold efficient ptfs; homogeneous expectations",
+    "Individual stocks: on SML, right of CML. Don't average SDs; don't drop the 2xCov term."
+   ]
+  }
+ ]
+}
