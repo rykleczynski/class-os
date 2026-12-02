@@ -1,0 +1,844 @@
+{
+  "sections": [
+    {
+      "id": "ch05-interest-rates",
+      "title": "Chapter 5: Interest rates (EAR, APR, loans, yield curve, risk)",
+      "lectures": [
+        "2026-10-14",
+        "2026-10-19"
+      ],
+      "weight": "medium",
+      "weightWhy": "Chapters 5 and 6 together carry the bond and loan calculations that the professor called the heart of the course, and Oct 26 he said that knowing the one bond/annuity formula and how to bend it was 'the best thing you can do for the midterm and probably even for the final'. EAR/APR conversion and loan balances were the most heavily assigned Chapter 5 questions (yellow 5-1, 5-4, 5-6, 5-7, 5-10, 5-13 to 5-16, 5-18) and every later chapter (bond coupons and YTMs in Ch 6, loan-style financing in Ch 8) leans on getting r per period right. The final is cumulative and shares time with eight other chapters, so expect two or three Chapter 5 calculation questions at most; the term-structure and real-rate material is lower priority (conceptual or one short PV). Final exam notes (Dec 1): 35-40 MC questions in 2 hours, and roughly 60-70%+ come from material after the midterm, so Chapters 2-6 share only about 12-15 questions.",
+      "summary": "**The one rule.** Every time-value formula (PV, FV, annuity) needs the rate *per period of the cash flows*. Monthly payments need a monthly r and N counted in months. Section 5.1 is about getting that r from however the rate was quoted; 5.2 applies it to loans; 5.3-5.4 are about why rates differ by maturity and by borrower.\n\n**EAR is how money actually grows (5.1).** The effective annual rate (EAR, also EAY or APY) includes compounding; every rate in Chapters 3 and 4 was an EAR. 5% a year is *not* 2.5% every six months: 1.025 x 1.025 = 1.050625 > 1.05. The six-month rate that matches 5% a year solves (1 + X)^2 = 1.05, so X = 1.05^0.5 - 1 = 2.47%. General form: the equivalent n-period rate is (1 + r)^n - 1, with n = 0.5 for six months, 1/12 for a month, 2 for two years. His shortcut: write 1 + X to the power of the periods per year, set it equal to 1 + EAR, solve for X.\n\n**APR is a quoting convention (5.1).** The annual percentage rate is simple interest, with no compounding. It exists so consumers can compare loans (mortgages, cars, cards). Its only legitimate use: divide by k, the compounding periods per year, to get the periodic rate. \"You cannot use APR as a discount rate.\" Convert with 1 + EAR = (1 + APR/k)^k; for a fixed APR the EAR rises with k and levels off (6% APR: 6.0000% annual, 6.0900% semiannual, 6.1678% monthly, 6.1831% daily, 6.1837% continuous). EAR >= APR, with equality only at k = 1.\n\n**The two-step case.** When the quote's compounding period differs from the payment period, go APR / k1 -> EAR -> root down to the payment period: r = (1 + APR/k1)^(k1/k2) - 1. Lease example: 8% APR quarterly, monthly payments: 2% a quarter, 1.02^4 = 1.082432, 1.082432^(1/12) - 1 = 0.66227% a month. He called this \"about as tricky as you can get\" with APR. The same conversion returns in Chapter 6 (a bond's coupon rate and YTM are APRs).\n\n**Translate words to a formula first.** Saving $100,000 in 10 years with monthly deposits at a 6% EAR is the FV of an annuity solved for C (r = 0.4868%, N = 120, C = $615.49). On the exam you will not be told which chapter a problem is from.\n\n**Loans are annuities (5.2).** The amount borrowed P is the PV and the equal payments C are the annuity: C = P / [(1/r)(1 - 1/(1+r)^N)]. Car loan: $30,000, 60 months, 6.75% APR, r = 0.5625%, C = $590.50. Each payment is interest (r x balance owed) plus principal; early on the balance is biggest so most of the payment is interest. A **fully amortized** loan ends at exactly zero; otherwise a balloon payment is due at the end.\n\n**Outstanding balance = PV of the remaining payments at the loan rate.** The slide's key sentence. Office loan (Textbook 5.3): 30 years, 4.8% APR, $2,623.33 a month, two years in. r = 0.4%; 336 payments remain, so the balance is $484,332; a year earlier 348 remained, $492,354. Principal repaid in year 2 = $8,022; interest = 12 x 2,623.33 - 8,022 = $23,458. His note on the slide: \"You need to understand the concepts and math behind solving this type of problem.\"\n\n**Lease vs buy.** Compare the PV of the lease payments with the purchase price (minus the PV of any resale value) at the firm's borrowing rate. CEO's car: $65,000 or $1,800 x 36 months at 8% APR quarterly: PV of lease $57,486, so lease, $7,514 cheaper. A first payment later than month 1 (\"not a bad twist\") means the annuity formula gives value one period before the first payment, then discount that back.\n\n**Rates and valuations (5.3).** Higher rates cut NPV: $10M for $3M a year over 4 years is +$0.638M at 5% and -$0.281M at 9%. The **term structure** is the rate as a function of maturity and the **yield curve** is its graph (a snapshot of today). With a different rate per maturity, PV = C1/(1+r1) + C2/(1+r2)^2 + ... and the annuity shortcut does not apply: $500 a year for 3 years at 0.261%, 0.723%, 1.244% is $1,473.34 (the annuity formula at 1.244% would wrongly give $1,463.44). Normal curves slope up; an **inverted** curve (short above long) signals expected rate declines and preceded every recession on the slide chart, with a false alarm. The Fed sets only the overnight federal funds rate; the market sets the rest. Slides 40-44 also show that r2 is today's two-year rate, tied to the one-year rates by no-arbitrage: with r1 = 3% now and known one-year rates of 2% then 1%, (1 + r2)^2 = 1.03 x 1.02 so r2 = 2.4988% and r3 = 1.9967%, an inverted curve. The midterm skipped these pages; treat them as lower priority.\n\n**Risk and real rates (5.3-5.4).** Treasuries are the risk-free benchmark; any other borrower's rate is the risk-free rate plus a risk premium, so the same promise is worth less: $1,000 in 5 years is $970.53 at the Treasury's 0.6% but $783.53 at Smithfield Foods' 5% (Textbook 5.7). Real rate: 1 + r_r = (1 + r)/(1 + i), r_r = (r - i)/(1 + i) ~ r - i (slides only, no recorded worked example). Section 5.4 is titled Risk *and Taxes* and 5.5 is the opportunity cost of capital, but the deck has no slide on taxes or 5.5, so neither was taught.",
+      "concepts": [
+        {
+          "term": "Effective annual rate (EAR)",
+          "definition": "The total interest earned over one year *including* compounding; the true growth of money. Also called effective annual yield (EAY) or annual percentage yield (APY). Rates in Chapters 3 and 4 were all EARs."
+        },
+        {
+          "term": "Periodic rate (r)",
+          "definition": "The rate per payment period (month, quarter, half year). This is the only rate that goes into PV, FV and annuity formulas."
+        },
+        {
+          "term": "Annual percentage rate (APR)",
+          "definition": "A quote of *simple* interest per year: no compounding. Required by Congress for consumer loans; folds fees into one number. Use it only as APR / k. It cannot be used as a discount rate. (Simple interest = interest without the effect of compounding. A 6% APR with continuous compounding gives an EAR of about 6.1837%, the ceiling; mentioned, not tested.)"
+        },
+        {
+          "term": "k (compounding periods per year)",
+          "definition": "12 for monthly, 4 quarterly, 2 semiannual, 365 daily. Also the number you multiply a periodic rate by to state it as an APR (coupon rates and YTMs in Chapter 6)."
+        },
+        {
+          "term": "Equivalent n-period rate",
+          "definition": "(1 + r)^n - 1: turns a rate for one period length into the rate for a period n times as long (n can be a fraction, e.g. 1/12)."
+        },
+        {
+          "term": "Loan payment (C)",
+          "definition": "The constant periodic payment of a fully amortized loan; an annuity whose PV equals the principal."
+        },
+        {
+          "term": "Interest portion",
+          "definition": "r x (balance at the start of the period). Largest at the start of the loan."
+        },
+        {
+          "term": "Full amortization",
+          "definition": "All payments equal and the loan fully repaid by the final payment. Assumed in every class problem."
+        },
+        {
+          "term": "Balloon payment",
+          "definition": "A large lump sum still owed at the end of a loan that is not fully amortized; payments before it are smaller."
+        },
+        {
+          "term": "Outstanding loan balance",
+          "definition": "What you still owe at a date: the PV of the remaining payments, discounted at the loan's periodic rate."
+        },
+        {
+          "term": "Lease vs buy",
+          "definition": "Compare the PV of lease payments (at the firm's borrowing rate) with the purchase price net of the PV of any resale value. Pick the lower cost."
+        },
+        {
+          "term": "Nominal interest rate (r)",
+          "definition": "The rate quoted by banks and used for discounting and compounding; how fast your money grows in dollars. Includes inflation."
+        },
+        {
+          "term": "Inflation rate (i)",
+          "definition": "The growth rate of prices. Note the slide's notation: here i is inflation, not the nominal rate."
+        },
+        {
+          "term": "Real interest rate (r_r)",
+          "definition": "Growth of purchasing power after inflation, what you \"feel\" as a consumer: 1 + r_r = (1 + r)/(1 + i)."
+        },
+        {
+          "term": "Term structure",
+          "definition": "The relationship between the investment term (maturity) and the interest rate."
+        },
+        {
+          "term": "Yield curve",
+          "definition": "A graph of the term structure: rate against years to maturity. A snapshot in time."
+        },
+        {
+          "term": "Normal (increasing) yield curve",
+          "definition": "Longer maturities carry higher rates; low on the left, high on the right."
+        },
+        {
+          "term": "Inverted yield curve",
+          "definition": "Short-term rates above long-term rates. Rare; historically precedes recessions, with some false alarms."
+        },
+        {
+          "term": "Federal funds rate",
+          "definition": "The overnight rate at which banks borrow reserves; the one point on the curve the Fed controls."
+        },
+        {
+          "term": "Risk-free rate",
+          "definition": "The U.S. Treasury rate. Considered risk-free because the U.S. has never defaulted and the market is huge, liquid and regulated; every other rate is higher."
+        },
+        {
+          "term": "Risk premium",
+          "definition": "The extra rate above the risk-free rate a riskier borrower must pay. Higher premium -> higher discount rate -> lower price for the same promised cash flows."
+        },
+        {
+          "term": "No-arbitrage link between one-year rates and r2, r3 (slides 40-44)",
+          "definition": "r_n is today's n-year rate (fixed for n years), NOT next year's one-year rate. Investing $1 for two years at r2 must equal rolling two one-year investments: (1 + r2)^2 = (1 + r1)(1 + next year's one-year rate). Otherwise there is an arbitrage. Increasing curve = rising future rates; inverted = falling."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Equivalent n-period discount rate",
+          "expr": "(1 + r)^n - 1",
+          "meaning": "r is the rate per original period; n is how many original periods fit in the new one (n = 0.5 for six months from an annual rate, n = 1/12 for a month, n = 2 for two years)."
+        },
+        {
+          "name": "Periodic rate from an EAR",
+          "expr": "r = (1 + EAR)^(1/k) - 1",
+          "meaning": "Same thing in the professor's words: solve (1 + r)^k = 1 + EAR. k = payments per year."
+        },
+        {
+          "name": "Periodic rate from an APR",
+          "expr": "r = APR / k",
+          "meaning": "\"This is the only way to correctly use APR\" (slide 12). k is the compounding frequency stated in the quote."
+        },
+        {
+          "name": "APR to EAR",
+          "expr": "1 + EAR = (1 + APR/k)^k",
+          "meaning": "The one he said to put on the formula sheet. EAR rises with k."
+        },
+        {
+          "name": "EAR to APR (book 5-6)",
+          "expr": "APR = k x [(1 + EAR)^(1/k) - 1]",
+          "meaning": "Find the periodic rate, then multiply by k. Same step as stating a bond's YTM: periodic y x k."
+        },
+        {
+          "name": "Two-step conversion",
+          "expr": "r_new = (1 + APR/k1)^(k1/k2) - 1",
+          "meaning": "Quote compounds k1 times a year, cash flows arrive k2 times a year. Equivalent to APR -> EAR -> periodic. Lease example: k1 = 4, k2 = 12."
+        },
+        {
+          "name": "FV of an annuity solved for C",
+          "expr": "C = FV / { (1/r) x [(1 + r)^N - 1] }",
+          "meaning": "Savings-goal problems. r and N in the same period as the deposits."
+        },
+        {
+          "name": "Loan payment (annuity solved for C)",
+          "expr": "C = P / { (1/r) x [1 - 1/(1 + r)^N] }",
+          "meaning": "P principal, r periodic loan rate (APR/k), N number of payments. First payment one period after the loan."
+        },
+        {
+          "name": "Outstanding balance after t payments",
+          "expr": "Balance_t = C x (1/r) x [1 - 1/(1 + r)^(N - t)]",
+          "meaning": "PV of the N - t payments left, at the loan rate. Use the count of *remaining* payments."
+        },
+        {
+          "name": "Interest paid between two dates",
+          "expr": "Interest = (number of payments x C) - Principal",
+          "meaning": "Everything paid that did not reduce the balance was interest."
+        },
+        {
+          "name": "Deferred-start annuity",
+          "expr": "PV_0 = [C x (1/r) x (1 - 1/(1+r)^N)] / (1 + r)^(m - 1)",
+          "meaning": "First payment at period m instead of 1: the annuity formula gives value at period m - 1; discount that back m - 1 periods."
+        },
+        {
+          "name": "PV with a term structure",
+          "expr": "PV = C1/(1 + r1) + C2/(1 + r2)^2 + ... + CN/(1 + rN)^N",
+          "meaning": "r_n is today's rate for an n-year investment. A different rate per cash flow, so no annuity shortcut."
+        },
+        {
+          "name": "Risky discount rate",
+          "expr": "r = r_f + risk premium",
+          "meaning": "r_f is the Treasury (risk-free) rate for that maturity."
+        },
+        {
+          "name": "Real rate (exact)",
+          "expr": "1 + r_r = (1 + r) / (1 + i)",
+          "meaning": "Growth of money over growth of prices. r nominal, i inflation, r_r real (slide 24 notation)."
+        },
+        {
+          "name": "Real rate (solved, and the approximation)",
+          "expr": "r_r = (r - i)/(1 + i)  ~  r - i",
+          "meaning": "The approximation is fine for small rates; with five close options use the exact form."
+        },
+        {
+          "name": "Multi-year rate from one-year rates (slides 43-44)",
+          "expr": "(1 + r_n)^n = (1 + r1)(1 + r1,2)...(1 + r1,n)",
+          "meaning": "Today's n-year rate from today's one-year rate and the known future one-year rates. Example: 1.03 x 1.02 = (1 + r2)^2 gives r2 = 2.4988%."
+        },
+        {
+          "name": "Rates up, NPV down",
+          "expr": "NPV(r) falls as r rises",
+          "meaning": "Slides 26-27: -10 + 3 x annuity(4 yrs) is +0.638 at 5% and -0.281 at 9% ($M)."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "stepper",
+          "id": "ch05-ear-apr-stepper-convert",
+          "title": "Any quote to the rate your formula needs",
+          "frames": [
+            {
+              "title": "1. Name the cash-flow period",
+              "text": "Look at the payments, not the rate. Monthly payments need a monthly r and N in months.",
+              "math": "payments monthly -> k_pay = 12"
+            },
+            {
+              "title": "2. Read the quote",
+              "text": "EAR? Root it down. APR? Divide by its own compounding k. If the APR's k equals the payment k, you are done.",
+              "math": "6.75% APR monthly -> r = 0.0675/12 = 0.5625%"
+            },
+            {
+              "title": "3. Mismatch: go through the EAR",
+              "text": "When the APR compounds on a different schedule than the payments, compound it to an EAR first.",
+              "math": "8% APR quarterly: (1.02)^4 = 1.082432"
+            },
+            {
+              "title": "4. Root down to the payment period",
+              "text": "Solve (1 + r)^12 = 1.082432 for the monthly rate.",
+              "math": "r = 1.082432^(1/12) - 1 = 0.66227%"
+            },
+            {
+              "title": "5. Count N in the same period",
+              "text": "36 months, not 3 years. 120 months, not 10. Then plug into the annuity formula.",
+              "math": "PV = 1800/r x (1 - 1/(1+r)^36) = $57,486"
+            }
+          ]
+        },
+        {
+          "type": "slider",
+          "id": "ch05-ear-apr-slider-ear",
+          "title": "How the EAR grows with compounding frequency",
+          "formula": "((1 + APR/100/k)^k - 1) * 100",
+          "vars": [
+            {
+              "name": "APR",
+              "label": "Quoted APR",
+              "min": 1,
+              "max": 24,
+              "step": 0.25,
+              "default": 6,
+              "unit": "%"
+            },
+            {
+              "name": "k",
+              "label": "Compounding periods per year (k)",
+              "min": 1,
+              "max": 365,
+              "step": 1,
+              "default": 12
+            }
+          ],
+          "output": {
+            "label": "EAR",
+            "format": "number",
+            "decimals": 4,
+            "unit": "%"
+          },
+          "plot": {
+            "x": "k",
+            "range": [
+              1,
+              52
+            ],
+            "points": 52,
+            "yLabel": "EAR (%)"
+          },
+          "caption": "Default reproduces the slide: 6% APR monthly = 6.1678% EAR. Drag k: the curve rises fast from k = 1 to 12 and then flattens toward the continuous value (6.1837% at 6%)."
+        },
+        {
+          "type": "chart",
+          "id": "ch05-loans-chart-split",
+          "kind": "bar",
+          "title": "$30,000 car loan at 6.75% APR, $590.50 a month: where each year's payments go",
+          "data": [
+            {
+              "year": "Year 1",
+              "Interest": 1865.45,
+              "Principal": 5220.6
+            },
+            {
+              "year": "Year 2",
+              "Interest": 1501.95,
+              "Principal": 5584.09
+            },
+            {
+              "year": "Year 3",
+              "Interest": 1113.14,
+              "Principal": 5972.9
+            },
+            {
+              "year": "Year 4",
+              "Interest": 697.26,
+              "Principal": 6388.78
+            },
+            {
+              "year": "Year 5",
+              "Interest": 252.42,
+              "Principal": 6833.62
+            }
+          ],
+          "x": "year",
+          "y": [
+            "Interest",
+            "Principal"
+          ],
+          "xLabel": "Year of the loan",
+          "yLabel": "Dollars paid that year",
+          "caption": "Every year you pay the same 12 x $590.50 = $7,086.05. Interest falls each year because it is charged on a shrinking balance, so the principal share rises. Computed from the slide's car loan."
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Saving $100,000 in 10 years at a 6% EAR (Oct 14, textbook Example 5.1)",
+          "prompt": "Your bank pays interest monthly, quoted as a 6% EAR. With nothing saved today, how much must you deposit at the end of each month to have $100,000 in 10 years?",
+          "steps": [
+            {
+              "title": "Recognize the problem",
+              "text": "Equal monthly deposits, a target in the future: future value of an annuity, solved for C.",
+              "math": "FV = C x (1/r) x [(1 + r)^N - 1]"
+            },
+            {
+              "title": "Monthly rate from the EAR",
+              "text": "Solve (1 + r)^12 = 1.06.",
+              "math": "r = 1.06^(1/12) - 1 = 0.4868%"
+            },
+            {
+              "title": "Count N in months",
+              "text": "10 years x 12.",
+              "math": "N = 120"
+            },
+            {
+              "title": "Solve for C",
+              "text": "Move the bracket to the other side.",
+              "math": "C = 100,000 / [(1/0.004868) x (1.004868^120 - 1)] = $615.49"
+            }
+          ],
+          "answer": "About **$615.49 a month** (the slide shows $615.47 because it rounds r to 0.4868% first). Using 6%/12 = 0.5% instead gives $610.21: close, but wrong, and a likely distractor. Sanity check: 120 x $615 is only about $73,900 of deposits; compounding supplies the rest."
+        },
+        {
+          "title": "How much do you owe, and how much interest did you pay? (Oct 14, Textbook Example 5.3)",
+          "prompt": "Two years ago your firm took out a 30-year amortizing loan on a small office building at 4.80% APR, with monthly payments of $2,623.33. How much do you owe today? How much interest did the firm pay in the past year?",
+          "steps": [
+            {
+              "title": "Rate and remaining payments",
+              "text": "4.8%/12 = 0.4% a month. After 24 payments, 360 - 24 = 336 remain.",
+              "math": "r = 0.004, N_left = 336"
+            },
+            {
+              "title": "Balance today",
+              "text": "PV of the remaining payments.",
+              "math": "2,623.33 x (1/0.004) x [1 - 1/1.004^336] = $484,332"
+            },
+            {
+              "title": "Balance one year ago",
+              "text": "348 payments remained then.",
+              "math": "2,623.33 x (1/0.004) x [1 - 1/1.004^348] = $492,354"
+            },
+            {
+              "title": "Principal repaid in year 2",
+              "text": "Difference of the two balances.",
+              "math": "$492,354 - $484,332 = $8,022"
+            },
+            {
+              "title": "Interest in year 2",
+              "text": "Total paid minus principal.",
+              "math": "12 x 2,623.33 = $31,480;  $31,480 - $8,022 = $23,458"
+            }
+          ],
+          "answer": "You owe **$484,332** today; of the $31,480 paid last year, **$23,458** was interest and only $8,022 principal."
+        },
+        {
+          "title": "Lease or buy the CEO's car (Oct 14, Alternative Example 5.2)",
+          "prompt": "Buy a car for $65,000 or lease it for $1,800 a month for 36 months; it is worth $0 after 3 years. The firm borrows at 8% APR with quarterly compounding. Which is cheaper?",
+          "steps": [
+            {
+              "title": "APR to the quarterly rate",
+              "text": "Quarterly compounding: divide by 4.",
+              "math": "8% / 4 = 2% a quarter"
+            },
+            {
+              "title": "Quarterly to EAR",
+              "text": "Compound four quarters.",
+              "math": "1.02^4 = 1.082432 (EAR 8.2432%)"
+            },
+            {
+              "title": "EAR to monthly",
+              "text": "Solve (1 + r)^12 = 1.082432.",
+              "math": "r = 1.082432^(1/12) - 1 = 0.66227%"
+            },
+            {
+              "title": "PV of the lease",
+              "text": "36-month annuity, no resale cash flow because the car is worth $0.",
+              "math": "1,800 x (1/0.0066227) x [1 - 1/(1+0.0066227)^36] = $57,486"
+            },
+            {
+              "title": "Compare",
+              "text": "Lower PV of cost wins.",
+              "math": "$57,486 < $65,000"
+            }
+          ],
+          "answer": "**Lease.** Its PV is $57,486, $7,514 below the purchase price."
+        },
+        {
+          "title": "A three-year annuity on the yield curve (slides 31-32)",
+          "prompt": "Find the PV of a risk-free $500 a year for 3 years when the 1-, 2- and 3-year Treasury rates are 0.261%, 0.723% and 1.244%.",
+          "steps": [
+            {
+              "title": "Discount year 1",
+              "text": "One year at r1.",
+              "math": "500/1.00261 = $498.70"
+            },
+            {
+              "title": "Discount year 2",
+              "text": "Two years at r2 (the 2-year rate, not next year's 1-year rate).",
+              "math": "500/1.00723^2 = $492.85"
+            },
+            {
+              "title": "Discount year 3",
+              "text": "Three years at r3.",
+              "math": "500/1.01244^3 = $481.79"
+            },
+            {
+              "title": "Add",
+              "text": "Sum the three PVs.",
+              "math": "PV = $1,473.34"
+            }
+          ],
+          "answer": "**$1,473.34.** Using the annuity formula at the 3-year rate for all three payments would give $1,463.44, which is wrong because it discounts the early payments too heavily."
+        }
+      ],
+      "pitfalls": [
+        "Plugging the APR straight into a formula. \"You cannot use APR as a discount rate.\" Divide by k first.",
+        "Dividing an **EAR** by 12. 6% EAR is 0.4868% a month, not 0.5%. Only an APR gets divided; an EAR gets rooted.",
+        "Decimal slips and N in years: 0.5% is 0.005, not 0.05; monthly payments over 10 years mean N = 120, not 10.",
+        "Assuming the APR's compounding matches the payments. 8% APR *quarterly* with *monthly* lease payments needs two steps; 8%/12 is wrong.",
+        "Thinking EAR < APR. For any k > 1 the EAR is larger; the gap widens with k but levels off.",
+        "Using the number of payments already made instead of the number *remaining* in a balance (336, not 24). Balance = PV of what is left, never 'a third of the term, so a third paid off'.",
+        "Reporting principal when asked for interest (or the reverse): interest paid in a year = 12 C minus the fall in the balance.",
+        "Forgetting a resale value in lease vs buy (its PV reduces the cost of buying), or mis-timing a deferred first payment (annuity value sits one period *before* the first payment).",
+        "Using the annuity formula when each year has its own rate. Discount each cash flow at its own r_n.",
+        "Reading r2 as 'next year's one-year rate'. It is today's two-year rate. Also: the Fed sets only the overnight rate, not mortgage rates; an inverted curve is a warning, not a sure recession forecast.",
+        "Notation trap on real rates: i is *inflation* and r is nominal. Real = (r - i)/(1 + i), not (r - i); and a riskier issuer means a higher rate and a *lower* price."
+      ],
+      "quotes": [
+        {
+          "date": "2026-10-14",
+          "quote": "Practically speaking, if you ever see APR on one of your questions, immediately divide it by the number of periods in a year.",
+          "why": "His operating rule for every APR on the exam."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "So here, to be very clear, you cannot use APR as a discount rate.",
+          "why": "Slide 12 puts \"cannot\" in red. Expect a distractor built from the raw APR."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "So anyways, I would put that on your formula sheet.",
+          "why": "Said of 1 + EAR = (1 + APR/k)^k."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "And so that's a very valid type of a question that we could have on the exam.",
+          "why": "Said of the $100,000 savings problem with a 6% EAR and monthly deposits."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "Make sure you have your right decimal points and that you use 120, not 10.",
+          "why": "The two mistakes he expects: decimals and N in years."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "See, now this is about as tricky as you can get because, oh, 8% divided by quarterly, that's four, is 2%.",
+          "why": "The lease problem: quarterly quote, monthly payments. His stated ceiling for APR difficulty."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "We need to make sure that we're really good at this because it's so basic to ask how much do I owe, how much do I owe, how much interest I pay.",
+          "why": "Balance and interest-paid questions are fair game."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "The remaining balance on the loan is the present value of the remaining payments.",
+          "why": "The key concept of the loan-balance slide (underlined in blue)."
+        },
+        {
+          "date": "2026-10-19",
+          "quote": "I do have this yellow box, which is not going to be on your exam, but if you do want to read more about it, there's a link there and you can get into it.",
+          "why": "Explicit exclusion: the explanation of why inversions predict recessions."
+        },
+        {
+          "date": "2026-10-19",
+          "quote": "But because as interest rates rise, valuations fall, all other things being equal.",
+          "why": "The direction every rate question turns on."
+        }
+      ],
+      "checks": [
+        {
+          "type": "mcq",
+          "id": "ch05-ear-apr-check-quarterly",
+          "q": "An account quotes a 7% EAR and credits interest quarterly. Which quarterly rate belongs in your formulas?",
+          "options": [
+            "1.706%",
+            "1.750%",
+            "0.565%",
+            "2.281%",
+            "7.186%"
+          ],
+          "answer": 0,
+          "why": "Solve (1 + r)^4 = 1.07: r = 1.07^0.25 - 1 = 1.706%. 1.750% divides an EAR by 4 (only APRs get divided); 0.565% is the monthly rate; 2.281% uses the wrong root; 7.186% compounds 1.75% back up."
+        },
+        {
+          "type": "mcq",
+          "id": "ch05-ear-apr-check-setup",
+          "q": "You will deposit a fixed amount at the end of every month for 10 years into an account quoted at a 6% EAR. Which inputs go into the FV-of-annuity formula?",
+          "options": [
+            "N = 120, r = 0.5%",
+            "N = 10, r = 6%",
+            "N = 120, r = 0.4868%",
+            "N = 120, r = 6%",
+            "N = 10, r = 0.4868%"
+          ],
+          "answer": 2,
+          "why": "Monthly deposits: N counts months (120) and r is the monthly rate from the EAR, (1.06)^(1/12) - 1 = 0.4868%. 0.5% would be right only for a 6% APR compounded monthly."
+        },
+        {
+          "type": "mcq",
+          "id": "ch05-loans-check-car",
+          "q": "A $30,000 car loan has 60 equal monthly payments at 6.75% APR (monthly compounding). What is the payment, to the closest option?",
+          "options": [
+            "$500.00",
+            "$6,101.63",
+            "$168.75",
+            "$590.50",
+            "$7,267.81"
+          ],
+          "answer": 3,
+          "why": "r = 0.0675/12 = 0.5625%, N = 60: C = $590.50. $500.00 ignores interest (30,000/60); $6,101.63 uses N = 5 with a monthly rate; $7,267.81 is an annual payment; $168.75 is only the first month's interest."
+        },
+        {
+          "type": "mcq",
+          "id": "ch05-rates-check-term-pv",
+          "q": "Risk-free $500 at the end of years 1, 2, 3 with Treasury rates 0.261%, 0.723%, 1.244% (1-, 2-, 3-year). What is the PV?",
+          "options": [
+            "$1,463.44",
+            "$1,492.20",
+            "$1,500.00",
+            "$1,445.38",
+            "$1,473.34"
+          ],
+          "answer": 4,
+          "why": "Discount each payment at its own rate: $498.70 + $492.85 + $481.79 = $1,473.34. $1,463.44 and $1,492.20 force one rate into the annuity formula; $1,500 ignores discounting."
+        },
+        {
+          "type": "mcq",
+          "q": "The current one-year rate is 3% and it is known that the one-year rate will be 2% next year. What is today's two-year rate r2 (slides 43-44 method), to the closest option?",
+          "options": [
+            "2.000%",
+            "2.499%",
+            "3.000%",
+            "5.060%",
+            "5.000%"
+          ],
+          "answer": 1,
+          "why": "Rolling two one-year investments gives 1.03 x 1.02 = 1.0506 = (1 + r2)^2, so r2 = 1.0506^0.5 - 1 = 2.4988%. 5.060% forgets the square root (it is the two-year total growth); 5.000% adds the one-year rates; 2.000% and 3.000% use only one of the two years.",
+          "id": "ch05-check-r2"
+        },
+        {
+          "type": "mcq",
+          "id": "ch05-loans-check-balance-concept",
+          "q": "Halfway through a fully amortized 30-year mortgage, how do you find the amount still owed?",
+          "options": [
+            "Half of the original principal, since half the term has passed",
+            "Original principal minus the sum of all payments made so far",
+            "PV of the remaining payments, discounted at the loan's periodic rate",
+            "Future value of the payments made so far, at the loan's rate",
+            "Sum of the remaining payments, with no discounting at all"
+          ],
+          "answer": 2,
+          "why": "Balance = PV of remaining payments at the loan rate. Straight-line halves and \"principal minus payments\" ignore that early payments are mostly interest; undiscounted sums ignore the time value of money."
+        }
+      ]
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "ch05-q1",
+      "sectionIds": [
+        "ch05-interest-rates"
+      ],
+      "difficulty": 3,
+      "title": "Boat loan quoted as an EAR, paid monthly (mismatched-period trap)",
+      "setup": "A credit union lends you $24,000 for a boat. You repay it with 60 equal monthly payments, the first one month from today. The credit union quotes the loan's rate as a **7.2% effective annual rate (EAR)**. Compute, then pick the closest option.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the monthly payment?  (A) $477.50  (B) $490.40  (C) $474.92  (D) $4,884.00  (E) $5,884.76",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "The same loan must also be disclosed as an APR with monthly compounding. What APR is that?  (A) 7.200%  (B) 6.973%  (C) 7.442%  (D) 0.581%  (E) 6.000%",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "The payments are monthly but the quote is an annual **EAR**, so root it down (do not divide by 12): r = 1.072^(1/12) - 1 = 0.5811%. N = 60 months. C = 24,000 / [(1/0.005811) x (1 - 1/(1+0.005811)^60)] = **$474.92**. Traps: 7.2%/12 = 0.6% treats the EAR as an APR and gives $477.50; an annual payment at 7.2% over 5 years is $5,884.76 (divided by 12, $490.40); using the monthly rate with N = 5 gives $4,884.00. **Answer: (C)**",
+        "APR = k x periodic rate = 12 x 0.5811% = **6.973%**. It is below the 7.2% EAR, as it must be for k > 1. 7.200% confuses the two quotes; 7.442% runs the conversion the wrong way (treats 7.2% as an APR and finds its EAR); 0.581% is the monthly rate itself. **Answer: (B)**"
+      ],
+      "rubric": [
+        "(a) Recognizes the loan as an annuity with PV = $24,000 and solves for C.",
+        "(a) Converts the EAR to a monthly rate with (1.072)^(1/12) - 1, not 7.2%/12.",
+        "(a) Uses N = 60 months.",
+        "(b) Multiplies the monthly rate by k = 12 to state the APR."
+      ]
+    },
+    {
+      "id": "ch05-q2",
+      "sectionIds": [
+        "ch05-interest-rates"
+      ],
+      "title": "Mortgage: payment, then payoff, then cash from the sale (the 5-15 pattern)",
+      "difficulty": 4,
+      "setup": "You took out a **$400,000** mortgage: 30 years, monthly payments, **6% APR**. The loan is exactly **12.5 years old** and you have just made that month's payment. You are selling the house for **$650,000** cash.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "What is the monthly payment (closest)?\n\n(A) $1,111 (B) $2,000 (C) $2,398 (D) $2,422 (E) $3,375",
+          "points": 1
+        },
+        {
+          "label": "b",
+          "prompt": "How much cash do you keep after paying off the mortgage (closest)?\n\n(A) $338,644 (B) $397,349 (C) $250,000 (D) $146,378 (E) $88,644",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Monthly rate 0.06/12 = 0.5%, N = 360. C = 400,000 x 0.005 / (1 - 1.005^-360) = **$2,398.20**. Answer **(C)**. $1,111 is 400,000/360 (principal only); $2,000 is the interest-only payment; $2,422 uses the annual-rate formula (6%, 30 years) divided by 12; $3,375 uses a 15-year term.",
+        "12.5 years = 150 payments made, so 210 remain. Balance = PV of those 210 payments at 0.5%: 2,398.20 x (1 - 1.005^-210)/0.005 = $311,356.43. Cash = 650,000 - 311,356.43 = **$338,643.57**. Answer **(A)**. $397,349 uses 150 remaining payments (the number already made); $250,000 ignores the loan and keeps the equity over the original amount; $146,378 adds up the 210 payments undiscounted; $88,644 is the principal repaid so far."
+      ],
+      "rubric": [
+        "Monthly rate and N = 360 for the payment",
+        "Remaining payments = 360 - 150 = 210",
+        "Balance is the PV of remaining payments at the loan rate",
+        "Subtracts the balance from the sale price",
+        "Picks C and A"
+      ]
+    },
+    {
+      "id": "ch05-q3",
+      "sectionIds": [
+        "ch05-interest-rates"
+      ],
+      "difficulty": 5,
+      "title": "Lease or buy a delivery van with a resale value (setting not worked in class)",
+      "setup": "A florist can buy a delivery van for $60,000 today and sell it for $9,000 at the end of 3 years, or lease the same van for $1,650 a month for 36 months (first payment in one month) and return it. The florist borrows at **9% APR with semiannual compounding**. Compute, then pick the closest option.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What monthly discount rate should you use?  (A) 0.7500%  (B) 4.5000%  (C) 0.7363%  (D) 0.7207%  (E) 9.2025%",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "Which option is cheaper in present-value terms, and by about how much?  (A) Buy, by about $1,012  (B) Lease, by about $7,988  (C) Lease, by about $1,202  (D) Lease, by about $1,077  (E) Buy, by about $1,077",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "The quote compounds semiannually but the lease payments are monthly: two steps. 9%/2 = 4.5% per six months. A month is 1/6 of a six-month period, so r = 1.045^(1/6) - 1 = **0.7363%** (same as finding the EAR 1.045^2 = 1.092025 and taking its 12th root). 0.75% is 9%/12, which ignores the semiannual compounding; 0.7207% treats 9% as an EAR; 9.2025% is the EAR itself. **Answer: (C)**",
+        "Lease: PV = 1,650 x (1/0.007363) x (1 - 1/(1+0.007363)^36) = $52,012. Buy: you pay $60,000 now but get $9,000 back at month 36; its PV is 9,000/1.045^6 = $6,911, so the net cost is $53,089. Lease is cheaper by $53,089 - $52,012 = **$1,077**. Traps: ignoring the resale value overstates the lease's edge ($7,988); using 9%/12 gives $1,202; subtracting the $9,000 without discounting it flips the answer to buying. **Answer: (D)**"
+      ],
+      "rubric": [
+        "(a) Converts 9% APR semiannual to a monthly rate through 4.5% per half year, not 9%/12.",
+        "(b) Values the lease as a 36-month annuity at the monthly rate.",
+        "(b) Subtracts the PV of the $9,000 resale (discounted 3 years) from the $60,000 purchase price.",
+        "(b) Compares PV costs and picks the lower one."
+      ]
+    },
+    {
+      "id": "ch05-q4",
+      "sectionIds": [
+        "ch05-interest-rates"
+      ],
+      "difficulty": 3,
+      "title": "Pricing a payment stream off the yield curve, then adding risk (slide 31-32 method)",
+      "setup": "Today's Treasury yield curve (EARs) is: 1-year 3.0%, 2-year 3.4%, 3-year 3.8%. A contract pays $5,000 at the end of each of the next three years. Compute, then pick the closest option.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "If the U.S. Treasury guarantees the payments, what is the contract worth today?  (A) $13,928  (B) $14,002  (C) $14,143  (D) $15,000  (E) $14,035",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "If instead a mid-sized company promises the same payments and lenders demand a 2.0% risk premium over the Treasury rate at every maturity, what is it worth today?  (A) $13,485  (B) $14,419  (C) $13,415  (D) $14,002  (E) $13,722",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Discount each cash flow at the rate for its own maturity: 5,000/1.030 + 5,000/1.034^2 + 5,000/1.038^3 = $4,854.37 + $4,676.59 + $4,470.72 = **$14,002**. The annuity formula needs one rate, so it does not apply here; forcing 3.0%, 3.4% or 3.8% into it gives $14,143, $14,035 or $13,928. **Answer: (B)**",
+        "Risky rate = risk-free + premium at each maturity: 5.0%, 5.4%, 5.8%. PV = 5,000/1.050 + 5,000/1.054^2 + 5,000/1.058^3 = **$13,485**, about $517 less than the Treasury version: same promise, riskier issuer, lower price. $13,415 uses the 3-year risky rate for all three; $14,419 discounts at the premium alone. **Answer: (A)**"
+      ],
+      "rubric": [
+        "(a) Uses a different rate for each year's cash flow (no annuity formula).",
+        "(a) Raises each rate to the power of its own maturity.",
+        "(b) Adds the premium to each maturity's risk-free rate.",
+        "(b) Recognizes the risky stream must be worth less."
+      ]
+    },
+    {
+      "id": "ch05-q5",
+      "sectionIds": [
+        "ch05-interest-rates"
+      ],
+      "title": "Monthly compounding, semiannual payments (the 5-7 pattern)",
+      "difficulty": 3,
+      "setup": "A bank quotes **12% APR, compounded monthly**. A contract pays **$250 every six months for four years**, the first payment six months from today.",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "What discount rate per six months is equivalent to the quote (closest)?\n\n(A) 6.00% (B) 6.15% (C) 12.68% (D) 1.00% (E) 6.34%",
+          "points": 1
+        },
+        {
+          "label": "b",
+          "prompt": "What is the present value of the payments (closest)?\n\n(A) $1,913 (B) $1,213 (C) $2,000 (D) $1,543 (E) $1,497",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "The monthly rate is 1%. Compound it for six months: 1.01^6 - 1 = **6.15%**, about 6.15%. (Equivalently EAR = 1.01^12 - 1 = 12.68%, then 1.1268^(1/2) - 1.) Answer **(B)**. 6.00% is APR/2; 12.68% is the EAR; 1.00% is the monthly rate; 6.34% is the EAR halved.",
+        "N = 8 semiannual periods. PV = 250 x (1 - 1.06152^-8)/0.06152 = **$1,543.15**. Answer **(D)**. $1,913 treats 1% as the rate for the 8 periods; $1,213 uses the EAR for six-month periods; $2,000 is the undiscounted sum; $1,497 treats the payments as $500 a year at the EAR."
+      ],
+      "rubric": [
+        "Does not halve the APR",
+        "Converts the monthly rate to a six-month rate",
+        "N = 8 with the semiannual rate",
+        "Picks B and D"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "What goes into a PV/FV/annuity formula as r?",
+      "back": "The rate per period of the cash flows (monthly payments -> monthly r), with N counted in the same periods."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "EAR vs APR; and the two conversions?",
+      "back": "EAR: true annual growth. APR: simple quote, only APR/k is usable. 1 + EAR = (1 + APR/k)^k; periodic r from an EAR = (1 + EAR)^(1/k) - 1."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "8% APR quarterly, monthly payments: monthly r?",
+      "back": "1.02^4 = 1.082432, then 1.082432^(1/12) - 1 = 0.66227%. (Not 8%/12.)"
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "Loan payment and outstanding balance formulas?",
+      "back": "C = P / {(1/r)[1 - 1/(1+r)^N]}. Balance = C x (1/r)[1 - 1/(1+r)^(remaining N)]: PV of the remaining payments at the loan rate."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "Interest paid in a year on a loan?",
+      "back": "12 x C minus (balance at start of year - balance at end of year). Early payments are mostly interest because interest = r x balance."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "Lease vs buy rule?",
+      "back": "Compare PV of lease payments with price minus PV of resale, at the firm's borrowing rate, after converting the quote to a monthly rate."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "How do you discount with a yield curve?",
+      "back": "Each cash flow at its own rate: C1/(1+r1) + C2/(1+r2)^2 + ... No annuity formula. Normal curve slopes up; inverted = short above long, a recession warning."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "front": "Risky discount rate; real rate?",
+      "back": "r = r_f + risk premium (riskier -> lower price). 1 + r_r = (1 + r)/(1 + i), r_r ~ r - i."
+    }
+  ],
+  "selfCheck": [
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can turn any EAR or APR into the periodic rate that matches the payment period, including the two-step case (APR -> EAR -> periodic)."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can solve a savings-goal problem for the deposit C with the FV-of-annuity formula."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can compute a loan payment, an outstanding balance (PV of remaining payments) and a year's interest and principal."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can decide lease vs buy, including a resale value and a deferred first payment."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can discount cash flows with a different rate per maturity and explain normal vs inverted curves, the Fed's role and the risk premium."
+    },
+    {
+      "sectionId": "ch05-interest-rates",
+      "item": "I can compute a real rate and know that r2 is today's two-year rate, not next year's one-year rate."
+    }
+  ],
+  "notesSheet": [
+    {
+      "heading": "Ch 5: get r per payment period",
+      "lines": [
+        "Periodic from EAR: r = (1+EAR)^(1/k) - 1   [6% EAR -> 0.4868%/mo, NOT 0.5%]",
+        "Periodic from APR: r = APR/k   (APR never goes in a formula raw)",
+        "1 + EAR = (1 + APR/k)^k ;  APR = k[(1+EAR)^(1/k) - 1]",
+        "Equiv n-period rate = (1+r)^n - 1  (n = 1/2, 1/12, 2 ...)",
+        "Mismatch (8% APR qtrly, monthly pmts): 1.02^4 = 1.082432 -> ^(1/12) - 1 = 0.66227%",
+        "12% APR monthly, semiannual pmts: 1.01^6 - 1 = 6.15% (NOT 6%)",
+        "6% APR: annual 6, semi 6.09, mo 6.1678, daily 6.1831, cont 6.1837",
+        "FV annuity -> C = FV / {(1/r)[(1+r)^N - 1]}   ($100k/10y/6% EAR -> $615.49)"
+      ]
+    },
+    {
+      "heading": "Ch 5: loans and lease vs buy",
+      "lines": [
+        "C = P / {(1/r)[1 - 1/(1+r)^N]}   ($30k, 60 mo, 6.75% APR -> $590.50)",
+        "Balance = PV of REMAINING pmts at loan r (N - t left, first one period away)",
+        "Interest in a year = 12C - (Bal start - Bal end)",
+        "Office: 2623.33, 0.4%: 336 left 484,332; 348 left 492,354; P 8,022; I 23,458",
+        "Lease vs buy: PV(lease pmts) vs price - PV(resale), firm borrowing rate",
+        "First pmt at month m: annuity value at m-1, then / (1+r)^(m-1)",
+        "Sale cash = price - balance (balance from REMAINING payments)"
+      ]
+    },
+    {
+      "heading": "Ch 5: yield curve, risk, real",
+      "lines": [
+        "PV = C1/(1+r1) + C2/(1+r2)^2 + ...  (different r per yr: NO annuity formula)",
+        "r2 = today's 2-yr rate: (1+r2)^2 = (1+r1)(1+next 1-yr); 3%,2% -> 2.4988%",
+        "Normal curve up; inverted (short > long) preceded recessions, false alarms",
+        "Fed sets only overnight fed funds rate; market sets the rest",
+        "r = r_f + risk premium; riskier -> lower price ($1,000/5y: 970.53 vs 783.53)",
+        "Rates up -> NPV down ($10M, $3M x 4y: +0.638 at 5%, -0.281 at 9%)",
+        "Real: 1 + r_r = (1+r)/(1+i)  [i = INFLATION]; r_r ~ r - i"
+      ]
+    }
+  ]
+}
