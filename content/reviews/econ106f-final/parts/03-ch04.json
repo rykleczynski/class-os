@@ -1,0 +1,884 @@
+{
+  "sections": [
+    {
+      "id": "ch04-time-value",
+      "title": "Chapter 4: The time value of money",
+      "lectures": [
+        "2026-10-07",
+        "2026-10-12",
+        "2026-10-14"
+      ],
+      "weight": "high",
+      "weightWhy": "Chapter 4 is the backbone of a cumulative final. The midterm questions came 'mostly from Chapters 4, 5, 6' (Oct 21 and 26), and the same annuity, perpetuity and discounting moves price bonds (Ch 6), value capital budgeting cash flows (Ch 8) and give the terminal value in Ch 9. The final is 'All lectures, All chapters' and he tests 'application of the formulas that are on your page' (Sep 28), so with two sheets of paper this is the chapter whose formulas must be on the page. No source says how many final questions come from Ch 4; the weight is judged from how much later material depends on it. Final exam notes (Dec 1): 35-40 MC questions in 2 hours, and roughly 60-70%+ come from material after the midterm, so Chapters 2-6 share only about 12-15 questions.",
+      "summary": "**The time value of money** is the one idea under the whole final: a dollar today and a dollar later are different goods, so cash flows at different dates cannot be added or compared until they are moved to the same date. Chapters 5 and 6 (rates, bonds), 8 (capital budgeting) and 9 (stock valuation) all reuse the moves in this chapter. On Oct 12 he counted four formulas (two present value, two future value) and said they are really one move, taking cash forward or backward in time.\n\n**Draw a timeline first.** Oct 7: you get no points for the drawing, but it fixes how many periods each flow is discounted and forces the **signs** (money leaving you, such as lending or paying a price, is negative). Date 0 is today and is not discounted; date n is the **end** of period n. Periods can be years, months or quarters, but **r must be the rate for that same period** and N the number of those periods. He also warned that he will state the timing in the question (\"the first payment starts one year from today\", or \"nothing until year 10 and 11\"), so read the timing words.\n\n**Three rules of time travel** (Table 4.1): (1) only values at the same point in time can be compared or combined; (2) to move a cash flow **forward**, compound: FV = C(1 + r)^n; (3) to move **backward**, discount: PV = C / (1 + r)^n. Rule 3 is rule 2 divided by (1 + r)^n. Any common date gives the same decision, so pick the date that makes the arithmetic shortest (usually today).\n\n**Compounding is interest on interest.** $1,000 at 10% becomes $1,100, then $1,210; the extra $10 is 10% of year one's $100 of interest. Over 40 years $1,000 once grows to about $45,259 and $1,000 every year to about $442,593. He called the stacked-bar chart (principal, simple interest, interest on interest) the most important graph you will see at UCLA, and said time, not genius, is what is powerful (two investors: saving ages 21 to 30 and then stopping ends with almost twice as much as saving from 30 onward).\n\n**A stream of cash flows** is valued by discounting each flow by its own n and adding: PV = sum of C_n / (1 + r)^n. NPV is the same sum with the cost entered as a negative C0. A loan equals the PV of its promised payments at the lender's rate (the uncle's loan: $24,890.66 for $29,000 of repayments at 6%), and the lender is indifferent between lending and banking the money.\n\n**Constant streams get a shortcut.** A **perpetuity** (same C forever, first payment one period away) is worth C / r. An **annuity** (same C for N periods) is worth (C / r)(1 - 1/(1 + r)^N); the slides derive it from a $100 deposit at 5% that pays $5 a year for 20 years and returns the $100, so the annuity is $62.31 and N going to infinity gives back C / r. Compounding the annuity PV N periods gives the **future value of an annuity**, C((1 + r)^N - 1)/r, the formula he said he would put on a sheet. A **growing perpetuity** is C / (r - g); a **growing annuity** (Oct 14, given without derivation) is C/(r - g) x (1 - ((1 + g)/(1 + r))^N), with r, g and N in matching periods.\n\n**Every shortcut assumes the first payment is one period from today.** If it is today (the lottery), add today's payment and use N - 1 for the rest. If it is at date k, the formula's value sits at date k - 1; discount that one number back k - 1 periods. If the payment is unknown, rearrange the formula (loan payment from a PV, savings deposit from a target FV).\n\n**Non-annual periods** work identically (Example 4.14: $500 a month for 48 months at 0.5% a month is $21,290, so pay $20,000 cash). He said the math works for hours or days but firms realistically analyze quarterly or annually. **IRR** (slide 45, Oct 14) is just the discount rate that sets NPV to zero, the rate that connects a price to its cash flows; with no financial calculator you will not be asked to solve for it except in a one-cash-flow case.",
+      "concepts": [
+        {
+          "term": "Time value of money",
+          "definition": "A dollar today is worth more than a dollar later because today's dollar can be invested to earn r. Cash flows at different dates are different goods until moved to one date."
+        },
+        {
+          "term": "Timeline",
+          "definition": "A line marked 0, 1, 2, ..., N with each cash flow written at its date and with its sign. Date 0 is today (no discounting); date n is the **end** of period n. Outflows (lending, paying, investing) are negative; the bank's timeline for the same loan has every sign flipped."
+        },
+        {
+          "term": "Period and matching rate",
+          "definition": "Periods may be years, months or quarters; r must be the rate per period and N the number of periods (48 months, not 4 years, at 0.5% a month, not 0.05)."
+        },
+        {
+          "term": "Rule 1: same date",
+          "definition": "Only values at the same point in time can be compared or combined. Comparing at year 5 instead of today multiplies every value by the same (1 + r)^5, so the ranking does not change."
+        },
+        {
+          "term": "Compounding (rule 2) and interest on interest",
+          "definition": "Moving forward: multiply by (1 + r) once per period. Growth beyond simple interest is interest earned on earlier interest; it is invisible early and dominates after 20 to 40 years."
+        },
+        {
+          "term": "Discounting (rule 3) and the discount rate",
+          "definition": "Moving backward: divide by (1 + r) once per period. r is the return available on comparable investments: the risk-free rate plus a risk premium (Oct 7), so riskier cash flows have a higher r and a lower PV."
+        },
+        {
+          "term": "Present value, future value, NPV",
+          "definition": "PV is value today, FV the same amount at a later date: FV_n = PV x (1 + r)^n. NPV is the PV of all flows including the negative cost: take the highest NPV."
+        },
+        {
+          "term": "Loan = PV of payments",
+          "definition": "The amount a lender hands over is the PV, at the lender's rate, of the promised repayments. The undiscounted sum of repayments is always larger when r > 0 ($29,000 against $24,890.66)."
+        },
+        {
+          "term": "Perpetuity",
+          "definition": "A constant cash flow C at regular intervals forever, first payment one period from today. PV = C / r; finite because far-off payments are worth almost nothing ($8,000 forever at 10% is $80,000)."
+        },
+        {
+          "term": "Annuity",
+          "definition": "A constant cash flow C for a finite N periods, first payment one period from today. Lotteries, loan and mortgage payments, retirement deposits and bond coupons are annuities."
+        },
+        {
+          "term": "Growing perpetuity and growing annuity",
+          "definition": "Cash flows start at C one period from now and grow at g (forever, or for N periods). Used to keep a payment constant in real terms against inflation. Needs r > g for the perpetuity; r, g, N must share a period."
+        },
+        {
+          "term": "Future value of an annuity",
+          "definition": "The value at date N, the date of the last payment, of N equal end-of-period payments: the annuity PV compounded N periods. The retirement-savings formula."
+        },
+        {
+          "term": "First payment today / delayed start",
+          "definition": "First of N payments at date 0: C plus an annuity of N - 1 (the textbook calls this an annuity due; he did not use the name). First payment at date k: the formula gives the value at date k - 1, so discount that number k - 1 periods."
+        },
+        {
+          "term": "Internal rate of return (IRR)",
+          "definition": "The discount rate that sets NPV to zero: the interest rate that connects the price paid to the cash flows received. Not a new concept (Oct 14: \"It's just the discount rate that we've been talking about all along\"). Zero NPV does not mean the inflows are worth zero; the cost is in the sum."
+        },
+        {
+          "term": "Compounding needs a long horizon",
+          "definition": "The penny that doubles daily is worth 64 cents after a week and $5,368,709.12 on day 30 (first day a penny), $10,737,418.24 on day 31; almost all of it arrives in the last days. Same logic for retirement saving."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Future value of a single sum (rule 2)",
+          "expr": "FV_n = C x (1 + r)^n",
+          "meaning": "C = cash flow at date 0, r = rate per period, n = periods. 1,000 x 1.1^2 = 1,210."
+        },
+        {
+          "name": "Present value of a single sum (rule 3)",
+          "expr": "PV = C / (1 + r)^n",
+          "meaning": "C = cash flow at date n. 15,000 / 1.06^10 = 8,375.92."
+        },
+        {
+          "name": "PV of a stream and NPV",
+          "expr": "PV = sum of C_n / (1 + r)^n, n = 0..N; NPV = -Cost + PV(inflows)",
+          "meaning": "Discount each flow by its own date; C0 (today) is not discounted. Always correct, but long when N is large."
+        },
+        {
+          "name": "Value of a stream at a later date",
+          "expr": "FV_N = PV x (1 + r)^N",
+          "meaning": "Find the PV once, then compound to whatever date is asked (uncle: 24,890.66 x 1.06^4 = 31,423.88)."
+        },
+        {
+          "name": "Perpetuity",
+          "expr": "PV = C / r",
+          "meaning": "C = payment per period, first at date 1; r per period. 100,000 / 0.04 = 2,500,000."
+        },
+        {
+          "name": "Growing perpetuity",
+          "expr": "PV = C / (r - g)",
+          "meaning": "C = the first payment (date 1); g = growth per period; r > g. 100,000 / 0.02 = 5,000,000."
+        },
+        {
+          "name": "Present value of an annuity",
+          "expr": "PV = (C / r) x (1 - 1/(1 + r)^N)",
+          "meaning": "N equal payments C at dates 1..N. A perpetuity starting now minus a perpetuity starting after date N."
+        },
+        {
+          "name": "Future value of an annuity",
+          "expr": "FV = C x ((1 + r)^N - 1) / r",
+          "meaning": "Value at date N, the date of the last payment. 10,000 x (1.1^30 - 1)/0.1 = 1,644,940.23."
+        },
+        {
+          "name": "Growing annuity",
+          "expr": "PV = C/(r - g) x (1 - ((1 + g)/(1 + r))^N)",
+          "meaning": "First payment C at date 1, growing at g for N payments. g = 0 gives the plain annuity; N to infinity gives C/(r - g). If r = g the formula divides by zero; PV = N x C/(1 + r)."
+        },
+        {
+          "name": "Payment from a PV (loans)",
+          "expr": "C = PV / [(1/r)(1 - 1/(1 + r)^N)]",
+          "meaning": "Level payment that repays a loan of PV over N periods at r per period."
+        },
+        {
+          "name": "Payment from a target FV (savings)",
+          "expr": "C = FV x r / ((1 + r)^N - 1)",
+          "meaning": "Level end-of-period deposit that grows to FV at date N."
+        },
+        {
+          "name": "First payment today",
+          "expr": "PV = C + (C/r)(1 - 1/(1 + r)^(N-1))",
+          "meaning": "N payments starting at date 0: today's payment plus an ordinary annuity of N - 1."
+        },
+        {
+          "name": "Delayed start",
+          "expr": "PV_0 = [formula value at date k - 1] / (1 + r)^(k-1)",
+          "meaning": "First payment at date k; the formula always lands one period before the first payment."
+        },
+        {
+          "name": "IRR",
+          "expr": "0 = -Price + sum of C_n / (1 + IRR)^n",
+          "meaning": "The rate that makes NPV zero. One future cash flow: IRR = (C/Price)^(1/n) - 1."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "compare",
+          "id": "ch04-which-formula",
+          "title": "Which formula?",
+          "columns": [
+            "Cash flows",
+            "Formula",
+            "Class example"
+          ],
+          "rows": [
+            {
+              "label": "One sum, move forward",
+              "cells": [
+                "C(1 + r)^n",
+                "$1,000 at 10% for 2 years: $1,210"
+              ]
+            },
+            {
+              "label": "One sum, move back",
+              "cells": [
+                "C / (1 + r)^n",
+                "$15,000 in 10 years at 6%: $8,375.92"
+              ]
+            },
+            {
+              "label": "Uneven flows",
+              "cells": [
+                "Discount each by its own n, add",
+                "Uncle's loan: $24,890.66"
+              ]
+            },
+            {
+              "label": "Same C forever",
+              "cells": [
+                "C / r",
+                "$100k chair at 4%: $2.5M"
+              ]
+            },
+            {
+              "label": "C growing at g forever",
+              "cells": [
+                "C / (r - g)",
+                "Chair with 2% inflation: $5M"
+              ]
+            },
+            {
+              "label": "Same C for N periods, value today",
+              "cells": [
+                "(C/r)(1 - 1/(1+r)^N)",
+                "Lottery: $1M today + 29-year annuity"
+              ]
+            },
+            {
+              "label": "Same C for N periods, value at date N",
+              "cells": [
+                "C((1+r)^N - 1)/r",
+                "Ellen: $1,644,940 at 65"
+              ]
+            },
+            {
+              "label": "C growing at g for N periods",
+              "cells": [
+                "C/(r - g) x (1 - ((1+g)/(1+r))^N)",
+                "Retirement income that rises with inflation (Oct 14)"
+              ]
+            },
+            {
+              "label": "Known PV or FV, unknown C",
+              "cells": [
+                "Rearrange the PV or FV formula",
+                "Loan payment; savings deposit"
+              ]
+            }
+          ],
+          "caption": "Decide first: single sum, uneven stream, constant stream, or growing stream? Then check where the first payment sits."
+        },
+        {
+          "type": "chart",
+          "id": "ch04-compounding-chart",
+          "kind": "line",
+          "title": "$1,000 at 10%: simple interest vs compounding",
+          "data": [
+            {
+              "year": 0,
+              "Simple interest": 1000,
+              "Compounded": 1000.0
+            },
+            {
+              "year": 5,
+              "Simple interest": 1500,
+              "Compounded": 1610.51
+            },
+            {
+              "year": 10,
+              "Simple interest": 2000,
+              "Compounded": 2593.74
+            },
+            {
+              "year": 15,
+              "Simple interest": 2500,
+              "Compounded": 4177.25
+            },
+            {
+              "year": 20,
+              "Simple interest": 3000,
+              "Compounded": 6727.5
+            },
+            {
+              "year": 25,
+              "Simple interest": 3500,
+              "Compounded": 10834.71
+            },
+            {
+              "year": 30,
+              "Simple interest": 4000,
+              "Compounded": 17449.4
+            },
+            {
+              "year": 35,
+              "Simple interest": 4500,
+              "Compounded": 28102.44
+            },
+            {
+              "year": 40,
+              "Simple interest": 5000,
+              "Compounded": 45259.26
+            }
+          ],
+          "x": "year",
+          "y": [
+            "Simple interest",
+            "Compounded"
+          ],
+          "xLabel": "Years",
+          "yLabel": "Value ($)",
+          "caption": "The gap is interest on interest. After 40 years the single $1,000 is $45,259.26 compounded but $5,000 with simple interest (the slides' stacked-bar figure, Oct 7 and Oct 12)."
+        },
+        {
+          "type": "timeline",
+          "id": "ch04-lottery-timeline",
+          "title": "The lottery: 30 payments of $1 million, first one today (r = 8%)",
+          "events": [
+            {
+              "when": "Year 0",
+              "title": "First $1M",
+              "detail": "Already a PV: add 1,000,000",
+              "amount": 1000000
+            },
+            {
+              "when": "Year 1",
+              "title": "Annuity starts",
+              "detail": "First of the 29 payments the formula covers",
+              "amount": 1000000
+            },
+            {
+              "when": "Years 2-28",
+              "title": "$1M each year",
+              "detail": "Part of the 29-payment annuity"
+            },
+            {
+              "when": "Year 29",
+              "title": "Last $1M",
+              "detail": "Payment 30 overall, 29th of the annuity",
+              "amount": 1000000
+            }
+          ],
+          "caption": "PV = 1,000,000 + (1,000,000/0.08)(1 - 1/1.08^29) = $12,158,406.01, below the $15 million lump sum. N = 30 gives $11,257,783.34 for the annuity alone; forgetting the date-0 million gives $11,158,406.01."
+        },
+        {
+          "type": "slider",
+          "id": "ch04-annuity-slider",
+          "title": "Annuity PV as N grows: it climbs toward C / r",
+          "formula": "C / (r/100) * (1 - 1 / (1 + r/100)^N)",
+          "vars": [
+            {
+              "name": "C",
+              "label": "Payment per year C",
+              "min": 1000,
+              "max": 20000,
+              "step": 500,
+              "default": 8000,
+              "unit": "$"
+            },
+            {
+              "name": "r",
+              "label": "Rate r",
+              "min": 1,
+              "max": 15,
+              "step": 0.5,
+              "default": 10,
+              "unit": "%"
+            },
+            {
+              "name": "N",
+              "label": "Number of payments N",
+              "min": 1,
+              "max": 100,
+              "step": 1,
+              "default": 30
+            }
+          ],
+          "output": {
+            "label": "PV of the annuity",
+            "format": "currency",
+            "decimals": 2
+          },
+          "plot": {
+            "x": "N",
+            "range": [
+              1,
+              100
+            ],
+            "points": 100,
+            "yLabel": "PV ($)"
+          },
+          "caption": "Defaults are the Oct 12 numbers ($8,000 a year at 10%). The curve flattens toward the perpetuity value C/r = $80,000: payments far in the future add almost nothing, which is why forever is finite."
+        },
+        {
+          "type": "stepper",
+          "id": "ch04-delayed-perpetuity",
+          "title": "Delayed perpetuity: $10,000 a year forever, first payment at year 4, r = 5% (illustrative)",
+          "frames": [
+            {
+              "title": "Timeline",
+              "text": "Nothing at dates 1 to 3. Payments at 4, 5, 6, ... forever."
+            },
+            {
+              "title": "Apply C / r",
+              "text": "The formula assumes the first payment is one period away, so it values the stream at date 3.",
+              "math": "PV_3 = 10,000 / 0.05 = 200,000"
+            },
+            {
+              "title": "Discount the lump",
+              "text": "200,000 is one number sitting at date 3. Rule 3 brings it to today.",
+              "math": "PV_0 = 200,000 / 1.05^3 = 172,767.52"
+            },
+            {
+              "title": "Common slip",
+              "text": "Discounting 4 periods (to the date of the first payment) removes one year too many.",
+              "math": "200,000 / 1.05^4 = 164,540.49  (wrong)"
+            }
+          ]
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "The uncle's loan: PV of an uneven stream (Textbook Example 4.5, Oct 12)",
+          "prompt": "A rich uncle will lend at the 6% his savings earn. The niece can repay $5,000 in one year, then $8,000 at the end of each of the next three years. How much can she borrow, and is the uncle indifferent?",
+          "steps": [
+            {
+              "title": "Timeline",
+              "text": "Year 1: 5,000; years 2, 3, 4: 8,000 each. Four payments, not three (he warned students drop one)."
+            },
+            {
+              "title": "Discount each flow by its own n and add",
+              "text": "Each payment uses its own n.",
+              "math": "5,000/1.06 + 8,000/1.06^2 + 8,000/1.06^3 + 8,000/1.06^4 = 4,716.98 + 7,119.97 + 6,716.95 + 6,336.75 = 24,890.66"
+            },
+            {
+              "title": "Sanity check",
+              "text": "She repays $29,000 in total, more than the loan, because later dollars are worth less. 'How much can you borrow' means 'what is the present value'."
+            },
+            {
+              "title": "Indifference check",
+              "text": "The uncle's savings account and the reinvested repayments (5,300 then 13,300, 14,098, 22,098, 23,423.88 after year 3, then 31,423.88) reach the same year-4 value.",
+              "math": "24,890.66 x 1.06^4 = 31,423.88"
+            }
+          ],
+          "answer": "$24,890.66 (the slide prints $24,890.65 and $31,423.87, a one-cent rounding difference, which he told the class to ignore)."
+        },
+        {
+          "title": "The lottery: first payment today (Textbook Example 4.8, Oct 12)",
+          "prompt": "A \"$30 million\" lottery pays $1 million a year for 30 payments starting today, or $15 million now. At 8%, which is worth more?",
+          "steps": [
+            {
+              "title": "Timeline",
+              "text": "Payments at dates 0, 1, ..., 29. The formula needs the first payment at date 1, so split off date 0."
+            },
+            {
+              "title": "Annuity of the other 29",
+              "text": "1/1.08^29 = 0.10733, so the bracket is 0.89267.",
+              "math": "(1,000,000 / 0.08)(1 - 1/1.08^29) = 11,158,406.01"
+            },
+            {
+              "title": "Add today's million",
+              "text": "Already a present value.",
+              "math": "1,000,000 + 11,158,406.01 = 12,158,406.01"
+            },
+            {
+              "title": "Compare",
+              "text": "$15 million today beats $12.16 million today. Taking the payments gives up about $2.84 million of value."
+            }
+          ],
+          "answer": "Take the $15 million. The payment stream is worth $12,158,406.01 at 8%."
+        },
+        {
+          "title": "Ellen's retirement: future value of an annuity (Textbook Example 4.9, Oct 12)",
+          "prompt": "Ellen is 35. She will save $10,000 at the end of each year until she is 65 and earns 10%. How much will she have at 65?",
+          "steps": [
+            {
+              "title": "Count payments",
+              "text": "First deposit at 36, last at 65: 65 - 36 + 1 = 30 deposits, not 29.",
+              "math": "N = 30"
+            },
+            {
+              "title": "Future value of an annuity",
+              "text": "1.1^30 = 17.4494.",
+              "math": "FV = 10,000 x (1.1^30 - 1) / 0.1"
+            },
+            {
+              "title": "Compute",
+              "text": "N = 29 by mistake gives $1,486,309.30. He added: 10% is optimistic, so try several rates, and start earlier.",
+              "math": "FV = 1,644,940.23"
+            }
+          ],
+          "answer": "About $1,644,940 at age 65."
+        },
+        {
+          "title": "Monthly cash flows: pay cash or finance the car? (Textbook Example 4.14, Oct 14)",
+          "prompt": "You can pay $20,000 cash for a car, or pay $500 a month for 48 months. The monthly rate you earn on cash is 0.5%. Which costs less?",
+          "steps": [
+            {
+              "title": "Match the period",
+              "text": "Months throughout: r = 0.005 and N = 48 (not 0.05, not 4)."
+            },
+            {
+              "title": "PV of the 48-period annuity",
+              "text": "1.005^48 = 1.27049.",
+              "math": "500 x (1/0.005) x (1 - 1/1.005^48) = 21,290.16"
+            },
+            {
+              "title": "Compare",
+              "text": "The loan payments are worth $21,290 today against $20,000 cash. The loan costs more in PV terms."
+            }
+          ],
+          "answer": "Pay the $20,000 cash. Using r = 0.05 gives $1,772.98 and N = 4 gives $1,975.25, the two errors he named."
+        }
+      ],
+      "pitfalls": [
+        "Adding or comparing cash flows at different dates. Move everything to one date first (rule 1).",
+        "Off-by-one n: a payment at the end of year 3 is discounted 3 times. Count dates on the timeline; never subtract ages in your head without adding 1 (36 through 65 is 30 payments).",
+        "Dropping a payment in an uneven stream (the uncle's third $8,000). List every flow on the timeline before discounting.",
+        "Simple interest instead of compounding: C(1 + rn) is wrong everywhere in this course; use C(1 + r)^n.",
+        "Signs: lending, buying or investing is negative. Typing +10,000 for a loan flips an NPV.",
+        "Period mismatch: a monthly flow needs a monthly rate and N in months (0.005 and 48, not 0.05 and 4).",
+        "Every annuity and perpetuity formula assumes the first payment is one period from today. If it is today, add it separately and use N - 1; if it is at date k, the formula lands at k - 1 (divide by (1 + r)^(k - 1), not (1 + r)^k).",
+        "In C / (r - g), C is the payment at date 1. If you are told this year's payment and the next one is grown, the first payment is C(1 + g). Growing formulas need r > g.",
+        "Using the wrong formula for the question: a savings target at retirement is a future value; a loan amount or a lump sum offered today is a present value. The wrong one yields a payment that looks plausible ($9,538.10 instead of $7,538.10 on the $50,000 goal).",
+        "Treating IRR as 'the PV of the cash flows is zero': NPV is zero because the price is in the sum. And you will not be solving for IRR with a basic calculator."
+      ],
+      "quotes": [
+        {
+          "date": "2026-10-07",
+          "quote": "invariably, eventually, the question will be so complicated that the timeline will save you.",
+          "why": "He grades the answer, not the drawing, but expects multi-date questions where the timeline is the safe way to get every n."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "only values at the same point in time can be compared or combined.",
+          "why": "Rule 1, the setup for every comparison question."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "I might say the first payment starts one year from today, but I might say you don't have to pay anything until year 10 and 11.",
+          "why": "How he writes exam questions: read the timing words and expect delayed payments."
+        },
+        {
+          "date": "2026-10-07",
+          "quote": "It's the interest on the interest.",
+          "why": "His one-line explanation of compounding."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "So write out the timeline.",
+          "why": "Said right after warning that students forget one of the uncle's $8,000 payments."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "The easiest formula you'll ever see in finance is this one, C over R.",
+          "why": "The perpetuity is expected instantly; delayed and growing versions build on it."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "We have to recognize that the annuity formula is only good for cash flows that are constant but occur the first time one period from today.",
+          "why": "The single most-tested adjustment: payments starting today or later."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "Now, needless to say, if you plug in 30, you're wrong.",
+          "why": "On the lottery with its first payment today: the wrong answer a distractor will offer."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "No, it's not 29 payments. It is 30 payments, which you can see clearly if you draw the diagram.",
+          "why": "The retirement counting trap, the mirror image of the lottery's N - 1."
+        },
+        {
+          "date": "2026-10-12",
+          "quote": "You don't have time to do that on an exam.",
+          "why": "Recognizing an annuity, rather than discounting 30 flows one at a time, is part of what is tested."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "you've got to remember the R and the G and the N need to match.",
+          "why": "His only warning about the growing annuity, given without derivation."
+        },
+        {
+          "date": "2026-10-14",
+          "quote": "It's just the discount rate that we've been talking about all along.",
+          "why": "IRR is not a new concept."
+        }
+      ],
+      "checks": [
+        {
+          "type": "mcq",
+          "id": "ch04-check-pv",
+          "q": "What is the present value of $20,000 received 8 years from today if the discount rate is 7% per year? Pick the closest.",
+          "options": [
+            "$12,820.51",
+            "$34,363.72",
+            "$11,640.18",
+            "$12,454.99",
+            "$11,191.64"
+          ],
+          "answer": 2,
+          "why": "PV = 20,000 / 1.07^8 = 11,640.18. 12,820.51 uses simple interest (1 + 0.07 x 8); 34,363.72 compounds instead of discounting; 12,454.99 uses n = 7; 11,191.64 multiplies by (1 - 0.07)^8."
+        },
+        {
+          "type": "mcq",
+          "id": "ch04-check-lend",
+          "q": "You lend $10,000 today and are repaid $6,000 at the end of each of the next two years. Your opportunity rate is 8%. What is the NPV of the loan to you?",
+          "options": [
+            "$2,000.00",
+            "$699.59",
+            "-$699.59",
+            "$1,555.56",
+            "$10,699.59"
+          ],
+          "answer": 1,
+          "why": "From your side: -10,000 at date 0, +6,000 at dates 1 and 2. NPV = 6,000/1.08 + 6,000/1.08^2 - 10,000 = 699.59. 1,555.56 puts the first payment at date 0; 10,699.59 forgets the -10,000; -699.59 reverses the signs; 2,000 ignores discounting. (Slide 3's loan with an 8% rate added.)"
+        },
+        {
+          "type": "mcq",
+          "id": "ch04-check-monthly",
+          "q": "A phone costs $9,000 cash, or $300 a month for 36 months. Your money earns 1% per month. What is the present value of the payments? Pick the closest.",
+          "options": [
+            "$10,800.00",
+            "$2,457.72",
+            "$882.30",
+            "$9,122.57",
+            "$9,032.25"
+          ],
+          "answer": 4,
+          "why": "Monthly annuity: (300/0.01)(1 - 1/1.01^36) = 9,032.25, slightly above $9,000 so cash is (barely) cheaper. 10,800 ignores discounting; 2,457.72 uses r = 12% with N = 36; 882.30 uses N = 3 years; 9,122.57 treats the first payment as today (300 + 35-payment annuity)."
+        },
+        {
+          "type": "mcq",
+          "id": "ch04-check-today",
+          "q": "A settlement pays $50,000 a year for 20 years, the first payment today. At 7%, what is its present value?",
+          "options": [
+            "$529,700.71",
+            "$516,779.76",
+            "$1,000,000.00",
+            "$566,779.76",
+            "$714,285.71"
+          ],
+          "answer": 3,
+          "why": "50,000 + (50,000/0.07)(1 - 1/1.07^19) = 566,779.76. 529,700.71 treats all 20 as starting next year; 516,779.76 drops today's payment; 1,000,000 is undiscounted; 714,285.71 is a perpetuity."
+        },
+        {
+          "type": "mcq",
+          "id": "ch04-check-growing",
+          "q": "A fund must pay $50,000 next year, with payments growing 3% a year forever. The discount rate is 8%. How much is needed today?",
+          "options": [
+            "$454,545.45",
+            "$1,000,000.00",
+            "$1,030,000.00",
+            "$625,000.00",
+            "$1,666,666.67"
+          ],
+          "answer": 1,
+          "why": "C / (r - g) = 50,000 / 0.05 = 1,000,000. 454,545 adds g instead of subtracting it; 1,030,000 grows the first payment one extra time; 625,000 ignores growth; 1,666,667 divides by g alone."
+        },
+        {
+          "type": "mcq",
+          "id": "ch04-check-irr",
+          "q": "You pay $1,000 today and receive $1,210 two years from today, nothing else. What is the IRR?",
+          "options": [
+            "10.0%",
+            "21.0%",
+            "10.5%",
+            "5.0%",
+            "12.1%"
+          ],
+          "answer": 0,
+          "why": "IRR sets NPV to zero: 1,000 = 1,210/(1 + IRR)^2, so (1 + IRR)^2 = 1.21 and IRR = 10%. 21% is the two-year total; 10.5% averages it as simple interest; 5% halves the rate ignoring compounding; 12.1% is the factor re-read as a rate."
+        }
+      ]
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "ch04-q1",
+      "sectionIds": [
+        "ch04-time-value"
+      ],
+      "title": "Two contract offers paid at different dates (not worked in class)",
+      "setup": "A graduating athlete is offered either (A) a $400,000 signing bonus today, or (B) $250,000 two years from today plus $250,000 five years from today. Her discount rate is 8% per year.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the present value of offer B, and which offer should she take? (A) PV of B = $368,604; take A (B) PV of B = $340,292; take A (C) PV of B = $500,000; take B (D) PV of B = $384,481; take A (E) PV of B = $564,928; take B",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Rule 1: compare at the same date (today). PV(B) = 250,000/1.08^2 + 250,000/1.08^5 = 214,334.71 + 170,145.80 = 384,480.50. That is below $400,000, so take A by about $15,519. (A) puts the first payment at year 3 instead of year 2 (368,603.86); (B) discounts $500,000 as one sum at year 5; (C) ignores discounting; (E) compounds offer B to year 5 and compares it with an un-compounded $400,000. **(D)**"
+      ],
+      "rubric": [
+        "Discounts each payment by its own date (2 and 5)",
+        "Compares both offers at the same date",
+        "Picks (D)"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ch04-q2",
+      "sectionIds": [
+        "ch04-time-value"
+      ],
+      "title": "Financing a laptop with monthly payments (new setting)",
+      "setup": "A laptop costs $1,500 cash. The store offers 24 monthly payments of $70, the first one a month from today. Money in your account earns 0.7% per month.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the present value of the payments and which choice costs less? (A) $1,541.51; pay cash (B) $1,541.51; finance (C) $1,680.00; finance (D) $1,552.30; finance (E) $802.85; finance",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Monthly annuity with C = 70, r = 0.007, N = 24: PV = (70/0.007)(1 - 1/1.007^24) = 10,000 x 0.154151 = 1,541.51. That exceeds $1,500, so pay cash. (B) has the right PV but the wrong decision; (C) is the undiscounted total 70 x 24 and compares it the wrong way; (D) assumes the first payment is today and still picks finance; (E) uses r = 7% instead of 0.7%. **(A)**"
+      ],
+      "rubric": [
+        "Uses the monthly rate 0.007 and N = 24",
+        "Applies the annuity formula, first payment one month out",
+        "Compares PV of payments with the cash price",
+        "Picks (A)"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ch04-q3",
+      "sectionIds": [
+        "ch04-time-value"
+      ],
+      "title": "Structured settlement with the first payment today (not worked in class)",
+      "setup": "To settle a lawsuit you are offered either 12 annual payments of $80,000, the first one paid today, or a single lump sum of $650,000 today. Your discount rate is 7% per year.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the present value of the payment option, and which should you choose? (A) $635,414.90; take the lump sum (B) $599,893.95; take the lump sum (C) $679,893.95; take the payments (D) $715,414.90; take the payments (E) $960,000.00; take the payments",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Payments at dates 0 through 11. The annuity formula needs the first payment one period away, so split off today's: PV = 80,000 + (80,000/0.07)(1 - 1/1.07^11) = 80,000 + 599,893.95 = 679,893.95. That beats $650,000, so take the payments. (A) treats all 12 as starting next year (N = 12); (B) forgets today's payment; (D) adds today's payment and still uses N = 12, counting 13 payments; (E) ignores discounting. **(C)**"
+      ],
+      "rubric": [
+        "Splits off the date-0 payment",
+        "Uses N = 11 for the remaining annuity",
+        "Compares both options in PV terms",
+        "Picks (C)"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ch04-q4",
+      "sectionIds": [
+        "ch04-time-value"
+      ],
+      "title": "A scholarship that starts in four years and grows (delayed growing perpetuity)",
+      "setup": "An alumna wants to endow a scholarship. The first award of $30,000 will be paid four years from today (date 4), and each later award will be 2% larger than the one before, forever. The endowment earns 6% per year.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "How much must she donate today? Pick the closest. (A) $594,070.25 (B) $642,308.75 (C) $750,000.00 (D) $419,809.64 (E) $629,714.46",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Growing perpetuity with first payment C = 30,000 at date 4. The formula values the stream one period before the first payment, at date 3: PV_3 = 30,000 / (0.06 - 0.02) = 750,000. Discount that single amount 3 years: 750,000 / 1.06^3 = 629,714.46. (A) discounts 4 years; (B) grows the first award once too often; (C) never discounts; (D) ignores growth. **(E)**"
+      ],
+      "rubric": [
+        "Uses C / (r - g) with C = 30,000 (the first award)",
+        "Recognizes the formula lands at date 3",
+        "Discounts 3 periods, not 4",
+        "Picks (E)"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ch04-q5",
+      "sectionIds": [
+        "ch04-time-value"
+      ],
+      "title": "Save, then spend: a two-stage retirement plan (new setting)",
+      "setup": "A teacher turns 40 today and has nothing saved. She wants to withdraw $60,000 on each birthday from 66 through 90 (25 withdrawals). She will make equal deposits on each birthday from 41 through 65 (25 deposits). The account earns 6% per year throughout.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "How much must each deposit be? Pick the closest. (A) $30,680.05 (B) $13,979.92 (C) $27,340.08 (D) $13,725.11 (E) $15,093.82",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Step 1, spending phase valued at age 65 (one period before the first withdrawal): PV_65 = (60,000/0.06)(1 - 1/1.06^25) = 767,001.37. Step 2, saving phase: the 25 deposits from 41 to 65 must grow to that amount at 65, the date of the last deposit, so it is the FV of an annuity solved for C: C = 767,001.37 x 0.06 / (1.06^25 - 1) = 13,979.92. (A) divides the age-65 target by 25 ignoring interest while saving; (C) uses the undiscounted $1.5 million of withdrawals as the target and solves with N = 25; (D) values only 24 withdrawals; (E) uses 24 deposits. **(B)**"
+      ],
+      "rubric": [
+        "Values the withdrawals at age 65 with the annuity PV formula (N = 25)",
+        "Uses that value as the FV target at 65",
+        "Solves the FV annuity for C with N = 25",
+        "Picks (B)"
+      ],
+      "difficulty": 5
+    }
+  ],
+  "flashcards": [
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Three rules of time travel",
+      "back": "1) Compare or combine only at the same date. 2) Forward: FV = C(1 + r)^n. 3) Backward: PV = C / (1 + r)^n."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Loan = ?",
+      "back": "The PV of the promised payments at the lender's rate (uncle: $24,890.66 for $29,000 of payments at 6%)."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Monthly flows for 4 years at 0.5% a month: r and N?",
+      "back": "r = 0.005, N = 48. Not 0.05, not 4."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "PV of an annuity; of a perpetuity; of a growing perpetuity",
+      "back": "(C/r)(1 - 1/(1 + r)^N); C/r; C/(r - g). First payment one period from today in all three."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "FV of an annuity",
+      "back": "C((1 + r)^N - 1)/r, valued at the date of the last payment. Ellen: 30 deposits at $10,000, 10% = $1,644,940."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "N payments, the first one today",
+      "back": "C + annuity of N - 1 (lottery: $1M + 29-year annuity = $12.16M at 8%; N = 30 is wrong)."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Perpetuity whose first payment is at date k",
+      "back": "C/r gives the value at date k - 1; divide by (1 + r)^(k - 1)."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Growing annuity PV, and the r = g case",
+      "back": "C/(r - g) x (1 - ((1 + g)/(1 + r))^N), r, g, N in the same period. If r = g: N x C/(1 + r)."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "What is IRR?",
+      "back": "The discount rate that makes NPV zero: the rate connecting price to cash flows. One future flow: (C/Price)^(1/n) - 1."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "front": "Required deposit to reach a target FV",
+      "back": "C = FV x r / ((1 + r)^N - 1). A target at date N is an FV, not a PV."
+    }
+  ],
+  "selfCheck": [
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can draw a timeline with correctly signed cash flows at the right dates from a word problem."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can compound and discount a single sum and an uneven stream with (1 + r)^n on a basic calculator."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can recognize perpetuity, annuity, growing perpetuity and growing annuity and write down the right formula."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can adjust for a first payment today (C plus N - 1) or a delayed start (value at k - 1, then discount)."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can solve for the level payment from a loan amount or a savings target, and count payments from ages without an off-by-one error."
+    },
+    {
+      "sectionId": "ch04-time-value",
+      "item": "I can use a matching monthly rate and N, and explain what IRR means without solving for it."
+    }
+  ],
+  "notesSheet": [
+    {
+      "heading": "Ch 4: single sums and streams",
+      "lines": [
+        "FV = C(1+r)^n | PV = C/(1+r)^n | value at date N = PV(1+r)^N",
+        "Stream: PV = sum Cn/(1+r)^n (C0 undiscounted); NPV = -cost + PV(inflows)",
+        "Rule 1: same date before comparing; any common date gives the same choice",
+        "Timeline + signs: outflow -, inflow +. Loan = PV of payments (uncle $24,890.66)",
+        "Period match: monthly -> monthly r, N in months (0.005, 48). IRR: NPV = 0 rate"
+      ]
+    },
+    {
+      "heading": "Ch 4: perpetuities and annuities",
+      "lines": [
+        "Perp C/r | Growing perp C/(r-g), C = date-1 payment, r > g",
+        "Annuity PV (C/r)(1 - 1/(1+r)^N) | FV C((1+r)^N - 1)/r",
+        "Growing annuity C/(r-g) x (1 - ((1+g)/(1+r))^N); r = g: N*C/(1+r)",
+        "Payment: C = PV/[(1/r)(1 - 1/(1+r)^N)] | deposit C = FV*r/((1+r)^N - 1)"
+      ]
+    },
+    {
+      "heading": "Ch 4 traps",
+      "lines": [
+        "Formulas assume 1st payment at date 1. First payment today: C + annuity(N-1)",
+        "First payment at date k: formula value sits at k-1 -> divide by (1+r)^(k-1)",
+        "Count payments: ages 36..65 = 30; lottery 30 starting today = 1 + 29",
+        "Two-stage retirement: PV of withdrawals at retirement = FV target of deposits",
+        "FV target is not a PV loan: pick the formula before solving for C"
+      ]
+    }
+  ]
+}
