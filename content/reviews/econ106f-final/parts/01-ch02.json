@@ -1,0 +1,820 @@
+{
+  "sections": [
+    {
+      "id": "ch02-financial-statements",
+      "title": "Chapter 2: Financial statements and ratios",
+      "lectures": [
+        "2026-09-28",
+        "2026-09-30"
+      ],
+      "weight": "low",
+      "weightWhy": "Taught Sep 28 and Sep 30. On the midterm review's Oct 21 source the professor said questions from Chapters 2 and 3 are possible but \"fairly simple\", and he posted no Chapter 2 practice because the book goes \"way, way more into detail\" than class did; the ratio problems he skipped as \"very straightforward\". The final is cumulative with nine chapters sharing the time and its format is not stated, so expect at most a one-step question (operating cash flow from net income, market-to-book, P/E, a liquidity or days ratio, DuPont). The one idea worth real effort is that value comes from cash flow, not net income: it underpins every NPV, annuity, bond and capital-budgeting question that follows. Copy Table 2.4 onto the notes sheet and move on. Final exam notes (Dec 1): 35-40 MC questions in 2 hours, and roughly 60-70%+ come from material after the midterm, so Chapters 2-6 share only about 12-15 questions.",
+      "summary": "He opened the course with \"accounting is the language of finance\" and was explicit that this is not an accounting class: you need the vocabulary, and he will re-teach pieces when an example needs them. Public companies file standardized statements (10-Q quarterly, 10-K annually) under **GAAP**, checked by a third-party **auditor** to remove the conflict of interest. His caution: nobody audits the auditors, so in the end the responsibility is yours.\n\nThere are really **three statements**, each showing a different side of the same company (the slides add the statement of stockholders' equity as a fourth):\n\n- **Balance sheet**: a **snapshot at one date**. Assets (what you own, \"how we use capital\") = Liabilities (what you owe, \"how we raise capital\") + Stockholders' equity. Current items turn into cash, or come due, within **12 months**. He cared about current items because they are what keep the business alive: if you can't pay salaries or rent, you go out of business. **Net working capital** = current assets − current liabilities.\n- **Income statement**: a **flow over a period** (usually a year). It always starts at **total sales** and subtracts costs on the way down to **net income**: Sales − Cost of sales = Gross profit; − SG&A − R&D − D&A = Operating income; ± other = **EBIT**; ± interest = Pre-tax income; − taxes = **Net income**. **EPS** = NI / shares outstanding.\n- **Statement of cash flows**: starts at **net income** (the last line of the income statement), removes the non-cash items, then sorts every movement of cash into **operating, investing, financing**. Its bottom line, the change in cash, matches the change in cash on the balance sheet, which is how the three statements tie together. He called it possibly \"the most important\" statement, because NPV is built on cash flows.\n\n**Earnings vs cash** is the idea he pushed hardest. Value is the discounted value of future *cash flows*, not of future income, because income is an accounting concept. Depreciation is the standard example: it lowers income and the tax bill but no cash leaves the firm, so the cash flow statement adds it back. Credit sales (accounts receivable) are income without cash yet.\n\n**Book vs market value of equity.** Book value = assets − liabilities (an accounting number, and it can be negative). Market value (market capitalization) = share price × shares outstanding (cannot be negative). A billion shares at $120 is a $120 billion company. Market value moves with investor psychology and with things the balance sheet misses, such as a brand or a moat. Market-to-book compares the two: **value stocks** have low M/B, **growth stocks** high M/B. Buffett treats a high multiple of book as a sign the market may be getting ahead of itself.\n\n**Ratios** (Sep 30). He said there are \"40 or 50 different ratios\" and you do not have to memorize them: each is \"useful, but not sufficient\", so use several, over time and against similar firms. Families, with the ones he spent time on:\n\n- **Valuation**: **P/E = price / EPS** (\"the most famous of all the ratios\": what $1 of earnings costs; his examples Berkshire about 12, Apple about 40, Tesla about 320). Market-to-book above. EV/EBIT and EV/Sales use enterprise value, the cost to buy all the equity and pay off all the debt.\n- **Profitability**, all over sales: gross, operating, EBIT and **net profit margin**.\n- **Liquidity**, all over current liabilities: **current**, **quick** (cash + short-term investments + receivables) and **cash** ratio (\"the most extreme\"). Read trends: Rylan's cash ratio fell from 15% to 6% in a year, \"a red flag\".\n- **Working capital** (speed of cash): AR days (over daily **sales**), AP days and **inventory days** (over daily **cost of sales**); turnover = 365 / days.\n- **Leverage**: debt-equity and debt-to-capital, using interest-bearing debt only.\n- **Operating returns**: ROE, ROA = (NI + interest)/total assets (the slide version), ROIC = EBIT(1 - t)/(book equity + net debt). **DuPont**: ROE = net margin x asset turnover x equity multiplier, which shows which lever moved.\n\nGreenblatt's \"Magic Formula\" (optional reading) ranks stocks on EBIT/(fixed assets + NWC) and EBIT/EV and buys the top names each year.",
+      "concepts": [
+        {
+          "term": "GAAP",
+          "definition": "Generally Accepted Accounting Principles: the standard rules that make one company's \"profit\" mean the same thing as another's, so investors compare like with like."
+        },
+        {
+          "term": "Auditor",
+          "definition": "Neutral third party who checks a firm's statements, to remove the managers' conflict of interest and create confidence in the data. His caution: nobody audits the auditors."
+        },
+        {
+          "term": "Balance sheet",
+          "definition": "Snapshot of the firm at one date: Assets = Liabilities + Stockholders' equity."
+        },
+        {
+          "term": "Current assets / current liabilities",
+          "definition": "Assets that are cash or expected to become cash within 12 months (cash, marketable securities, accounts receivable, inventories, prepaid expenses); liabilities due within 12 months (accounts payable, short-term debt, current maturities of long-term debt, taxes and wages payable)."
+        },
+        {
+          "term": "Long-term assets",
+          "definition": "Net PP&E (book value = acquisition cost − accumulated depreciation), goodwill and intangibles (amortized), long-term investments."
+        },
+        {
+          "term": "Net working capital (NWC)",
+          "definition": "Current assets − current liabilities. A measure of liquidity: how ready the firm is to handle an emergency. The first \"combination\" measure he introduced."
+        },
+        {
+          "term": "Income statement",
+          "definition": "Revenues and expenses over a period. Starts at total sales, ends at net income."
+        },
+        {
+          "term": "EBIT",
+          "definition": "Earnings before interest and taxes: operating income ± other income. Split out because running the business and paying for its financing and taxes are separate skills."
+        },
+        {
+          "term": "Depreciation",
+          "definition": "Accounting charge for a long-lived asset losing value over an IRS-set life (residential real estate: 27.5 years). Reduces net income and taxes, but is **not a cash cost**."
+        },
+        {
+          "term": "EPS",
+          "definition": "Earnings per share = net income / shares outstanding: how much of the earnings belong to one share."
+        },
+        {
+          "term": "Dilution",
+          "definition": "Issuing more shares. With the same earnings, EPS falls in proportion (double the shares, EPS halves)."
+        },
+        {
+          "term": "Statement of cash flows",
+          "definition": "All cash moving in and out over the period, in three sections: operating, investing, financing. Starts at net income."
+        },
+        {
+          "term": "Operating / investing / financing activities",
+          "definition": "Operating: net income adjusted for non-cash items and changes in working capital. Investing: capital expenditures, buying or selling securities, acquisitions. Financing: borrowing or repaying loans, issuing or buying back stock, paying dividends."
+        },
+        {
+          "term": "Book value of equity",
+          "definition": "Book assets − book liabilities = stockholders' equity. What has been put into the company. Can be negative."
+        },
+        {
+          "term": "Market value of equity (market cap)",
+          "definition": "Share price × shares outstanding. Cannot be negative."
+        },
+        {
+          "term": "Market-to-book (price-to-book)",
+          "definition": "Market value of equity / book value of equity. Low: value stock. High: growth stock."
+        },
+        {
+          "term": "Enterprise value (TEV)",
+          "definition": "What it would cost to take over the whole business: buy all the equity and pay off all the debt. He said more of this comes in the second half of the course."
+        },
+        {
+          "term": "P/E ratio",
+          "definition": "Share price / EPS: dollars paid per $1 of current earnings. High P/E means investors are paying for expected future growth. Undefined when earnings are zero or negative."
+        },
+        {
+          "term": "Enterprise value ratios",
+          "definition": "EV / EBIT, EV / EBITDA, EV / Sales: price of the whole firm (equity plus debt) relative to what the whole firm earns or sells."
+        },
+        {
+          "term": "Profitability ratios",
+          "definition": "Margins over sales: gross margin, operating margin, EBIT margin, net profit margin."
+        },
+        {
+          "term": "Liquidity ratios",
+          "definition": "Ability to pay bills due within 12 months, all over current liabilities: current, quick, cash."
+        },
+        {
+          "term": "Working capital ratios",
+          "definition": "Speed of cash: AR days (how fast customers pay), AP days (how slowly you pay), inventory days (how long stock sits), and the turnovers."
+        },
+        {
+          "term": "Leverage ratios",
+          "definition": "Reliance on debt: debt-equity = total debt / total equity; debt-to-capital = total debt / (debt + equity). \"Debt\" means interest-bearing debt, not every liability."
+        },
+        {
+          "term": "ROE / ROA / ROIC",
+          "definition": "ROE = NI / book equity. ROA = (NI + interest) / total assets (the textbook's version, on the slide). ROIC = EBIT(1 − t) / (book equity + net debt), with net debt = debt − cash."
+        },
+        {
+          "term": "DuPont identity",
+          "definition": "ROE = (NI/Sales) × (Sales/Total Assets) × (Total Assets/Book Equity) = net profit margin × asset turnover × equity multiplier."
+        },
+        {
+          "term": "Equity multiplier",
+          "definition": "Total assets / book equity. A leverage measure: more debt means fewer equity dollars per asset dollar."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Balance sheet identity",
+          "expr": "Assets = Liabilities + Stockholders' Equity",
+          "meaning": "Holds at every date. Rearranged: book equity = assets − liabilities."
+        },
+        {
+          "name": "Net working capital",
+          "expr": "NWC = Current Assets − Current Liabilities",
+          "meaning": "\"Current\" means within 12 months. Negative NWC: near-term bills exceed near-term resources."
+        },
+        {
+          "name": "Income statement walk",
+          "expr": "Sales − COGS = Gross Profit; − SG&A − R&D − D&A = Operating Income; ± other = EBIT; ± interest = Pre-tax; − taxes = Net Income",
+          "meaning": "Always top-down from total sales. Interest comes after EBIT, taxes after pre-tax income."
+        },
+        {
+          "name": "Earnings per share",
+          "expr": "EPS = Net Income / Shares Outstanding",
+          "meaning": "Your slice of the earnings per share owned."
+        },
+        {
+          "name": "Price, EPS and P/E",
+          "expr": "Stock Price = EPS × (P/E)",
+          "meaning": "From the slides. P/E is set by the market; EPS comes from the income statement."
+        },
+        {
+          "name": "Operating cash flow",
+          "expr": "CFO = NI + D&A (and other non-cash) − ΔAR + ΔAP − ΔInventory",
+          "meaning": "Δ = this year − last year. A rise in receivables or inventory used cash, so subtract it; a rise in payables kept cash, so add it."
+        },
+        {
+          "name": "Change in cash",
+          "expr": "ΔCash = CFO + CF from investing + CF from financing",
+          "meaning": "Equals the change in the cash line on the balance sheet."
+        },
+        {
+          "name": "Book value of equity",
+          "expr": "BV = Book Assets − Book Liabilities",
+          "meaning": "Can be negative."
+        },
+        {
+          "name": "Market value of equity",
+          "expr": "MV = Price per Share × Shares Outstanding",
+          "meaning": "Market capitalization. Cannot be negative."
+        },
+        {
+          "name": "Market-to-book",
+          "expr": "M/B = MV of Equity / BV of Equity",
+          "meaning": "Low for value stocks, high for growth stocks."
+        },
+        {
+          "name": "Straight-line depreciation (his example)",
+          "expr": "Annual depreciation = Cost of structure / Life   (27.5 yrs residential)",
+          "meaning": "$275,000 / 27.5 = $10,000 a year; $2.75M / 27.5 = $100,000 a year."
+        },
+        {
+          "name": "Price-earnings",
+          "expr": "P/E = Share Price / EPS = Market Cap / Net Income",
+          "meaning": "What $1 of earnings costs you."
+        },
+        {
+          "name": "Enterprise value multiples",
+          "expr": "EV/EBIT, EV/EBITDA, EV/Sales;  EV = MV equity + debt − cash",
+          "meaning": "The slides define EV only in words (cost to buy all the equity and pay off all the debt). The subtract-cash form is the textbook's and matches ROIC's use of net debt."
+        },
+        {
+          "name": "Margins",
+          "expr": "Gross = GP/Sales; Operating = Op. Income/Sales; EBIT = EBIT/Sales; Net = NI/Sales",
+          "meaning": "Everything over sales, so firms of different size compare."
+        },
+        {
+          "name": "Liquidity",
+          "expr": "Current = CA/CL;  Quick = (Cash + ST Inv + AR)/CL;  Cash = Cash/CL",
+          "meaning": "Quick drops inventory (and other current assets); cash ratio keeps only cash."
+        },
+        {
+          "name": "Days ratios",
+          "expr": "AR Days = AR / (Sales/365);  AP Days = AP / (COGS/365);  Inventory Days = Inv / (COGS/365)",
+          "meaning": "AR uses sales; AP and inventory use cost of sales."
+        },
+        {
+          "name": "Turnovers",
+          "expr": "AR Turnover = Sales/AR;  AP Turnover = COGS/AP;  Inventory Turnover = COGS/Inventory",
+          "meaning": "Days = 365 / turnover. Higher inventory turnover = more efficient use of working capital."
+        },
+        {
+          "name": "Leverage",
+          "expr": "D/E = Total Debt / Total Equity;  D/Cap = Total Debt / (Total Equity + Total Debt)",
+          "meaning": "Total debt = short-term debt + long-term debt (not accounts payable)."
+        },
+        {
+          "name": "Returns",
+          "expr": "ROE = NI / BV Equity;  ROA = (NI + Interest) / Total Assets;  ROIC = EBIT(1 − t) / (BV Equity + Net Debt)",
+          "meaning": "Net debt = debt − cash. ROA adds interest back because both lenders and owners fund the assets."
+        },
+        {
+          "name": "DuPont",
+          "expr": "ROE = (NI/Sales) × (Sales/TA) × (TA/BV Equity)",
+          "meaning": "Net margin × asset turnover × equity multiplier."
+        }
+      ],
+      "blocks": [
+        {
+          "type": "compare",
+          "id": "ch02-three-statements",
+          "title": "Three statements, one company",
+          "columns": [
+            "Statement",
+            "Covers",
+            "Bottom line",
+            "Question it answers"
+          ],
+          "rows": [
+            {
+              "label": "Balance sheet",
+              "cells": [
+                "Balance sheet",
+                "One date (snapshot)",
+                "Assets = Liabilities + Equity",
+                "What do we have to work with, and what do we owe?"
+              ]
+            },
+            {
+              "label": "Income statement",
+              "cells": [
+                "Income statement",
+                "A period (usually 1 year)",
+                "Net income (then EPS)",
+                "Did we make a profit on paper?"
+              ]
+            },
+            {
+              "label": "Statement of cash flows",
+              "cells": [
+                "Statement of cash flows",
+                "A period (usually 1 year)",
+                "Change in cash",
+                "Where did the cash actually come from and go?"
+              ]
+            }
+          ],
+          "caption": "Net income ends the income statement and starts the cash flow statement; the change in cash ends the cash flow statement and matches the change in cash on the balance sheet."
+        },
+        {
+          "type": "stepper",
+          "id": "ch02-cash-walk",
+          "title": "From net income to change in cash (Global Conglomerate 2012, $ million, Table 2.3)",
+          "frames": [
+            {
+              "title": "Start at net income",
+              "text": "First row of the cash flow statement = last row of the income statement.",
+              "math": "NI = 2.0"
+            },
+            {
+              "title": "Add back non-cash items",
+              "text": "Depreciation was subtracted to get NI but no cash left, so add it back. \"Other non-cash items\" is −2.8 in the table.",
+              "math": "2.0 + 1.2 − 2.8 = 0.4"
+            },
+            {
+              "title": "Working capital",
+              "text": "Receivables rose (cash not collected): −5.3. Payables rose (cash not yet paid): +4.7. Inventory rose (cash spent on stock): −1.0.",
+              "math": "0.4 − 5.3 + 4.7 − 1.0 = −1.2 cash from operations"
+            },
+            {
+              "title": "Investing",
+              "text": "Capital expenditures −14.0 and acquisitions −7.0.",
+              "math": "−21.0"
+            },
+            {
+              "title": "Financing",
+              "text": "Dividends −1.0, new borrowing +24.9: the \"huge loan\" he flagged.",
+              "math": "−1.0 + 24.9 = +23.9"
+            },
+            {
+              "title": "Change in cash",
+              "text": "Positive this year (it was −1.3 the year before), but only because of the loan. Operations burned cash.",
+              "math": "−1.2 − 21.0 + 23.9 = +1.7"
+            }
+          ]
+        },
+        {
+          "type": "slider",
+          "id": "ch02-dupont",
+          "title": "DuPont: ROE as three levers",
+          "formula": "m * t * k",
+          "vars": [
+            {
+              "name": "m",
+              "label": "Net profit margin NI/Sales (%)",
+              "min": 1,
+              "max": 25,
+              "step": 0.5,
+              "default": 5,
+              "unit": "%"
+            },
+            {
+              "name": "t",
+              "label": "Asset turnover Sales/Total assets",
+              "min": 0.2,
+              "max": 4,
+              "step": 0.1,
+              "default": 1.6,
+              "unit": "x"
+            },
+            {
+              "name": "k",
+              "label": "Equity multiplier Total assets/Book equity",
+              "min": 1,
+              "max": 6,
+              "step": 0.1,
+              "default": 2.5,
+              "unit": "x"
+            }
+          ],
+          "output": {
+            "label": "Return on equity",
+            "format": "percent",
+            "decimals": 1
+          },
+          "plot": {
+            "x": "k",
+            "yLabel": "ROE (%)"
+          },
+          "caption": "Illustrative. 5% × 1.6 × 2.5 = 20%. Raising the equity multiplier (more debt) raises ROE with no change in the business, which is why he wanted ROE taken apart before you judge it."
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Operating cash flow vs net income (Global Conglomerate 2012, slides Table 2.3)",
+          "prompt": "Global Conglomerate earned net income of $2.0M in 2012. Depreciation and amortization were $1.2M, other non-cash items −$2.8M, accounts receivable rose $5.3M, accounts payable rose $4.7M, inventory rose $1.0M. Capital expenditures were $14.0M, acquisitions $7.0M, dividends $1.0M, and new borrowing $24.9M. Find cash from operations and the change in cash. Is the positive change in cash good news?",
+          "steps": [
+            {
+              "title": "Start at NI, add back non-cash items",
+              "text": "Depreciation reduced NI without using cash.",
+              "math": "2.0 + 1.2 − 2.8 = 0.4"
+            },
+            {
+              "title": "Working capital changes",
+              "text": "AR up: subtract. AP up: add. Inventory up: subtract.",
+              "math": "0.4 − 5.3 + 4.7 − 1.0 = −1.2"
+            },
+            {
+              "title": "Investing and financing",
+              "text": "Investing: −14.0 − 7.0 = −21.0. Financing: −1.0 + 24.9 = +23.9.",
+              "math": "ΔCash = −1.2 − 21.0 + 23.9 = +1.7"
+            },
+            {
+              "title": "Read it",
+              "text": "He pointed at the $24.9M loan: is the cash increase a sign of a great business, or did the loan \"cover up a bunch of mistakes\"? You'd have to dig in. Operations alone used $1.2M of cash despite $2.0M of profit."
+            }
+          ],
+          "answer": "Cash from operations = **−$1.2M**; change in cash = **+$1.7M** (from −$1.3M the year before). Positive net income with negative operating cash flow is the earnings-vs-cash gap in one line."
+        },
+        {
+          "title": "Book value, market value and market-to-book (illustrative)",
+          "prompt": "A firm has total assets of $4.0B and total liabilities of $2.5B. It has 300 million shares trading at $15. Find book equity, market cap and the market-to-book ratio. Value or growth stock?",
+          "steps": [
+            {
+              "title": "Book equity",
+              "text": "Assets minus liabilities.",
+              "math": "4.0 − 2.5 = $1.5B"
+            },
+            {
+              "title": "Market value",
+              "text": "Price × shares outstanding.",
+              "math": "15 × 300M = $4.5B"
+            },
+            {
+              "title": "Market-to-book",
+              "text": "Market over book, not the other way around.",
+              "math": "4.5 / 1.5 = 3.0"
+            }
+          ],
+          "answer": "BV = **$1.5B**, MV = **$4.5B**, M/B = **3.0**. That is above his rough 1.5 to 2.0 \"value\" range, so it leans growth. It is also the kind of multiple at which, in his telling, Buffett would start asking whether the market is \"disconnected from reality\"."
+        },
+        {
+          "title": "Rylan liquidity, 2011 vs 2012 (slides Example 2.4)",
+          "prompt": "Rylan Corporation ($ million): 2012 cash 2, short-term investments 7, AR 20, total current assets 65, current liabilities 35. 2011: cash 4, short-term investments 6, AR 15, total current assets 57, current liabilities 27. Compute the current, quick and cash ratios for both years. Has liquidity improved?",
+          "steps": [
+            {
+              "title": "Current ratio",
+              "text": "All current assets over current liabilities.",
+              "math": "2012: 65/35 = 1.86   2011: 57/27 = 2.11"
+            },
+            {
+              "title": "Quick ratio",
+              "text": "Cash + short-term investments + receivables, so inventory and other current assets are left out.",
+              "math": "2012: (2+7+20)/35 = 0.83   2011: (4+6+15)/27 = 0.93"
+            },
+            {
+              "title": "Cash ratio",
+              "text": "Cash only: \"the most extreme\" liquidity ratio.",
+              "math": "2012: 2/35 = 0.06   2011: 4/27 = 0.15"
+            },
+            {
+              "title": "Read the trend",
+              "text": "NWC is $30M in both years (65 − 35 and 57 − 27), yet every ratio fell. The cash ratio more than halved. He said that \"might be a red flag\": find out what happened to the cash."
+            }
+          ],
+          "answer": "Current 2.11 → **1.86**, quick 0.93 → **0.83**, cash 0.15 → **0.06**. Liquidity **deteriorated** on every measure, even with unchanged NWC."
+        },
+        {
+          "title": "Rylan ROA, ROIC and DuPont ROE (slides Example 2.7)",
+          "prompt": "Rylan 2012 ($ million): revenues 500, EBIT 100, interest 10, tax rate 40%, net income 54; total assets 115, cash 2, short-term debt 25, long-term debt 30, total equity 50. 2011: NI 47.1, interest 9, EBIT 87.5, total assets 102, cash 4, short-term debt 20, long-term debt 30, equity 45. Compute ROA and ROIC for both years, and ROE for 2012 via DuPont.",
+          "steps": [
+            {
+              "title": "ROA (slide definition)",
+              "text": "Net income plus interest over total assets.",
+              "math": "2011: (47.1+9)/102 = 55.0%   2012: (54+10)/115 = 55.7%"
+            },
+            {
+              "title": "Net debt",
+              "text": "Debt minus cash.",
+              "math": "2011: 20+30−4 = 46   2012: 25+30−2 = 53"
+            },
+            {
+              "title": "ROIC",
+              "text": "After-tax EBIT over book equity plus net debt.",
+              "math": "2011: 87.5(0.6)/(45+46) = 57.7%   2012: 100(0.6)/(50+53) = 58.3%"
+            },
+            {
+              "title": "DuPont 2012",
+              "text": "Net margin × asset turnover × equity multiplier.",
+              "math": "(54/500)(500/115)(115/50) = 0.108 × 4.35 × 2.30 = 1.08"
+            },
+            {
+              "title": "Check",
+              "text": "Sales and total assets cancel, leaving NI / book equity.",
+              "math": "54/50 = 108%"
+            }
+          ],
+          "answer": "ROA 55.0% → **55.7%**, ROIC 57.7% → **58.3%**: both \"improved slightly, indicating a more efficient use of its assets\" (slide). 2012 ROE = **108%**. The textbook figures are extreme, but the arithmetic is what counts."
+        }
+      ],
+      "pitfalls": [
+        "Net income is **not** cash flow. Valuation (NPV) discounts future **cash flows**; never discount net income.",
+        "Depreciation gets **added back** on the cash flow statement: it was subtracted to get NI, but no cash left.",
+        "Working capital signs: an **increase** in receivables or inventory **reduces** operating cash; an **increase** in payables **adds** to it. Flipping these is the classic error.",
+        "Dividends are a **financing** activity (slides 26 and 28). On Sep 30 he once said dividends fall under \"cash from investing\"; that was a slip, since the slide he was showing lists them under financing.",
+        "Book equity can be negative (liabilities > assets); market cap cannot.",
+        "Market-to-book is **market over book**. Inverting it (book / market) gives a number below 1 for most firms.",
+        "A high share price does not mean a stock is \"expensive\". Berkshire at about $751,000 a share is among the cheapest on P/E (about 12).",
+        "A positive change in cash can be borrowed money (Global Conglomerate's $24.9M loan). Check which section it came from.",
+        "Inventory days and AP days divide by **daily cost of sales**; AR days divides by **daily sales**. Using sales for inventory understates the days.",
+        "Debt ratios use **total debt** (short-term + long-term debt), not total liabilities: accounts payable is not debt.",
+        "The quick ratio leaves out **inventory** (and other current assets); the cash ratio keeps only cash.",
+        "ROA on his slide is **(NI + interest) / total assets**, not NI / total assets.",
+        "P/E = price / **EPS** (or market cap / NI). Don't divide price by total net income, and E/P is the inverse.",
+        "Dilution: with earnings and price unchanged, more shares means lower EPS and a **higher** P/E.",
+        "A high ROE can come from leverage (equity multiplier) rather than a better business. Take it apart with DuPont.",
+        "One ratio is never the answer: compare over time and against similar firms."
+      ],
+      "quotes": [
+        {
+          "date": "2026-09-28",
+          "quote": "And you can have income without cash flow or even negative cash flow. And that's not necessarily good or bad.",
+          "why": "The earnings-vs-cash distinction is the main thing he wanted from Chapter 2, and the reason valuation uses cash flow."
+        },
+        {
+          "date": "2026-09-28",
+          "quote": "When you go to the store, you pay cash. You don't pay in profits or income.",
+          "why": "His one-line reason why NPV discounts cash flows, not income."
+        },
+        {
+          "date": "2026-09-30",
+          "quote": "So it's the perfect example of the difference between net income and cash flow.",
+          "why": "Said of adding depreciation back on the cash flow statement. An adjustment question is the natural simple Chapter 2 question."
+        },
+        {
+          "date": "2026-09-30",
+          "quote": "Expensive is relative to how much price you're paying for earnings.",
+          "why": "Share price alone tells you nothing about cheap or expensive. Berkshire is about $751,000 a share at a P/E near 12."
+        },
+        {
+          "date": "2026-09-30",
+          "quote": "You're not going to have to memorize all those.",
+          "why": "Said of the 40 to 50 ratios. Put Table 2.4 on the notes sheet instead of memorizing."
+        },
+        {
+          "date": "2026-09-30",
+          "quote": "I do know that it dropped in half in one year.",
+          "why": "Read ratios as trends: Rylan's cash ratio, 15% to 6%, which he called a possible red flag."
+        }
+      ],
+      "checks": [
+        {
+          "type": "mcq",
+          "id": "ch02-check-cfo",
+          "q": "A firm has net income of $200,000 and depreciation of $15,000. Accounts receivable rose by $40,000; nothing else on the balance sheet changed. What is cash from operating activities?",
+          "options": [
+            "$255,000",
+            "$175,000",
+            "$160,000",
+            "$215,000",
+            "$145,000"
+          ],
+          "answer": 1,
+          "why": "CFO = 200 + 15 − 40 = $175,000. $255,000 adds the receivables increase (wrong sign); $160,000 forgets to add back depreciation; $215,000 ignores receivables; $145,000 subtracts depreciation instead of adding it back."
+        },
+        {
+          "type": "mcq",
+          "id": "ch02-check-mb",
+          "q": "A firm reports total assets of $340M and total liabilities of $260M. It has 20 million shares outstanding at $9.00. What is its market-to-book ratio?",
+          "options": [
+            "0.44",
+            "0.53",
+            "0.69",
+            "2.25",
+            "4.25"
+          ],
+          "answer": 3,
+          "why": "Book equity = 340 − 260 = $80M. Market cap = 9 × 20M = $180M. M/B = 180/80 = 2.25. 0.44 is book/market (inverted); 0.53 divides market cap by total assets and 0.69 by total liabilities; 4.25 is assets/book equity."
+        },
+        {
+          "type": "mcq",
+          "id": "ch02-check-dividends",
+          "q": "On the statement of cash flows, where does a $2-per-share dividend paid to shareholders appear?",
+          "options": [
+            "Operating activities",
+            "Investing activities",
+            "Financing activities",
+            "It is not on the cash flow statement",
+            "As an expense above net income"
+          ],
+          "answer": 2,
+          "why": "Dividends are a financing activity (slides 26 and 28), alongside borrowing and repaying loans. They are not an expense on the income statement. In lecture he once called dividends \"cash from investing\"; the slide on screen put them under financing."
+        },
+        {
+          "type": "mcq",
+          "id": "ch02-check-pe",
+          "q": "A company earned net income of $90M and has 30 million shares outstanding trading at $54. What is its P/E ratio?",
+          "options": [
+            "3.0",
+            "0.056",
+            "1.67",
+            "0.60",
+            "18.0"
+          ],
+          "answer": 4,
+          "why": "EPS = 90/30 = $3.00. P/E = 54/3 = 18. 3.0 is EPS itself; 0.056 is E/P; 1.67 is NI/price in millions; 0.60 is price over NI in millions."
+        },
+        {
+          "type": "mcq",
+          "id": "ch02-check-de",
+          "q": "A firm has accounts payable of $20M, short-term debt of $15M, long-term debt of $45M and book equity of $75M. What is its debt-equity ratio?",
+          "options": [
+            "0.80",
+            "1.07",
+            "0.44",
+            "0.60",
+            "1.25"
+          ],
+          "answer": 0,
+          "why": "Total debt = 15 + 45 = $60M (payables are not debt). D/E = 60/75 = 0.80. 1.07 counts payables as debt (80/75); 0.44 is debt-to-capital (60/135); 0.60 uses long-term debt only; 1.25 inverts the ratio."
+        },
+        {
+          "type": "mcq",
+          "id": "ch02-check-invdays",
+          "q": "A retailer holds $6M of inventory. Annual sales are $109.5M and annual cost of sales is $73M. What are its inventory days?",
+          "options": [
+            "20 days",
+            "30 days",
+            "12.2 days",
+            "45 days",
+            "0.08 days"
+          ],
+          "answer": 1,
+          "why": "Inventory days = 6 / (73/365) = 6 / 0.2 = 30 days. Using sales gives 20 days (wrong denominator). 12.2 is the inventory turnover (73/6), not days; 0.08 is 1/turnover; 45 days would need daily COGS of about $0.13M."
+        }
+      ]
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "ch02-q1",
+      "sectionIds": [
+        "ch02-financial-statements"
+      ],
+      "title": "Food truck: operating cash flow from net income (not worked in class)",
+      "setup": "A food-truck company reports net income of $80,000 for the year. Depreciation on the trucks was $30,000. During the year accounts receivable (catering clients who haven't paid yet) rose by $25,000, accounts payable to suppliers rose by $10,000, and inventory rose by $5,000. Illustrative numbers. Pick the closest answer.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is cash from operating activities?\n\n(A) $150,000  (B) $130,000  (C) $90,000  (D) $60,000  (E) $30,000",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Start at net income and adjust to cash. Add back depreciation (non-cash): 80,000 + 30,000 = 110,000. Receivables rose, so cash not collected: −25,000. Payables rose, so cash not yet paid: +10,000. Inventory rose, so cash spent on stock: −5,000. CFO = 80,000 + 30,000 − 25,000 + 10,000 − 5,000 = **$90,000**. Distractors: $150,000 adds every change; $130,000 flips the three working-capital signs; $60,000 forgets the depreciation add-back; $30,000 subtracts depreciation. **(C)**"
+      ],
+      "rubric": [
+        "Starts from net income, not sales",
+        "Adds depreciation back",
+        "Subtracts the increase in AR and in inventory, adds the increase in AP",
+        "Arrives at $90,000 and picks (C)"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ch02-q2",
+      "sectionIds": [
+        "ch02-financial-statements"
+      ],
+      "title": "Book vs market, P/E and dilution",
+      "setup": "A firm has total assets of $2.4 billion and total liabilities of $1.5 billion. It has 50 million shares outstanding trading at $36, and it earned net income of $150 million. Illustrative numbers. Pick the closest answer for each part.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the firm's market-to-book ratio?\n\n(A) 0.50  (B) 0.75  (C) 1.20  (D) 2.00  (E) 2.67",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "What is the firm's P/E ratio?\n\n(A) 3.0  (B) 0.083  (C) 12.0  (D) 0.24  (E) 6.0",
+          "points": 1
+        },
+        {
+          "label": "(c)",
+          "prompt": "The firm issues 25 million new shares. Net income and the share price do not change. What is the new P/E ratio?\n\n(A) 8.0  (B) 12.0  (C) 24.0  (D) 2.0  (E) 18.0",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Book equity = assets − liabilities = 2.4 − 1.5 = $0.9B. Market value = $36 × 50M = $1.8B. M/B = 1.8 / 0.9 = **2.00**. (A) inverts the ratio; (B) divides market cap by total assets; (C) divides by total liabilities; (E) is assets / book equity. **(D)**",
+        "EPS = NI / shares = 150M / 50M = $3.00. P/E = 36 / 3 = **12.0** (same as market cap / NI = 1.8B / 150M). (A) is EPS; (B) is E/P; (D) divides price by NI in millions; (E) uses book equity instead of market cap (0.9B / 150M). **(C)**",
+        "New shares = 75M, so EPS = 150 / 75 = $2.00. P/E = 36 / 2 = **18.0**. Dilution lowers EPS, so with the price fixed the P/E rises. (A) moves the P/E the wrong way; (B) ignores the dilution; (C) treats it as a doubling of shares; (D) is the new EPS. **(E)**"
+      ],
+      "rubric": [
+        "(a) Book equity = assets − liabilities; market cap = price × shares; ratio is market over book",
+        "(b) EPS = NI / shares, then price / EPS",
+        "(c) Recomputes EPS on the larger share count and sees P/E rise"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ch02-q3",
+      "sectionIds": [
+        "ch02-financial-statements"
+      ],
+      "title": "Bike retailer: liquidity, inventory days and leverage (not worked in class)",
+      "setup": "A bike retailer's latest statements ($ million): cash 0.6, short-term investments 0.4, accounts receivable 1.0, inventory 3.0, current liabilities 2.5 (of which accounts payable 1.6 and short-term debt 0.9), long-term debt 4.1, book equity 6.25. Annual sales were 14.6 and annual cost of goods sold was 9.125. Use a 365-day year. Illustrative numbers. Pick the closest answer for each part.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is the quick ratio?\n\n(A) 2.00  (B) 0.80  (C) 0.24  (D) 1.60  (E) 1.25",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "How many inventory days does the retailer hold?\n\n(A) 75 days  (B) 3.0 days  (C) 120 days  (D) 0.33 days  (E) 160 days",
+          "points": 1
+        },
+        {
+          "label": "(c)",
+          "prompt": "What is the debt-equity ratio?\n\n(A) 1.06  (B) 0.44  (C) 0.66  (D) 1.25  (E) 0.80",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Quick ratio = (cash + short-term investments + AR) / current liabilities = (0.6 + 0.4 + 1.0) / 2.5 = 2.0 / 2.5 = **0.80**. (A) is the current ratio (inventory included: 5.0/2.5); (C) is the cash ratio; (D) swaps AR for inventory; (E) inverts the ratio. **(B)**",
+        "Average daily cost of sales = 9.125 / 365 = 0.025. Inventory days = 3.0 / 0.025 = **120 days**. (A) uses daily sales (14.6/365 = 0.04) instead of cost of sales; (B) is the turnover (9.125/3.0 ≈ 3.0x), not days; (D) inverts the turnover; (E) puts inventory plus receivables over daily COGS (4.0/0.025). A bike shop holding about four months of stock is plausible, and it is his coffee-cup trade-off: enough not to run out, not so much it sits unsold. **(C)**",
+        "Total debt = short-term debt + long-term debt = 0.9 + 4.1 = 5.0 (accounts payable is not debt). D/E = 5.0 / 6.25 = **0.80**. (A) counts payables as debt (6.6/6.25); (B) is debt-to-capital (5.0/11.25); (C) uses long-term debt only; (D) inverts the ratio. **(E)**"
+      ],
+      "rubric": [
+        "(a) Quick ratio excludes inventory; denominator is current liabilities",
+        "(b) Inventory days uses daily cost of goods sold, not daily sales",
+        "(c) Total debt = short-term + long-term debt, excluding accounts payable; divides by book equity"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "ch02-q4",
+      "sectionIds": [
+        "ch02-financial-statements"
+      ],
+      "title": "Income statement to EPS to change in cash (not worked in class)",
+      "setup": "A firm reports ($ million): sales 800, cost of sales 500, SG&A 120, depreciation and amortization 40, interest expense 30. The tax rate is 25% of pre-tax income, and 20 million shares are outstanding. During the year accounts receivable rose by 15, capital expenditures were 60, dividends were 10 and new borrowing was 50; nothing else changed. Illustrative numbers. Pick the closest answer for each part.",
+      "parts": [
+        {
+          "label": "(a)",
+          "prompt": "What is EPS?\n\n(A) $5.50  (B) $7.00  (C) $4.13  (D) $5.25  (E) $10.13",
+          "points": 1
+        },
+        {
+          "label": "(b)",
+          "prompt": "What is cash from operating activities?\n\n(A) $82.5M  (B) $137.5M  (C) $67.5M  (D) $107.5M  (E) $27.5M",
+          "points": 1
+        },
+        {
+          "label": "(c)",
+          "prompt": "What is the change in cash?\n\n(A) $47.5M  (B) $97.5M  (C) $107.5M  (D) $37.5M  (E) $87.5M",
+          "points": 1
+        }
+      ],
+      "solutions": [
+        "Walk down from sales: 800 - 500 = 300 gross profit; 300 - 120 - 40 = 140 operating income = EBIT; 140 - 30 = 110 pre-tax income; tax 0.25 x 110 = 27.5; net income = 82.5. EPS = 82.5 / 20 = **$4.125, about $4.13**. (A) is pre-tax income per share (110/20); (B) is EBIT per share (140/20); (D) taxes EBIT instead of pre-tax income (140 x 0.75 / 20); (E) skips SG&A and D&A ((300 - 30) x 0.75 / 20). **(C)**",
+        "Start at net income and adjust to cash: 82.5 + 40 (depreciation, non-cash) - 15 (receivables rose, cash not yet collected) = **107.5**. (A) is net income alone; (B) adds the receivables increase instead of subtracting it; (C) forgets the depreciation add-back (82.5 - 15); (E) subtracts depreciation instead of adding it (82.5 - 40 - 15). **(D)**",
+        "Investing = -60 (capital expenditures). Financing = -10 (dividends) + 50 (borrowing) = +40. Change in cash = 107.5 - 60 + 40 = **87.5**. (A) leaves out financing (107.5 - 60); (B) leaves out the dividend (107.5 - 60 + 50); (C) is operating cash flow only; (D) leaves out the new borrowing (107.5 - 60 - 10). **(E)**"
+      ],
+      "rubric": [
+        "(a) Walks the income statement in order: gross profit, operating income/EBIT, pre-tax, tax, net income, then divides by shares",
+        "(b) Adds depreciation back and subtracts the increase in receivables",
+        "(c) Dividends and borrowing are financing; capex is investing; sums the three sections"
+      ],
+      "difficulty": 3
+    }
+  ],
+  "flashcards": [
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Which statement is a snapshot at one date?",
+      "back": "The balance sheet. The income statement and cash flow statement cover a period."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Balance sheet identity and book equity",
+      "back": "Assets = Liabilities + Stockholders' equity. Book equity = assets - liabilities (can be negative). Market cap = price x shares (cannot be)."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Why value with cash flow, not net income?",
+      "back": "Income is accounting (depreciation, credit sales); you pay with cash. You can have income without cash flow, or the reverse."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Operating cash flow from net income",
+      "back": "NI + depreciation (non-cash) - increase in AR + increase in AP - increase in inventory. Dividends and borrowing are financing, capex is investing."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Market-to-book",
+      "back": "Market value of equity / book value of equity. Low: value stock; high: growth stock."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "P/E and dilution",
+      "back": "P/E = price / EPS = market cap / NI. Issue more shares with the same NI and price: EPS falls, P/E rises."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "Quick vs cash ratio; days ratios",
+      "back": "Quick = (cash + ST investments + AR)/CL; cash = cash/CL. AR days over daily sales; inventory and AP days over daily cost of sales."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "front": "DuPont, debt-equity",
+      "back": "ROE = (NI/Sales)(Sales/TA)(TA/Equity). D/E = (short-term + long-term debt)/equity, not accounts payable."
+    }
+  ],
+  "selfCheck": [
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can say which statement is a snapshot and which cover a period, and how net income and the change in cash link the three."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can walk an income statement from total sales to net income and compute EPS."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can get operating cash flow from net income with the right sign on depreciation and on changes in AR, AP and inventory, and sort items into operating, investing and financing."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can compute book equity, market cap, market-to-book and P/E, and say what dilution does to EPS and P/E."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can compute current, quick and cash ratios, AR and inventory days (right denominator) and debt-equity (total debt, not payables)."
+    },
+    {
+      "sectionId": "ch02-financial-statements",
+      "item": "I can break ROE into margin x turnover x equity multiplier and explain why NPV uses cash flow rather than net income."
+    }
+  ],
+  "notesSheet": [
+    {
+      "heading": "Ch 2 statements (simple Qs only)",
+      "lines": [
+        "A = L + E. Book E = A − L (can be < 0). Mkt cap = P × shares (≥ 0). M/B = mkt/book: low = value, high = growth",
+        "NWC = CA − CL (current = within 12 mo)",
+        "IS: Sales − COGS = GP; − SG&A − R&D − D&A = Op inc; ± other = EBIT; − int = pretax; − tax = NI. EPS = NI/shares",
+        "CFO = NI + D&A − ΔAR + ΔAP − ΔInv. ΔCash = CFO + CFI + CFF = Δ cash on balance sheet",
+        "Investing: capex, securities, acquisitions. Financing: loans, stock, DIVIDENDS",
+        "Deprec 27.5 yr: 275k → 10k/yr. Non-cash: lowers NI and tax, add back",
+        "TRAP: value = PV of CASH flows, never NI. AR or inventory up = less cash"
+      ]
+    },
+    {
+      "heading": "Ch 2 ratios (copy Table 2.4; these are the ones he used)",
+      "lines": [
+        "P/E = P/EPS = mkt cap/NI. Price = EPS × P/E. Dilution: more shares → EPS down → P/E up",
+        "Margins over Sales: gross, op, EBIT, net. Liquidity over CL: current CA; quick (cash + STI + AR); cash",
+        "AR days = AR/(Sales/365). Inv days = Inv/(COGS/365). AP days = AP/(COGS/365). Days = 365/turnover",
+        "D/E = (STD + LTD)/E; D/Cap = D/(D + E). NOT accounts payable",
+        "ROE = NI/BV E. ROA = (NI + int)/TA. ROIC = EBIT(1 − t)/(BV E + debt − cash)",
+        "DuPont ROE = (NI/S)(S/TA)(TA/E). EV = mkt equity + debt − cash; EV/EBIT, EV/Sales"
+      ]
+    }
+  ]
+}
