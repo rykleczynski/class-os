@@ -1,0 +1,882 @@
+{
+ "sections": [
+  {
+   "id": "ch09-stock-valuation",
+   "title": "Chapter 9: Valuing stocks (discounted free cash flow, enterprise value, comparables)",
+   "lectures": [
+    "2026-11-02"
+   ],
+   "weight": "high",
+   "weightWhy": "The Dec 1 'Notes for Final Exam' says the final is a 2-hour, all-multiple-choice exam of about 35-40 questions, comprehensive through Ch 13, with roughly 60-70%+ of questions based on material after the midterm. Ch 9 was taught after the midterm (Nov 4) and the professor said the discounted free cash flow model is the one he wants to go deep on; it matches Lab 2 and ties Ch 4's growing perpetuity, Ch 8's free cash flow and the enterprise-value-to-price bridge into one multiple-choice-friendly calculation. Not examined (Nov 4): dividend discount model calculations, WACC detail, efficient markets; the DDM concept, comparables and the limits of each method are fair game.",
+   "summary": "**Chapter 9 turns Chapter 8's free cash flows into a share price.** The professor framed Chapters 8 and 9 together as \"how we're evaluating companies and estimating a stock price for a given company\", the move from time-value mathematics to real companies. Taught in the second half of Nov 4 (and finished from the slides); the Dec 1 final-exam note says about 60-70%+ of the final is post-midterm material, and this chapter is in that block.\n\n**Scope decisions from Nov 4.** (1) **Dividend discount model (DDM): concept only, no calculations**: \"It's called the dividend discount model. None of that will be on the exam.\" (2) **WACC detail is beyond this course**; just use the discount rate you are given. (3) **Efficient markets hypothesis: not tested now**; revisited with portfolio theory. (4) The focus is the **discounted free cash flow (DCF) model** and **comparables**, matching Lab 2.\n\n**The DDM, concept only.** A stock's value is the present value of what it pays you: dividends (and the sale price). It is the same time-value idea as everything else, with dividends as the cash flows; with constant dividend growth the stream is a growing perpetuity, and you already know how to value one, but the calculations are not examined. What you do need: \"the concept of dividends to be treated as cash flows and therefore valuated\" and **why dividends exist**. A CEO has options (reinvest, buy a competitor, divest, pay a bonus); when the firm is \"out of positive NPV ways to spend your money, and you still have some leftover\", it pays dividends. Cutting a dividend to reinvest raises the share price **if and only if** the new investments have NPV > 0. Mature firms tend to pay dividends (a few percent of the share price; $2-3 a year on a $100 stock is his rule of thumb), high-growth firms like NVIDIA tend not to. How value is created is \"the fundamental question of capitalism\": invest in positive-NPV projects. Forecasting dividend growth is very uncertain; small changes in g move the price a lot.\n\n**The discounted free cash flow model (the core).** Use the same FCF as Ch 8: FCF = NI + depreciation - capex - increase in NWC (slide form: EBIT x (1 - tau) + depreciation - capex - increase in NWC). **Enterprise value** V0 is \"the dollar amount to buy a company outright\": pay all the shareholders (market value of equity = share price x shares), pay off all debt (bank loans and bonds, at market price), and you also get the firm's cash, so **EV = market value of equity + debt - cash**. EV is also the present value of the firm's future free cash flows. Solve for the stock: **P0 = (V0 + Cash - Debt) / Shares outstanding**. The model: **V0 = FCF1/(1+r) + ... + FCF_N/(1+r)^N + V_N/(1+r)^N**, where the **terminal value V_N = FCF_(N+1)/(r - g) = FCF_N x (1 + g)/(r - g)** treats the mature firm as a growing perpetuity; the explicit years are the stretch you can forecast, the terminal value is \"a massive approximation\". Discount the terminal value from year N back to today: \"the end is not the end of the story\". The cutoff year is your choice if you stay self-consistent; if the exam names a year, use it. His 10-year example: apply the formula at year 10, then discount by (1 + r)^10. The terminal value is usually most of the value (86% in the illustrative example below).\n\n**Discount rate.** The slides call it r_WACC (the weighted average of the risk of equity and debt cash flows); with no debt it is the equity rate r_E, and for now the slides use r_E. He will not go into WACC here. Treat R as given.\n\n**Connection to capital budgeting.** The firm's FCF is the sum of the FCF from its current and future projects, so EV is the total NPV of its projects. To maximise the share price, accept positive-NPV projects and reject the rest: \"simple, so simple, and true, but oftentimes it's not followed.\"\n\n**Comparables.** Value a firm relative to similar firms instead of from its cash flows (\"you do not value cash flows directly\"). Companies differ in size, so scale with a **valuation multiple**, a ratio of firm value to a scale measure. The best known is **P/E = share price / earnings per share**: \"what is the price you have to pay for $1 of earnings.\" Share price alone tells you nothing (Berkshire about $860,000 a share, Coca-Cola about $100, Oracle about $120 with a P/E of 20). EV-based multiples (EV/earnings, EV/EBITDA, EV/sales) use enterprise value. Procedure: take peers' multiple, apply it to the target's earnings (or EBITDA), then for EV multiples convert back to price with the same EV-to-share-price bridge. **Limits:** (a) comps only rank a firm within its group, so a whole overvalued industry (internet stocks in 1999, housing 2006) is invisible; the cheapest dot-com stock was still overvalued; (b) many firms have no earnings (many AI companies), so P/E is undefined; growth is not baked in; (c) differences in risk, growth and accounting policy are not adjusted for.\n\n**Practical guidance (Nov 4).** No single technique gives the answer; use several, and when they agree your confidence rises (his slide shows one stock, KCP, valued six ways as overlapping ranges around about $25 a share). Focus on what drives free cash flow, keep track of assumptions (\"what if they're wrong?\"), run sensitivity analysis, know what the other methods say, and avoid accounting illusions. The valuation link: **cash flows, cost of capital and share price**, and given any two you can infer the third.\n\n**Source note.** Built from the Nov 4 recording (second half), every slide of Chapter 9 and the Dec 1 exam note. The slide deck also contains DDM calculation examples (GE, Bruin), changing-growth DDM, total payout and efficient-market material; per the Nov 4 decisions those are not examined and are only summarised here. Nov 4 is not yet a listed lecture date, so this section is tagged to Nov 2, the nearest listed lecture.",
+   "concepts": [
+    {
+     "term": "Law of One Price value of a stock",
+     "definition": "A stock is worth the present value of the cash flows it gives you (dividends plus the sale price), discounted at the equity cost of capital for its risk. If price is below this, buyers rush in; if above, sellers push it down."
+    },
+    {
+     "term": "Total return",
+     "definition": "Dividend yield plus capital gain rate: (Div1 + P1 - P0) / P0. Concept: a stock's return comes from dividends and price appreciation."
+    },
+    {
+     "term": "Dividend discount model (concept only)",
+     "definition": "Values a stock as the PV of its dividends. With constant dividend growth the dividends form a growing perpetuity. Know the idea; calculations are NOT on the exam."
+    },
+    {
+     "term": "Why firms pay dividends",
+     "definition": "When a firm has no more positive-NPV projects and cash is left over, it returns it. Mature firms pay (a few percent of price); high-growth firms reinvest. Cutting the dividend to invest raises the price only if the new investments have NPV > 0."
+    },
+    {
+     "term": "Retention rate",
+     "definition": "The fraction of earnings the firm reinvests rather than pays out. More retention can grow earnings, but only positive-NPV reinvestment creates value."
+    },
+    {
+     "term": "Market value of equity",
+     "definition": "Share price x shares outstanding: what it costs to buy all the shares."
+    },
+    {
+     "term": "Enterprise value (V0)",
+     "definition": "The cost to buy 100% of the firm: market value of equity + debt - cash. Also the present value of the firm's future free cash flows, i.e. the total NPV of its projects."
+    },
+    {
+     "term": "Net debt bridge",
+     "definition": "From V0 to price: equity value = V0 + Cash - Debt; P0 = (V0 + Cash - Debt) / Shares outstanding."
+    },
+    {
+     "term": "Discounted free cash flow (DCF) model",
+     "definition": "Forecast FCF for the years you can, add a terminal value, discount all to today at the discount rate to get V0, then convert to a share price. Also called DCF or FCF model; the method of Lab 2."
+    },
+    {
+     "term": "Free cash flow (firm)",
+     "definition": "EBIT x (1 - tau) + depreciation - capex - increase in NWC (the same as NI + dep - capex - increase in NWC when interest is ignored). Net investment = capex - depreciation."
+    },
+    {
+     "term": "Terminal (continuation) value",
+     "definition": "V_N = FCF_(N+1)/(r - g) = FCF_N x (1 + g)/(r - g): a growing perpetuity standing at year N, then discounted by (1 + r)^N. A big approximation, usually most of V0."
+    },
+    {
+     "term": "Discount rate (WACC, r_E)",
+     "definition": "r_WACC weights the risk of equity and debt cash flows; with no debt it equals r_E (equity). Detail is beyond the course: use the rate given."
+    },
+    {
+     "term": "Comparables (comps)",
+     "definition": "Estimate value from similar firms' multiples, without valuing the firm's cash flows directly."
+    },
+    {
+     "term": "Valuation multiple",
+     "definition": "A ratio of firm value to a measure of scale or cash flow: P/E, EV/earnings, EV/EBITDA, EV/sales, price/book."
+    },
+    {
+     "term": "P/E ratio",
+     "definition": "Share price / earnings per share: the price paid for $1 of earnings. Undefined for firms with no earnings."
+    },
+    {
+     "term": "Limits of comps",
+     "definition": "Cannot detect an overvalued industry (internet 1999, housing 2006); undefined without earnings; ignores growth, risk and accounting differences; only relative value."
+    },
+    {
+     "term": "Use several methods",
+     "definition": "No single technique is the answer. When P/E, EV multiples and DCF agree, confidence rises; keep track of assumptions and run sensitivity analysis."
+    },
+    {
+     "term": "Awareness only: efficient markets",
+     "definition": "Prices reflect public information quickly. Slides cover it as backup; not tested now, revisited with portfolio theory."
+    }
+   ],
+   "formulas": [
+    {
+     "name": "Enterprise value",
+     "expr": "EV = V0 = Market value of equity + Debt - Cash",
+     "meaning": "Market value of equity = P0 x shares outstanding. Debt at market value (bank loans, bonds). Cash is subtracted because buying the firm also buys its cash."
+    },
+    {
+     "name": "Share price from enterprise value (eq. 9.22)",
+     "expr": "P0 = (V0 + Cash - Debt) / Shares outstanding",
+     "meaning": "V0 = DCF value. Add cash, subtract debt to get equity, divide by shares. Illustrative: (1,078.3 + 80 - 200)/40 = 23.96."
+    },
+    {
+     "name": "Discounted free cash flow model",
+     "expr": "V0 = FCF1/(1+r) + FCF2/(1+r)^2 + ... + FCF_N/(1+r)^N + V_N/(1+r)^N",
+     "meaning": "FCF_t = firm free cash flow in year t, r = discount rate (WACC, or r_E with no debt; given), V_N = terminal value at year N."
+    },
+    {
+     "name": "Terminal value, constant growth",
+     "expr": "V_N = FCF_(N+1)/(r - g) = FCF_N x (1 + g)/(r - g)",
+     "meaning": "g = long-run FCF growth, r > g. The first cash flow of the perpetuity is in year N+1, and the value stands at year N."
+    },
+    {
+     "name": "Firm free cash flow",
+     "expr": "FCF = EBIT x (1 - tau) + Depreciation - CapEx - Increase in NWC",
+     "meaning": "tau = tax rate. Same as Chapter 8's NI + Dep - CapEx - change in NWC when interest is ignored."
+    },
+    {
+     "name": "P/E multiple",
+     "expr": "P/E = Price per share / Earnings per share;  implied price = peer P/E x target EPS",
+     "meaning": "Use the peers' average (or median) P/E on the target's EPS."
+    },
+    {
+     "name": "EV multiple route",
+     "expr": "Implied EV = peer EV/EBITDA x target EBITDA;  P0 = (Implied EV - Debt + Cash)/Shares",
+     "meaning": "Convert EV back to equity with the same bridge. EBITDA = earnings before interest, tax, depreciation and amortisation."
+    },
+    {
+     "name": "Total return (concept)",
+     "expr": "Total return = Dividend yield + Capital gain rate",
+     "meaning": "Dividend yield = Div1/P0; capital gain rate = (P1 - P0)/P0."
+    }
+   ],
+   "blocks": [
+    {
+     "type": "stepper",
+     "id": "ch09-stock-valuation-dcf-stepper",
+     "title": "From free cash flows to a share price (illustrative firm, $M)",
+     "frames": [
+      {
+       "title": "Forecast and choose the cutoff",
+       "text": "FCF of 50, 60, 70 in years 1-3; from year 4 growth is 3% forever. Discount rate 9%. Debt 200, cash 80, 40M shares. All numbers are illustrative, not from the course.",
+       "math": "FCF1 = 50, FCF2 = 60, FCF3 = 70, g = 3%, r = 9%"
+      },
+      {
+       "title": "Present value of the explicit years",
+       "text": "Each flow gets its own exponent.",
+       "math": "50/1.09 + 60/1.09^2 + 70/1.09^3 = 45.87 + 50.50 + 54.05 = 150.43"
+      },
+      {
+       "title": "Terminal value at year 3",
+       "text": "First perpetuity cash flow is FCF4 = 70 x 1.03.",
+       "math": "V3 = 70 x 1.03 / (0.09 - 0.03) = 72.1/0.06 = 1,201.67"
+      },
+      {
+       "title": "Discount it to today",
+       "text": "The terminal value stands at year 3, so divide by 1.09^3.",
+       "math": "1,201.67 / 1.295029 = 927.91"
+      },
+      {
+       "title": "Enterprise value",
+       "text": "Sum of the two pieces. The terminal value is 86% of it.",
+       "math": "V0 = 150.43 + 927.91 = 1,078.33"
+      },
+      {
+       "title": "Bridge to the share price",
+       "text": "Add cash, subtract debt, divide by shares.",
+       "math": "P0 = (1,078.33 + 80 - 200) / 40 = 958.33 / 40 = 23.96"
+      }
+     ]
+    },
+    {
+     "type": "slider",
+     "id": "ch09-stock-valuation-price-slider",
+     "title": "Illustrative share price as the discount rate and long-run growth move",
+     "formula": "(50/(1+r/100) + 60/(1+r/100)^2 + 70/(1+r/100)^3 + 70*(1+g/100)/(r/100-g/100)/(1+r/100)^3 + 80 - 200)/40",
+     "vars": [
+      {
+       "name": "r",
+       "label": "Discount rate r",
+       "min": 7,
+       "max": 14,
+       "step": 0.5,
+       "default": 9,
+       "unit": "%"
+      },
+      {
+       "name": "g",
+       "label": "Long-run growth g",
+       "min": 0,
+       "max": 6,
+       "step": 0.5,
+       "default": 3,
+       "unit": "%"
+      }
+     ],
+     "output": {
+      "label": "P0",
+      "format": "currency",
+      "decimals": 2
+     },
+     "plot": {
+      "x": "g",
+      "range": [
+       0,
+       6
+      ],
+      "yLabel": "Share price ($)"
+     },
+     "caption": "Defaults reproduce $23.96. At r = 9% g = 0% gives $15.78 and g = 6% gives $48.51: the same company, wildly different prices. This is the professor's point that tiny changes in assumptions move the answer a lot, so run sensitivity analysis."
+    },
+    {
+     "type": "timeline",
+     "id": "ch09-stock-valuation-tv-timeline",
+     "title": "Where the terminal value sits (illustrative firm, $M)",
+     "events": [
+      {
+       "when": "Year 1",
+       "title": "FCF",
+       "amount": 50000000
+      },
+      {
+       "when": "Year 2",
+       "title": "FCF",
+       "amount": 60000000
+      },
+      {
+       "when": "Year 3",
+       "title": "FCF",
+       "detail": "Last explicit year",
+       "amount": 70000000
+      },
+      {
+       "when": "Year 3 (value)",
+       "title": "Terminal value V3",
+       "detail": "70 x 1.03 / 0.06: the value of year 4 onward, standing at year 3",
+       "amount": 1201670000
+      }
+     ],
+     "caption": "Red circle (forecast) then blue circle (growing perpetuity) from his schematic: stand in year N, first perpetuity cash flow in N+1, then discount V_N by (1 + r)^N."
+    },
+    {
+     "type": "chart",
+     "id": "ch09-stock-valuation-pe-chart",
+     "kind": "bar",
+     "title": "P/E ratios in the footwear industry (Table 9.1, January 2006)",
+     "data": [
+      {
+       "ticker": "KCP",
+       "P/E": 16.21
+      },
+      {
+       "ticker": "NKE",
+       "P/E": 16.64
+      },
+      {
+       "ticker": "PMMAY",
+       "P/E": 14.99
+      },
+      {
+       "ticker": "RBK",
+       "P/E": 14.91
+      },
+      {
+       "ticker": "WWW",
+       "P/E": 17.42
+      },
+      {
+       "ticker": "BWS",
+       "P/E": 22.62
+      },
+      {
+       "ticker": "SKX",
+       "P/E": 17.63
+      },
+      {
+       "ticker": "SRR",
+       "P/E": 20.72
+      },
+      {
+       "ticker": "DECK",
+       "P/E": 13.32
+      },
+      {
+       "ticker": "WEYS",
+       "P/E": 11.97
+      },
+      {
+       "ticker": "RCKY",
+       "P/E": 8.66
+      },
+      {
+       "ticker": "DFZ",
+       "P/E": 9.2
+      },
+      {
+       "ticker": "BOOT",
+       "P/E": 12.09
+      }
+     ],
+     "x": "ticker",
+     "y": "P/E",
+     "xLabel": "Company",
+     "yLabel": "Price / earnings",
+     "caption": "Average excluding KCP is 15.01. Nike (16.64) is near the middle, Rocky Shoes and Boots lowest (8.66), Brown Shoe (BWS) highest (22.62); market caps range from $21.8B (Nike) to $62M (LaCrosse), yet P/E puts them on one scale."
+    },
+    {
+     "type": "compare",
+     "id": "ch09-stock-valuation-methods",
+     "title": "Three ways to value a stock",
+     "columns": [
+      "Dividend discount model",
+      "Discounted free cash flow",
+      "Comparables"
+     ],
+     "highlight": 1,
+     "rows": [
+      {
+       "label": "What is valued",
+       "cells": [
+        "Dividends (growing perpetuity)",
+        "Firm free cash flow, then bridge to price",
+        "Peers' multiples applied to the firm"
+       ]
+      },
+      {
+       "label": "Needs",
+       "cells": [
+        "Dividend level and growth",
+        "Forecast FCF, discount rate, g, debt, cash, shares",
+        "Peer multiples; target earnings or EBITDA"
+       ]
+      },
+      {
+       "label": "Strength",
+       "cells": [
+        "Simple, one cash flow stream",
+        "Uses the firm's own risk, growth and operations",
+        "Fast; no forecasting of cash flows"
+       ]
+      },
+      {
+       "label": "Weakness",
+       "cells": [
+        "Dividend growth very uncertain; many firms pay none",
+        "More work; terminal value is most of the value",
+        "Cannot see an overvalued industry; undefined without earnings"
+       ]
+      },
+      {
+       "label": "On the exam",
+       "cells": [
+        "Concept only, no calculations",
+        "Main focus",
+        "Concept and a simple multiple calculation"
+       ]
+      }
+     ],
+     "caption": "Professor on Nov 4: use several techniques; if they agree your confidence rises."
+    },
+    {
+     "type": "sortOrMatch",
+     "id": "ch09-stock-valuation-bridge-match",
+     "mode": "match",
+     "prompt": "In going from enterprise value V0 to a price per share, what happens to each item?",
+     "targets": [
+      "Add to V0",
+      "Subtract from V0",
+      "Divide by (not added or subtracted)"
+     ],
+     "items": [
+      {
+       "label": "Cash",
+       "target": 0
+      },
+      {
+       "label": "Debt",
+       "target": 1
+      },
+      {
+       "label": "Shares outstanding",
+       "target": 2
+      }
+     ],
+     "why": "Equity = V0 + Cash - Debt, because buying the firm buys its cash and requires paying off its debt; dividing by shares gives the price."
+    }
+   ],
+   "workedExamples": [
+    {
+     "title": "DCF to share price (illustrative firm)",
+     "prompt": "A firm's free cash flows are $50M, $60M and $70M in years 1 to 3. After year 3 they grow 3% a year forever. The discount rate is 9%. The firm has $200M of debt, $80M of cash and 40M shares outstanding. Find the enterprise value and the value per share.",
+     "steps": [
+      {
+       "title": "PV of years 1-3",
+       "text": "Discount each flow separately.",
+       "math": "50/1.09 + 60/1.1881 + 70/1.295029 = 150.43"
+      },
+      {
+       "title": "Terminal value at year 3",
+       "text": "First perpetuity cash flow is year 4 = 70 x 1.03.",
+       "math": "70 x 1.03/(0.09 - 0.03) = 1,201.67"
+      },
+      {
+       "title": "PV of the terminal value",
+       "text": "It stands at year 3, so discount three years.",
+       "math": "1,201.67/1.295029 = 927.91"
+      },
+      {
+       "title": "Enterprise value",
+       "text": "Add the two pieces.",
+       "math": "V0 = 150.43 + 927.91 = 1,078.33"
+      },
+      {
+       "title": "Equity value and price",
+       "text": "Equity = V0 + cash - debt. Divide by shares.",
+       "math": "(1,078.33 + 80 - 200)/40 = 23.96"
+      }
+     ],
+     "answer": "V0 is about **$1,078M** and the value per share is about **$23.96**. If the market price is below that, the DCF model says the stock is undervalued. The terminal value is 86% of V0, so the answer hinges on g and r."
+    },
+    {
+     "title": "Same firm, different cutoff: self-consistency (professor's timing point)",
+     "prompt": "Value the same firm but forecast year 4 explicitly (FCF4 = 70 x 1.03 = 72.10) and put the terminal value at year 4. Do you get the same enterprise value?",
+     "steps": [
+      {
+       "title": "Terminal value at year 4",
+       "text": "First perpetuity flow is FCF5 = 72.10 x 1.03.",
+       "math": "V4 = 72.10 x 1.03/0.06 = 1,237.72"
+      },
+      {
+       "title": "Discount year-4 pieces four years",
+       "text": "FCF4 and V4 both sit in year 4.",
+       "math": "(72.10 + 1,237.72)/1.09^4 = 1,309.82/1.411582 = 927.91"
+      },
+      {
+       "title": "Add the first three years",
+       "text": "Unchanged.",
+       "math": "150.43 + 927.91 = 1,078.33"
+      }
+     ],
+     "answer": "Yes: **$1,078.33M** either way. The cutoff is your choice, as the professor said, as long as the numerator year and the discount exponent move together."
+    },
+    {
+     "title": "From market data to enterprise value and a comps price (illustrative)",
+     "prompt": "A firm trades at $40 a share with 10M shares, $120M of debt and $30M of cash, and has EBITDA of $49M. Peers trade at an average EV/EBITDA of 12. (a) What is its EV and EV/EBITDA? (b) What price per share do the peers imply?",
+     "steps": [
+      {
+       "title": "Equity and EV",
+       "text": "Market value of equity then add debt and subtract cash.",
+       "math": "40 x 10 = 400;  EV = 400 + 120 - 30 = 490"
+      },
+      {
+       "title": "Its multiple",
+       "text": "Divide EV by EBITDA.",
+       "math": "490/49 = 10.0x"
+      },
+      {
+       "title": "Peer-implied EV",
+       "text": "Apply 12x to its EBITDA.",
+       "math": "12 x 49 = 588"
+      },
+      {
+       "title": "Back to a price",
+       "text": "Equity = EV - debt + cash, divide by shares.",
+       "math": "(588 - 120 + 30)/10 = 49.80"
+      }
+     ],
+     "answer": "EV is **$490M** (10.0x EBITDA). Peers imply **$49.80** a share versus $40 today: the stock looks cheap on this one multiple, which is one signal to cross-check with DCF."
+    },
+    {
+     "title": "P/E comps from the footwear table (Table 9.1)",
+     "prompt": "KCP trades at $26.75 with a P/E of 16.21. The other twelve footwear firms average a P/E of 15.01. What price does the average imply for KCP?",
+     "steps": [
+      {
+       "title": "Back out earnings per share",
+       "text": "P/E = price/EPS, so EPS = price/(P/E).",
+       "math": "26.75/16.21 = 1.65"
+      },
+      {
+       "title": "Apply the peer average",
+       "text": "Implied price = peer P/E x EPS.",
+       "math": "15.01 x 1.65 = 24.77"
+      },
+      {
+       "title": "Compare",
+       "text": "The market price exceeds the implied price.",
+       "math": "26.75 vs 24.77: about 8% above"
+      }
+     ],
+     "answer": "The peer P/E implies about **$24.77** (matching the roughly $25 in the slide's Figure 9.2), a little below the $26.75 market price. Comps only say KCP is dear *relative to its peers*; they would not reveal if the whole sector were overvalued."
+    }
+   ],
+   "pitfalls": [
+    "**Wrong direction in the bridge.** EV = equity + debt - cash, so equity = EV - debt + cash. P0 = (V0 + Cash - Debt)/Shares. Subtracting cash or adding debt is the commonest error.",
+    "**Discounting the wrong thing.** Discount free cash flow, not net income or dividends, in the DCF model; use the discount rate you are given (do not worry about WACC).",
+    "**Terminal value mistakes.** Forgetting (1 + g) in the numerator, forgetting to divide by (1 + r)^N, discounting one year too many or too few, or using r + g. The professor: 'make sure the timing makes sense'.",
+    "**Mixing EV and equity.** EV multiples give enterprise value; you must still subtract debt and add cash and divide by shares to get a price. P/E gives a price directly.",
+    "**Reading comps as proof.** A low P/E is not 'cheap' if the whole industry is in a bubble (internet 1999). Share price alone, such as Berkshire at about $860,000, says nothing.",
+    "**Spending time on out-of-scope maths.** No DDM calculations, no WACC build-up, no efficient-markets tests. The DDM concept (why dividends exist, NPV test for cutting them) is tested.",
+    "**False confidence.** One method is never the answer. A DCF is extremely sensitive to g and r; check with several methods and a sensitivity table."
+   ],
+   "quotes": [
+    {
+     "date": "2026-11-04",
+     "quote": "It's called the dividend discount model. None of that will be on the exam.",
+     "why": "Settled scope decision: no DDM calculations."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "the concept of dividends to be treated as cash flows and therefore valuated is something you need to know",
+     "why": "The concept survives even though the model is skipped."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "you're out of positive NPV ways to spend your money, and you still have some leftover. And that's when a company would normally give dividends.",
+     "why": "The key concept: why firms pay dividends."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "Enterprise value, as I mentioned in the lab, is the dollar amount to buy a company outright.",
+     "why": "Definition that produces P0 = (V0 + cash - debt)/shares."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "Price to earnings, though, tells you what is the price you have to pay for $1 of earnings.",
+     "why": "What P/E means and why it scales firms of different size."
+    },
+    {
+     "date": "2026-11-04",
+     "quote": "Probably the most important thing to do is don't rely on one single technique.",
+     "why": "Use multiple methods and sensitivity analysis."
+    }
+   ],
+   "checks": [
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-ev",
+     "q": "A firm has a market value of equity of $600M, debt of $200M and cash of $50M. What is its enterprise value?",
+     "options": [
+      "$800M",
+      "$750M",
+      "$850M",
+      "$450M",
+      "$350M"
+     ],
+     "answer": 1,
+     "why": "EV = 600 + 200 - 50 = 750. $800M forgets cash; $850M adds cash; $450M subtracts debt and adds cash (that is equity from EV in reverse); $350M subtracts both."
+    },
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-price",
+     "q": "A DCF gives enterprise value $900M. The firm has debt $300M, cash $100M and 50M shares. What is the value per share?",
+     "options": [
+      "$10.00",
+      "$18.00",
+      "$22.00",
+      "$26.00",
+      "$14.00"
+     ],
+     "answer": 4,
+     "why": "(900 + 100 - 300)/50 = 14.00. $10.00 subtracts cash; $18.00 ignores debt and cash; $22.00 adds debt and subtracts cash; $26.00 adds both."
+    },
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-which",
+     "q": "In the discounted free cash flow model, what is discounted to get the firm's enterprise value?",
+     "options": [
+      "Net income, at the cost of equity",
+      "The firm's free cash flows plus a terminal value",
+      "Dividends per share, growing at g",
+      "Book value of equity at year N",
+      "Earnings per share multiplied by the P/E ratio"
+     ],
+     "answer": 1,
+     "why": "V0 is the PV of future free cash flows plus the discounted terminal value. Net income is not cash; dividends belong to the (unexamined) DDM; book value and P/E are not discounted cash flows."
+    },
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-dividends",
+     "q": "According to the Nov 4 lecture, a firm normally pays dividends when:",
+     "options": [
+      "Its net income is positive in a given year",
+      "The CEO wants to raise the stock's price volatility",
+      "It has run out of positive-NPV projects and still has cash",
+      "Its debt exceeds its cash on the balance sheet",
+      "Its share price is above its book value per share"
+     ],
+     "answer": 2,
+     "why": "Dividends return leftover cash when no positive-NPV investments remain; cutting a dividend to invest raises the price only if the new projects have NPV > 0. Profit, volatility, leverage and price-to-book are not the criterion."
+    },
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-pe",
+     "q": "Berkshire Hathaway trades near $860,000 a share and Oracle near $120 a share. What does the P/E ratio let you do that share prices cannot?",
+     "options": [
+      "Compare what you pay for $1 of earnings across firms of different size",
+      "Compute the firm's enterprise value without debt or cash",
+      "Forecast next year's dividend growth rate directly",
+      "Replace the discount rate in a free cash flow model",
+      "Measure how much cash the firm holds relative to debt"
+     ],
+     "answer": 0,
+     "why": "P/E scales price by earnings per share so different-sized firms are comparable. It does not give EV, dividend growth, the discount rate or the cash-to-debt balance."
+    },
+    {
+     "type": "mcq",
+     "id": "ch09-stock-valuation-check-comps",
+     "q": "In 1999 you buy the internet stock with the lowest P/E in its industry. Why can it still be a poor investment?",
+     "options": [
+      "Comps only compare a firm with its group, so an overvalued industry is invisible",
+      "Low-P/E firms always have the highest debt in their industry",
+      "P/E ratios cannot be compared across firms of different size",
+      "Comps discount dividends at the cost of equity, which is too high",
+      "A DCF model would have shown the same stock as cheap"
+     ],
+     "answer": 0,
+     "why": "The professor's point: even the cheapest stock was massively overvalued because the whole industry was. P/E is a scale-free ratio, so size is not the issue; it does not discount dividends; and DCF may well have flagged it."
+    }
+   ]
+  }
+ ],
+ "practiceQuestions": [
+  {
+   "id": "ch09-q1",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "DCF value of a firm with a terminal value (new setting)",
+   "setup": "A firm's free cash flows are $30M in year 1 and $36M in year 2. After year 2 they grow 4% a year forever. The discount rate is 10%. The firm has $150M of debt, $60M of cash and 20M shares outstanding. Use year 2 as the cutoff.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the enterprise value? Pick the closest. (A) $681M (B) $57M (C) $573M (D) $526M (E) $553M",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is the value per share? Pick the closest. (A) $28.64 (B) $39.14 (C) $21.14 (D) $24.14 (E) $33.14",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Terminal value at year 2 = 36 x 1.04/(0.10 - 0.04) = 624. V0 = 30/1.1 + 36/1.21 + 624/1.21 = 27.27 + 29.75 + 515.70 = 572.73, about $573M. (A) leaves the terminal value undiscounted; (B) ignores the terminal value; (D) discounts it three years; (E) omits (1 + g). **(C)**",
+    "P0 = (572.73 + 60 - 150)/20 = 482.73/20 = 24.14. (A) ignores cash and debt (572.73/20); (B) adds debt and cash; (C) subtracts only debt; (E) uses EV - cash + debt (the wrong direction). **(D)**"
+   ],
+   "rubric": [
+    "Terminal value uses FCF2 x (1 + g)/(r - g) and is discounted two years",
+    "V0 = 572.73",
+    "Adds cash and subtracts debt, divides by shares",
+    "Picks (C) then (D)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch09-q2",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "Enterprise value and a multiples valuation (new setting)",
+   "setup": "A firm's shares trade at $25 and there are 8M shares outstanding. It has $40M of debt and $15M of cash, and EBITDA of $30M. Comparable firms trade at an average EV/EBITDA of 9.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the firm's current EV/EBITDA? Pick the closest. (A) 6.7x (B) 8.5x (C) 7.5x (D) 8.0x (E) 6.2x",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What price per share do the peers imply? Pick the closest. (A) $33.75 (B) $26.88 (C) $36.88 (D) $28.13 (E) $30.63",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Market value of equity = 25 x 8 = 200. EV = 200 + 40 - 15 = 225. EV/EBITDA = 225/30 = 7.5. (A) uses equity only; (B) adds cash too; (D) omits cash; (E) subtracts cash from equity only. **(C)**",
+    "Implied EV = 9 x 30 = 270. Equity = 270 - 40 + 15 = 245, so price = 245/8 = 30.625, about $30.63. (A) divides EV by shares; (B) subtracts cash instead of adding; (C) adds debt and subtracts cash; (D) is the firm's own EV/shares. **(E)**"
+   ],
+   "rubric": [
+    "EV = equity + debt - cash",
+    "Implied EV from the peer multiple",
+    "Converted back to equity with the bridge",
+    "Picks (C) then (E)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch09-q3",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "Dividends and NPV (concept, new setting)",
+   "setup": "A mature retailer earns $400M a year. Management's analysis shows that every investment available to it has an NPV below zero. The board is debating whether to reinvest the cash, hold it, or pay it out.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "Which course of action fits the Nov 4 lecture? (A) Pay out the leftover cash, because reinvesting in negative-NPV projects would lower the price (B) Reinvest it all, because retaining earnings always raises the growth rate and so the price (C) Cut the dividend and reinvest, because investment raises the price whatever the NPV (D) Hold it as cash forever, because dividends reduce enterprise value (E) Neither pay nor invest, because dividends are taxed",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "A firm that is out of positive-NPV projects should return the cash. Cutting a dividend raises the price only if the new investments have NPV > 0; reinvesting at negative NPV destroys value. The other choices ignore the NPV test. **(A)**"
+   ],
+   "rubric": [
+    "Dividends paid when no positive-NPV projects remain",
+    "Reinvestment helps only if NPV > 0",
+    "Picks (A)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch09-q4",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "Comps on a loss-making start-up (new setting, concept)",
+   "setup": "An analyst values a fast-growing AI start-up that currently loses money by averaging the P/E ratios of five listed software firms.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "Which criticism is strongest? (A) P/E ratios cannot be compared because share prices differ (B) Comps value cash flows directly, so they are too detailed for a start-up (C) The start-up has no earnings, so its P/E is not defined, and comps ignore its growth prospects (D) A DCF model cannot be used on a firm that loses money (E) Comps are only valid when the whole industry is undervalued",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Comps scale by earnings, so a firm without earnings has no P/E and the multiple cannot capture growth from losses (the professor's point on AI firms). (A) is wrong because P/E scales away the price level; (B) reverses what comps do; (D) is false (DCF can use negative early flows and a terminal value); (E) is not a condition for comps. **(C)**"
+   ],
+   "rubric": [
+    "No earnings means P/E undefined",
+    "Growth not captured by comps",
+    "Picks (C)"
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch09-q5",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "Terminal value timing (new numbers)",
+   "setup": "A firm's free cash flow in year 5 is $100M. From year 6 on, free cash flow grows 2% a year forever and the discount rate is 8%.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What is the value at year 5 of all cash flows after year 5? Pick the closest. (A) $1,275M (B) $1,667M (C) $1,800M (D) $1,700M (E) $1,020M",
+     "points": 1
+    },
+    {
+     "label": "(b)",
+     "prompt": "What is its present value today? Pick the closest. (A) $1,700M (B) $1,134M (C) $1,157M (D) $1,071M (E) $694M",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "V5 = FCF5 x (1 + g)/(r - g) = 100 x 1.02/0.06 = 1,700. (A) uses r instead of r - g in the denominator (102/0.08); (B) omits (1 + g); (C) uses r instead of r - g and also grows at the discount rate (100 x 1.08/0.06); (E) uses r + g. **(D)**",
+    "PV = 1,700/1.08^5 = 1,700/1.469328 = 1,157. (A) is undiscounted; (B) omits (1 + g) before discounting; (D) discounts six years; (E) uses 102/0.10 discounted. **(C)**"
+   ],
+   "rubric": [
+    "V5 uses FCF5 x (1 + g)/(r - g)",
+    "Discounted five years",
+    "Picks (D) then (C)"
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch09-q6",
+   "sectionIds": [
+    "ch09-stock-valuation"
+   ],
+   "title": "P/E valuation in a new industry",
+   "setup": "A listed firm has earnings per share of $3.20. Comparable firms trade at an average P/E of 14. The firm itself trades at a P/E of 16.",
+   "parts": [
+    {
+     "label": "(a)",
+     "prompt": "What share price do the comparables imply? Pick the closest. (A) $17.20 (B) $44.80 (C) $51.20 (D) $0.23 (E) $14.00",
+     "points": 1
+    }
+   ],
+   "solutions": [
+    "Implied price = peer P/E x EPS = 14 x 3.20 = 44.80. (A) adds P/E and EPS; (C) uses the firm's own P/E; (D) divides EPS by P/E; (E) is the peer multiple alone. **(B)**"
+   ],
+   "rubric": [
+    "Peer P/E, not the firm's own",
+    "Multiplies by EPS",
+    "Picks (B)"
+   ],
+   "difficulty": 1
+  }
+ ],
+ "flashcards": [
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "Enterprise value",
+   "back": "Market value of equity + debt - cash: the cost to buy 100% of the firm. Also the PV of its future free cash flows (V0)."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "Price from DCF",
+   "back": "P0 = (V0 + Cash - Debt)/Shares outstanding. Add cash, subtract debt, divide by shares."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "DCF model",
+   "back": "V0 = sum of FCF_t/(1 + r)^t for the forecast years + V_N/(1 + r)^N. Discount FCF, not net income; r given (WACC out of scope)."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "Terminal value",
+   "back": "V_N = FCF_N x (1 + g)/(r - g). First flow in year N + 1; stands at year N; divide by (1 + r)^N. Usually most of V0."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "Why dividends exist",
+   "back": "A firm pays dividends when it is out of positive-NPV projects with cash left over. Cutting a dividend raises the price only if the new projects have NPV > 0."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "P/E and comps",
+   "back": "P/E = price/EPS = what you pay for $1 of earnings. Comps apply peers' multiples; they cannot see an overvalued industry and need earnings."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "EV multiple route",
+   "back": "Peer EV/EBITDA x target EBITDA = implied EV; then subtract debt, add cash, divide by shares for a price."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "front": "Scope reminder",
+   "back": "No DDM calculations, no WACC detail, no efficient-markets test. Know the DDM concept and use several methods."
+  }
+ ],
+ "selfCheck": [
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can compute enterprise value from the market value of equity, debt and cash, and go from V0 to a price per share."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can build V0 from forecast free cash flows plus a growing-perpetuity terminal value, discounting each piece by its own number of years."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can state where the terminal value stands, which cash flow its numerator uses, and show that moving the cutoff year does not change V0 if I am consistent."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can explain why firms pay dividends, and when cutting a dividend raises the share price (new investments have NPV > 0)."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can compute an implied price from a P/E or EV/EBITDA multiple and name the limits of comparables."
+  },
+  {
+   "sectionId": "ch09-stock-valuation",
+   "item": "I can say which parts of Chapter 9 are not tested: DDM calculations, WACC detail, efficient markets."
+  }
+ ],
+ "notesSheet": [
+  {
+   "heading": "Ch 9: DCF and price",
+   "lines": [
+    "EV = V0 = Equity + Debt - Cash (Equity = P0 x shares).  P0 = (V0 + Cash - Debt)/Shares.",
+    "V0 = sum FCF_t/(1+r)^t + V_N/(1+r)^N.  FCF = EBIT(1 - t) + Dep - CapEx - dNWC.",
+    "V_N = FCF_N(1+g)/(r - g). Stands at yr N, first flow yr N+1. Divide by (1+r)^N. Any cutoff OK if consistent.",
+    "Discount rate = r_WACC, or r_E if no debt. Detail out of scope: use the given rate.",
+    "EV = total NPV of the firm's projects: accept positive NPV, maximise share price.",
+    "Example: FCF 50/60/70, g 3%, r 9%, debt 200, cash 80, 40M sh: V0 = 1,078.3, P0 = 23.96."
+   ]
+  },
+  {
+   "heading": "Ch 9: dividends and comps",
+   "lines": [
+    "DDM: concept only, no calcs. Dividends paid when out of positive-NPV projects; cutting a dividend raises price iff new NPV > 0.",
+    "P/E = Price/EPS = price for $1 of earnings. Implied price = peer P/E x EPS.",
+    "EV multiple: implied EV = multiple x EBITDA; price = (EV - Debt + Cash)/Shares.",
+    "Comps fail: whole industry overvalued (dot-com 1999), no earnings (AI start-ups), growth/risk not adjusted.",
+    "Use several methods; track assumptions; sensitivity analysis; avoid accounting illusions. EMH not tested."
+   ]
+  },
+  {
+   "heading": "Ch 9: traps",
+   "lines": [
+    "Bridge direction: Equity = EV - Debt + Cash.",
+    "Terminal value: (1+g) in numerator, discount (1+r)^N.",
+    "Discount FCF not net income. Do not compute DDM or WACC.",
+    "EV multiple gives EV, not price: finish the bridge."
+   ]
+  }
+ ]
+}
